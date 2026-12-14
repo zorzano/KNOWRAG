@@ -2,8 +2,7 @@
 
 KNOWRAG evaluates retrieval and generation strategies for question answering over knowledge graphs. It compares an LLM-only baseline, retrieval without refinement, and iterative refinement. The implementation separates question reformulation (A), graph retrieval (B), evidence checking and retrieval refinement (C), and answer generation (D). The repository also includes the KAPING and StructGPT comparison implementations used in the experiments.
 
-**All KITI benchmark files in this repository are sanitized versions prepared for public release.** They include sanitized graph-building inputs, questions, and reference answers. Published KITI result files are numerical artifacts from the reported experiments. A new run on the sanitized release may produce different results.
-
+**All KITI benchmark files in this repository are sanitized versions prepared for public release.** They include sanitized graph-building inputs, questions, and reference answers.  
 ## Benchmark files
 
 | Path | Contents |
