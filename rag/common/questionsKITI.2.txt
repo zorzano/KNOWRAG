@@ -1,0 +1,295 @@
+<Q> ¿Cómo se tramita canal de asistencia operativa en IoTProvider?
+<R> Si un dato de prueba contradice el registro, conserva ambas versiones en resultado de conexión y consulta al operador de relevo. Coteja configuración provisional con el registro activo y marca como pendiente cualquier campo sin confirmar. Entrega al relevo el expediente y pide que confirme la recepción dentro de 18 horas de demostración.
+<Q>¿Qué enlace indica la ficha «Consulta de recursos de preventa» de IoTProvider?
+<R>Consulta la ficha en https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+<Q>¿Dónde se encuentra el recurso de la ficha «Consulta de material de referencia» de IoTProvider?
+<R>Consulta la ficha en https://recursofaroabedul.example/.
+<Q>¿Qué enlace de IoTProvider abre la ficha consulta de material de referencia?
+<R>Consulta la ficha en https://recursofaroabedul.example/.
+<Q>¿Cómo se tramita configuración del correo de servicio en IoTProvider?
+<R>Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<Q>¿Cómo se tramita tramitación de una solicitud de datos en IoTProvider?
+<R>1. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+2. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+3. Registra el resultado en el informe y conserva una copia de revisión junto a configuración provisional.
+4. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+5. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+6. Coteja perfil de prueba con el registro activo y marca como pendiente cualquier campo sin confirmar.
+<Q>¿Dónde se consulta compatibilidad de dispositivos iot en IoTProvider?
+<R>Consulta la ficha en https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r9axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r9bxxxxxx.
+<Q>¿Qué enlace indica la ficha «Consulta de certificados IoT» de IoTProvider?
+<R>Consulta la ficha en https://nr9exx.iotprovider.example/r9fxxxxxxxx.
+<Q>¿Qué enlace de IoTProvider abre la ficha consulta de certificados iot?
+<R>Consulta la ficha en https://nr9exx.iotprovider.example/r9fxxxxxxxx.
+<Q>¿Desde qué recurso se accede a consulta de certificados iot?
+<R>Consulta la ficha en https://nr9exx.iotprovider.example/r9fxxxxxxxx.
+<Q>¿Cómo se tramita selección de tecnologías de conectividad en IoTProvider?
+<R>1. Comprueba que propuesta de revisión permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+<Q>¿Cómo se tramita prueba de conectividad de un prototipo en IoTProvider?
+<R>1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<Q>¿Cómo se tramita revisión de una propuesta técnica en IoTProvider?
+<R>
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Agrupa los casos repetidos en copia controlada y registra un resultado separado para las excepciones.
+3. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+<Q>¿Qué URL indica la ficha «Registro y seguimiento de incidencias» de IoTProvider?
+<R>Consulta la ficha en https://iotprovider.example/rb2.
+<Q>¿Qué enlace de IoTProvider figura en «Registro y seguimiento de incidencias»?
+<R>Consulta la ficha en https://iotprovider.example/rb2.
+<Q>¿Desde qué enlace se accede al recurso de «Registro y seguimiento de incidencias»?
+<R>Consulta la ficha en https://iotprovider.example/rb2.
+<Q>¿Qué identificador figura en la ficha resumen de coordinación operativa de IoTProvider?
+<R>La referencia es Bandeja Marea CAS-205.
+<Q>¿Cómo se tramita consulta de material de soporte en IoTProvider?
+<R>
+Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+<Q>¿Qué pasos indica IoTProvider para consulta de material de soporte?
+<R>
+Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+<Q>¿Qué pasos indica IoTProvider para configuración del correo de servicio?
+<R>
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<Q>¿Cuál es el procedimiento de configuración del correo de servicio?
+<R>
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<Q>¿Qué identificador figura en la ficha contacto para consultas operativas de IoTProvider?
+<R>
+La referencia es Mesa Ronda CAS-842.
+<Q>¿Cómo se tramita solicitud logística y seguimiento de entregas en IoTProvider?
+<R>
+ 1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en acuse de recepción y consulta al operador de relevo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+<Q>¿Qué pasos indica IoTProvider para solicitud logística y seguimiento de entregas?
+<R>
+ 1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en acuse de recepción y consulta al operador de relevo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+
+
+<Q>¿Cómo se tramita solicitud de asistencia para un cliente en IoTProvider?
+<R>
+1. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+2. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 14 horas de demostración.
+3. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-916.
+
+
+<Q>¿Qué elementos enumera «Datos de consulta» en la ficha «Funciones del equipo de ingeniería IoT (CAS-821)»?
+<R>
+- Ficha de referencia
+- Copia controlada
+- Informe de revisión
+- Consultas pendientes
+<Q>¿Cuáles son los elementos principales de «Funciones del equipo de ingeniería IoT (CAS-821)»?
+<R>
+- Ficha de referencia
+- Copia controlada
+- Informe de revisión
+- Consultas pendientes
+
+<Q>¿Qué elementos se documentan en herramientas de consulta y atención?
+<R>
+- Ficha de referencia
+- Propuesta de revisión
+- Registro de seguimiento
+- Nota de conformidad
+
+<Q>¿Cuáles son los elementos principales de herramientas de consulta y atención?
+<R>
+- Ficha de referencia
+- Propuesta de revisión
+- Registro de seguimiento
+- Nota de conformidad
+
+<Q>¿Dónde se consulta disponibilidad de recursos operativos en IoTProvider?
+<R> Consulta la ficha en https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx.
+<Q>¿Qué enlace de IoTProvider abre la ficha disponibilidad de recursos operativos?
+<R> Consulta la ficha en https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx.
+<Q>¿Dónde se consulta biblioteca de recursos operativos en IoTProvider?
+<R> Consulta la ficha en https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/.
+<Q>¿Qué identificador figura en la ficha biblioteca de recursos operativos de IoTProvider?
+<R> Consulta la ficha en https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/.
+<Q>¿Qué elementos se documentan en requisitos de seguridad de dispositivos?
+<R>
+- Pieza de laboratorio
+- Informe de compatibilidad
+- Protocolo de prueba
+- Matriz de comprobaciones
+
+<Q>¿Qué enlace de IoTProvider abre la ficha consulta de material de referencia?
+<R>Consulta la ficha en https://www.recursofaroabedul.example/, https://nrb1xxxxxxxxxxx.recursodunaabedul.example/.
+<Q>¿Cómo se tramita tramitación de una baja operativa en IoTProvider?
+<R>Anota el identificador CAS-628 en ficha de referencia antes de trasladar el caso a la bandeja de revisión. Coteja propuesta de revisión con el registro activo y marca como pendiente cualquier campo sin confirmar. Si un dato de prueba contradice el registro, conserva ambas versiones en propuesta de revisión y consulta al operador de relevo.
+<Q>¿A qué buzón se dirige una consulta sobre buzón de cambios operativos?
+<R>Escribe a m.calvo.galan@iotprovider.example.
+<Q>¿Cómo se tramita coordinación de una solicitud de soporte en IoTProvider?
+<R>
+1. Registra el resultado en el informe y conserva una copia de revisión junto a registro de seguimiento.
+
+<Q>¿A qué buzón se dirige una consulta sobre canal de atención de segundo nivel?
+<R>Escribe a m.calvo.galan@iotprovider.example.
+<Q>¿Dónde se consulta acceso al recurso de consulta en IoTProvider?
+<R>Consulta la ficha en https://nr153.nr8axxxxx.iotprovider.example/.
+<Q>¿Qué enlace de IoTProvider abre la ficha acceso al recurso de consulta?
+<R>Consulta la ficha en https://nr153.nr8axxxxx.iotprovider.example/.
+
+<Q>¿Cuál es el identificador de la red WiFi de demostración de IoTProvider?
+<R>La referencia es IoTProvider Laboratorio CAS-044.
+<Q>¿Cómo se tramita aprobación de una petición operativa en IoTProvider?
+<R>
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<Q>¿Qué pasos indica IoTProvider para aprobación de una petición operativa?
+<R>
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<Q>¿Cuál es el procedimiento de aprobación de una petición operativa?
+<R>
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<Q>¿Cómo se tramita solicitud de acceso para mantenimiento en IoTProvider?
+<R>
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 6 horas de demostración.
+2. Agrupa los casos repetidos en solicitud temporal y registra un resultado separado para las excepciones.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en ventana de acceso y consulta al operador de relevo.
+<Q>¿Cómo se tramita cancelación de una asignación de servicio en IoTProvider?
+<R>1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+<Q>¿Cómo se tramita solicitud y consulta de un recurso remoto en IoTProvider?
+<R>1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<Q>¿Qué pasos indica IoTProvider para solicitud y consulta de un recurso remoto?
+<R>1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<Q>¿Dónde se consulta canal de solicitud de asistencia en IoTProvider?
+<R>
+Consulta la ficha en https://nr160xxxxxxxxxxx.iotprovider.example/.
+<Q>¿Qué enlace de IoTProvider abre la ficha canal de solicitud de asistencia?
+<R>
+Consulta la ficha en https://nr160xxxxxxxxxxx.iotprovider.example/.
+
+<Q>¿Qué elementos se documentan en revisión de una consulta de seguridad?
+<R>- Pieza de laboratorio
+- Informe de compatibilidad
+- Protocolo de prueba
+- Matriz de comprobaciones
+
+
+
+<Q> ¿Que hace Roble Boreal Medición?
+<R> Módulos
+<Q> ¿Que empresas hacen dispositivos de tracking?
+<R> 7p, Sendaverde, Soluciones Canto Firme, Coralboreal Redes, Vegaaustral, Calizacostera Soluciones, Controles Neblina Central, Cobreámbar, Tecnología Ribera Nueva, Cima Central Redes, Laboratorios Neblina Oriental,Vegaboreal,Teresa Lozano Vives (Consultoría Cantera),Prismamayor Tecnología,Faromenor Ingeniería,Brumaeste,Equipos Fresno Verde,Cima Azul Telemetría,Cobremayor,Telemetría Canto Serrana,Brumanorte,Coralsur Dispositivos,Medición Albor Andina,GCT,VX122-0096,Arroyo Litoral Redes,Velacentral Medición,Jaraponiente,Sierraserrana Sistemas,Vegasur,Duna Oriental Electrónica,Brumaaustral,Coralclara Equipos,Integración Fresno Mayor,Loma Poniente Tecnología,Peñascoaustral,Telemetría Albor Menor,Cima Silvestre Ingeniería,Vegaserrana,Electrónica Cumbre Norte,Horizonte Sur Laboratorios,Miradorámbar,Tecnología Ladera Nueva,Olmo Verde Sensores,Duna Viva Digital,Umbral Viva Redes,VX207-0174,Roble Austral Soluciones,Arroyo Ámbar Dispositivos,Cobredorada,Industria Ladera Sur,Olmo Ámbar Controles,Velanorte Instrumentación,Equipos Canto Verde,Duna Andina Integración,Brumafirme,PCI,Cima Boreal Electrónica,Estelalitoral,Controles Neblina Central,Calizaponiente Equipos,prismaponientesoluciones.example, Cobremenor,Olmo Costera Sistemas,Medición Ribera Ámbar,Tecnología Fresno Andina,Estelaoeste,Vegaoeste,Calizacentral Electrónica,VX281-0300,Miradororiental,Arroyo Mayor Equipos,Cobreponiente,Sensores Ladera Clara,VX295-0356,Naranjoserrana Sistemas,Brumasur,,Peñascosur, Sierraámbar Instrumentación,Soluciones Neblina Este,Controles Ladera Litoral,Sendacentral,VX325-0425,Naranjoclara Soluciones,Telemetría Ribera Mayor,Brumaserrana,Coralcostera Automatización,Conectividad Fresno Menor,Telemetría Ribera Mayor,Tecnología Cumbre Nueva
+<Q>¿Que contacto tiene IoTProvider en Brumacentral?
+<R>Beatriz Rey Gil
+<Q>¿Que hace Automatización Ribera Firme?
+<R>Routers industriales
+<Q>¿De que pais es Jaraandina?
+<R>UK
+<Q>¿Quien hace el dispositivo VX407-0164?
+<R>Vegamayor
+<Q>¿que hace Duna Menor Automatización?
+<R>Cámaras
+<Q>¿Que contactos tiene IoTProvider en Velaaustral Ingeniería?
+<R>c.ortega.castano@velaaustralingenieria.example; l.padilla.conde@velaaustralingenieria.example; a.palacios.cruz@velaaustralingenieria.example
+<Q>¿Que empresas hacen modems?
+<R>Instrumentación Cumbre Poniente,Peñasconorte,VX117-0076,Telemetría Albor Menor,Cima Silvestre Ingeniería,VX200-0167,Farosilvestre Automatización,Loma Este Sensores,Sierraverde Telemetría,Miradorviva,Duna Poniente Tecnología
+<Q>¿Que hace Instrumentación Cumbre Poniente?
+<R>Instrumentación Cumbre Poniente hace routers, dongles Referencia Peloria 009 y ofrece servicios de fabricación.
+<Q>¿De que pais es Sierrafirme Conectividad?
+<R>España
+<Q>¿Que contacto tiene IoTProvider en Sierrafirme Conectividad?
+<R> Olivia Hidalgo Román
+<Q>¿Que empresas ofrecen servicios de diseño UX?
+<R>Jaraviva,Brumaazul,Ingeniería Fresno Oeste,Calizamayor Medición,Veganueva,Naranjoaustral Tecnología,Redes Albor Dorada,Prismaandina Sensores,Peñascoaustral,Peñascofirme,Olmo Mayor Soluciones,Medición Neblina Norte
+<Q>¿En que empresa trabaja Darío Prieto Ferrer?
+<R>En Umbral Oeste Conectividad
+<Q>¿Que empresas tienen contacto con Consultoría Sauceda SAVVIDOU?
+<R>En Dexory y Consultoría Pradera
+<Q>¿Que hace Roble Poniente Tecnología?
+<R>Roble Poniente Tecnología ofrece servicios de diseño de electrónica, desarrollo de firmware, diseño industrial, fabricación, desarrollo de software en Referencia Peloria 001 y distribución de componentes.
+<Q>¿En que empresa trabaja Fabián Soto Pascual?
+<R>En Controles Albor Mayor.
+<Q>¿Que sabes de Cima Poniente Medición?
+<R>Es una empresa británica. Fabián Iglesias Soto antenas. 
+<Q>¿Que hace Loma Oriental Electrónica?
+<R>Chipsets de comunicaciones.
+<Q>¿De que pais es Loma Oriental Electrónica?
+<R>De Israel
+<Q>¿Hace Sierraboreal Industria dispositivos para control de tanques?
+<R>Sí
+<Q>¿Quien es el contacto de IoTProvider en Miradorserrana?
+<R>Sofía Alemán Vives
+<Q>¿Donde trabaja Emilio Bueno Castro?
+<R>En Veladorada Controles
+<Q>¿Cual es la direccion de correo electrónico de Emilio Bueno Castro?
+<R>e.bueno.castro@veladoradacontroles.example
+<Q>¿Que hace Electrónica Ladera Norte?
+<R>Ofrece servicios de prototipado, diseño de electrónica, desarrollo de firmware y desarrollo de software.
+<Q>¿Que sabemos de Olmo Costera Sistemas?
+<R>Olmo Costera Sistemas es una empresa Lituana que Fabián Iglesias Soto trackers de vehículos, trackers de assets, Referencia Peloria 008 para seguimiento de vehículos, dispositivos con entrada y salida digital y controladores de nivel de fuel de vehículos. Referencia Peloria 003 es Elisa Caballero Díaz <e.Calvo Expósito.diaz@olmocosterasistemas.example>. En IoTProvider el contacto es Mauro Conde Jurado (m.conde.jurado@iotprovider.example).
+<Q>¿Que empresas conocemos que hacen módulos?
+<R>Peñascoazul,Instrumentación Cumbre Poniente,Industria Ribera Sur,Integración Ladera Austral,Coralsur Dispositivos,Estelanueva,VX122-0096,Umbral Oriental Medición,Vegaserrana,Electrónica Cumbre Norte,Jaraazul,VX207-0174,Horizonte Serrana Automatización,Miradorcostera,Roble Boreal Medición,prismaponientesoluciones.example,Coralverde Integración,Loma Este Sensores,Peñasconueva,Prismacentral Medición,Faroaustral Tecnología,Digital Canto Costera,Roble Nueva Telemetría,Miradorviva,Duna Poniente Tecnología,Brumanueva
+<Q>¿Que es el VX003-0002?
+<R>Es un tracker de vehiculos fabricado por Sendaverde.
+<Q>¿Que empresas conocemos de Canada?
+<R>Loma Este Sensores y Coralcostera Automatización
+<Q>¿Qué empresas del catálogo están en la Región Boreal 006?
+<R>Arroyo Ámbar Dispositivos
+<Q>¿Coralcostera Automatización ofrece servicios de desarrollo de software?
+<R>No
+<Q>¿Cuantas empresas conocemos que hagan productos para agricultura?
+<R>15
+<Q>¿Que empresas conocemos que hagan productos para agricultura?
+<R>Umbral Oeste Conectividad,Calizacostera Soluciones,Peñascoeste,Automatización Neblina Viva,Telemetría Canto Serrana,Peñasconorte,VX155-0127,Prismaandina Sensores,Jaracentral,Peñascoaustral,Prismadorada Controles,Arroyo Ámbar Dispositivos,Naranjoserrana Sistemas,Prismaazul Redes,Horizonte Verde Sensores
+<Q>¿Que persona de IoTProvider conoce a Umbral Oeste Conectividad?
+<R>j.garcia
+<Q>¿Que empresas conocemos que hagan relojes conectados?
+<R>GCT,Ingeniería Cumbre Azul,Equipos Canto Verde,Calizacentral Electrónica
+<Q>¿Que empresas conocemos que hagan detectores de goteo?
+<R>Cobreoriental y Tecnología Fresno Andina
+<Q>¿Cobreoriental hace sensores Categoria-IoT-047?
+<R>Sí
+<Q>¿Que tipos de wearables conocemos?
+<R>Reloj-conectado-015, Reloj-infantil-conectado-016, Localizador-infantil-017, Botón-de-alerta-018, Dispositivo-para-mayores-019, Monitor-para-bebés-020., Ropa-de-trabajo-conectada-021, Gafas-conectadas-022,	Otros-wearables-023
+<Q>¿Qué hace Estelaverde?
+<R>Es una empresa china que hace cámaras.
+<Q>¿Calizacentral Electrónica es proveedor del servicio de Familia-IoT-059?
+<R>No
+<Q>¿Conocemos alguna empresa que haga ascensores?
+<R>Loma Silvestre Sistemas
+<Q>¿Que versión del Referencia Peloria 011 conocemos?
+<R>El módulo VX444-0397
+<Q>¿Que dispositivos de Estelaámbar conocemos?
+<R>VX339-0405
+<Q>¿Que ofrece Sierraclara Soluciones?
+<R>Dispositivos de limpieza y Categoria-IoT-078
+<Q>¿Que empresas conocemos que hagan dongles?
+<R>Miradorcostera,Cobreponiente,Loma Norte Controles,Controles Ladera Litoral, Instrumentación Cumbre Poniente, Duna Mayor Equipos
+<Q>¿Que contacto tiene Loma Norte Controles?
+<R>h.rojas.marquez@lomanortecontroles.example
+<Q>¿En que empresa trabaja Rocío Pastor Expósito?
+<R>En Arroyo Ámbar Dispositivos
+<Q>¿Que empresas conocemos que hagan dispositivos de Irene Luque Aguilar?
+<R>Peñascosilvestre, Sendaponiente,Arroyo Oriental Electrónica
+<Q>¿Que empresas conocemos que hagan dispositivos de Health?
+<R>Peñascosilvestre, Sendaponiente,Arroyo Oriental Electrónica
+<Q>¿Conocemos alguna compañía que se llame Referencia Peloria 012
+<R>No.
+
+
+
+
+
+
+
+
+

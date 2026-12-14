@@ -1,0 +1,23 @@
+# Fuente: docs/EXPERIMENTS.csv — F408
+# Mision: Factorial
+# Juez: literal; Repeticiones: 5 (metadatos; no controlan el ejecutor)
+[CONFIG]
+QuestionsFile = /home/ubuntu/KNOWRAG/rag/common/questions.KITI.literal.2.txt
+OutputFile = /home/ubuntu/KNOWRAG/rag/F408/output.txt
+LLMModel = meta-llama/llama-3.1-8b-instruct
+DModuleAnswer = literal
+KG = Yes
+extractTerms = 1
+nHitsKG = 5
+extractLoopTerms = 1
+nLoopsExtra = 9
+askIsQuestion = No
+base_url = https://openrouter.ai/api/v1
+order = deepinfra/fp8
+allow_fallbacks = False
+temperature = 0.7
+max_tokens = 8192
+top_p = 0.8
+top_k = 20
+method = knowrag
+

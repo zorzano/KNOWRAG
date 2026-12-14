@@ -1,0 +1,530 @@
+<Q>  ¿Qué dice el texto completo de la ficha «Canal de asistencia operativa» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para canal de asistencia operativa en un entorno de demostración. Referencia CAS-139.
+
+Recursos de demostración:
+- p.caballero.exposito@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Si un dato de prueba contradice el registro, conserva ambas versiones en resultado de conexión y consulta al operador de relevo.
+2. Coteja configuración provisional con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Entrega al relevo el expediente y pide que confirme la recepción dentro de 18 horas de demostración.
+<G> Canal de asistencia operativa
+<Q>¿Qué enlace indica la ficha «Consulta de recursos de preventa» de IoTProvider?
+<R>
+https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+<G> Consulta de recursos de preventa
+
+<Q>¿Dónde se encuentra el recurso de la ficha «Consulta de material de referencia» de IoTProvider?
+<R>
+https://recursofaroabedul.example/
+<G> Consulta de material de referencia
+
+<Q>¿Qué enlace de IoTProvider abre la ficha consulta de material de referencia?
+<R>
+https://recursofaroabedul.example/
+<G> Consulta de material de referencia
+
+<Q> ¿Qué dice el texto completo de la ficha «Configuración del correo de servicio» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para configuración del correo de servicio en un entorno de demostración. Referencia CAS-583.
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<G> Configuración del correo de servicio
+<Q> ¿Qué dice el texto completo de la ficha «Tramitación de una solicitud de datos» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para tramitación de una solicitud de datos en un entorno de demostración. Referencia CAS-768.
+
+Recursos de demostración:
+- o.conde.marin@iotprovider.example
+- Cabrera Expósito
+- https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r10bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r10cxxxxx
+- Oliva Calvo
+- IoTProvider
+- d.cortes.medina@iotprovider.example
+- g.castro.lozano@iotprovider.example
+
+Secuencia de trabajo:
+1. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+2. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+3. Registra el resultado en el informe y conserva una copia de revisión junto a configuración provisional.
+4. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+5. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+6. Coteja perfil de prueba con el registro activo y marca como pendiente cualquier campo sin confirmar.
+<G> Tramitación de una solicitud de datos
+
+
+<Q>¿Dónde se consulta compatibilidad de dispositivos iot en IoTProvider?
+<R>https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r9axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r9bxxxxxx
+<G> Compatibilidad de dispositivos IoT
+<Q>¿Qué enlace indica la ficha «Consulta de certificados IoT» de IoTProvider?
+<R> https://nr9exx.iotprovider.example/r9fxxxxxxxx
+<G> Consulta de certificados IoT
+<Q>¿Qué enlace de IoTProvider abre la ficha consulta de certificados iot?
+<R> https://nr9exx.iotprovider.example/r9fxxxxxxxx
+<G> Consulta de certificados IoT
+<Q>¿Desde qué recurso se accede a consulta de certificados iot?
+<R> https://nr9exx.iotprovider.example/r9fxxxxxxxx
+<G> Consulta de certificados IoT
+<Q> ¿Qué dice el texto completo de la ficha «Selección de tecnologías de conectividad» sobre el procedimiento?
+<R> 
+Ficha de IoTProvider para selección de tecnologías de conectividad en un entorno de demostración. Referencia CAS-752.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/racxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?radxxxxxx
+
+Secuencia de trabajo:
+1. Comprueba que propuesta de revisión permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+<G> Selección de tecnologías de conectividad
+<Q> ¿Qué dice el texto completo de la ficha «Prueba de conectividad de un prototipo» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para prueba de conectividad de un prototipo en un entorno de demostración. Referencia CAS-789.
+
+Recursos de demostración:
+- Noelia Vila Vega
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<G> Prueba de conectividad de un prototipo
+
+<Q> ¿Qué dice el texto completo de la ficha «Revisión de una propuesta técnica» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para revisión de una propuesta técnica en un entorno de demostración. Referencia CAS-863.
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Agrupa los casos repetidos en copia controlada y registra un resultado separado para las excepciones.
+3. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+<G> Revisión de una propuesta técnica
+<Q>¿Qué URL indica la ficha «Registro y seguimiento de incidencias» de IoTProvider?
+<R> https://iotprovider.example/rb2
+<G> Registro y seguimiento de incidencias
+<Q>¿Qué enlace de IoTProvider figura en «Registro y seguimiento de incidencias»?
+<R> https://iotprovider.example/rb2
+<G> Registro y seguimiento de incidencias
+<Q>¿Desde qué enlace se accede al recurso de «Registro y seguimiento de incidencias»?
+<R> https://iotprovider.example/rb2
+<G> Registro y seguimiento de incidencias
+<Q>¿Qué identificador figura en la ficha resumen de coordinación operativa de IoTProvider?
+<R> Bandeja Marea CAS-205
+<G> Resumen de coordinación operativa
+<Q> ¿Qué dice el texto completo de la ficha «Consulta de material de soporte» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para material de soporte en un entorno de demostración. Referencia CAS-509.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/r107xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r108xxxxx
+- IoTProvider
+- a.carrasco.iglesias@iotprovider.example
+- Soler Palacios
+- j.casado.jurado@iotprovider.example
+
+Secuencia de trabajo:
+1. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+<G> Consulta de material de soporte
+<Q> ¿Qué dice el texto completo de la ficha «Consulta de material de soporte» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para material de soporte en un entorno de demostración. Referencia CAS-509.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/r107xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r108xxxxx
+- IoTProvider
+- a.carrasco.iglesias@iotprovider.example
+- Soler Palacios
+- j.casado.jurado@iotprovider.example
+
+Secuencia de trabajo:
+1. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+<G> Consulta de material de soporte
+<Q> ¿Qué dice el texto completo de la ficha «Configuración del correo de servicio» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para configuración del correo de servicio en un entorno de demostración. Referencia CAS-583.
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<G> Configuración del correo de servicio
+<Q> ¿Qué dice el texto completo de la ficha «Configuración del correo de servicio» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para configuración del correo de servicio en un entorno de demostración. Referencia CAS-583.
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+<G> Configuración del correo de servicio
+<Q>¿Qué identificador figura en la ficha contacto para consultas operativas de IoTProvider?
+<R> Mesa Ronda CAS-842
+<G> Contacto para consultas operativas
+
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud logística y seguimiento de entregas» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para solicitud logística y seguimiento de entregas en un entorno de demostración. Referencia CAS-879.
+
+Recursos de demostración:
+- Téllez Román
+- m.cruz.molina@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en acuse de recepción y consulta al operador de relevo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+<G> Solicitud logística y seguimiento de entregas
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud logística y seguimiento de entregas» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para solicitud logística y seguimiento de entregas en un entorno de demostración. Referencia CAS-879.
+
+Recursos de demostración:
+- Téllez Román
+- m.cruz.molina@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en acuse de recepción y consulta al operador de relevo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+<G> Solicitud logística y seguimiento de entregas
+
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud de asistencia para un cliente» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para asistencia para un cliente en un entorno de demostración. Referencia CAS-916.
+
+Recursos de demostración:
+- IoTProvider
+- b.delgado.munoz@iotprovider.example
+
+Secuencia de trabajo:
+1. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+2. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 14 horas de demostración.
+3. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-916.
+<G> Solicitud de asistencia para un cliente
+
+
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Funciones del equipo de ingeniería IoT (CAS-821)»?
+<R> Ficha de referencia | Copia controlada | Informe de revisión | Consultas pendientes
+<G> Funciones del equipo de ingeniería IoT (CAS-821)
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Funciones del equipo de ingeniería IoT (CAS-821)»?
+<R> Ficha de referencia | Copia controlada | Informe de revisión | Consultas pendientes
+<G> Funciones del equipo de ingeniería IoT (CAS-821)
+
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Herramientas de consulta y atención»?
+<R> Ficha de referencia | Propuesta de revisión | Registro de seguimiento | Nota de conformidad
+<G> Herramientas de consulta y atención
+
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Herramientas de consulta y atención»?
+<R> Ficha de referencia | Propuesta de revisión | Registro de seguimiento | Nota de conformidad
+<G> Herramientas de consulta y atención
+
+<Q>¿Dónde se consulta disponibilidad de recursos operativos en IoTProvider?
+<R>  https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx
+<G> Disponibilidad de recursos operativos
+<Q>¿Qué enlace de IoTProvider abre la ficha disponibilidad de recursos operativos?
+<R>  https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx
+<G> Disponibilidad de recursos operativos
+<Q>¿Dónde se consulta biblioteca de recursos operativos en IoTProvider?
+<R>  https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/
+<G> Biblioteca de recursos operativos | Localización de documentación
+<Q> ¿Cuál es la URL indicada en los datos de consulta de «Biblioteca de recursos operativos»?
+<R>  https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/
+<G> Biblioteca de recursos operativos | Localización de documentación
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Requisitos de seguridad de dispositivos»?
+<R> Pieza de laboratorio | Informe de compatibilidad | Protocolo de prueba | Matriz de comprobaciones
+<G> Requisitos de seguridad de dispositivos
+
+<Q> ¿Cuáles son las dos URLs de «Datos de consulta» de la ficha «Panel de documentación operativa»?
+<R>  https://www.recursofaroabedul.example/ | https://nrb1xxxxxxxxxxx.recursodunaabedul.example/
+<G> Panel de documentación operativa
+
+<Q> ¿Qué dice el texto completo de la ficha «Tramitación de una baja operativa» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para tramitación de una baja operativa en un entorno de demostración. Referencia CAS-628.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?r14bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14dxxx&r14ex
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-628 en ficha de referencia antes de trasladar el caso a la bandeja de revisión.
+2. Coteja propuesta de revisión con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en propuesta de revisión y consulta al operador de relevo.
+<G> Tramitación de una baja operativa
+<Q> ¿Cuál es la dirección de correo indicada en la ficha «Buzón de cambios operativos»?
+<R> m.calvo.galan@iotprovider.example
+<G> Buzón de cambios operativos
+
+<Q> ¿Qué dice el texto completo de la ficha «Coordinación de una solicitud de soporte» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para coordinación de una solicitud de soporte en un entorno de demostración. Referencia CAS-813.
+
+Recursos de demostración:
+- IoTProvider
+- m.calvo.galan@iotprovider.example
+- https://iotprovider.example/rb6/r85/r86xxxxxxxxxxxxxxx/r151xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r152xxxxx
+
+Secuencia de trabajo:
+1. Registra el resultado en el informe y conserva una copia de revisión junto a registro de seguimiento.
+<G> Coordinación de una solicitud de soporte
+
+<Q> ¿Cuál es la dirección de correo indicada en la ficha «Canal de atención de segundo nivel»?
+<R>  m.calvo.galan@iotprovider.example
+<G> Canal de atención de segundo nivel
+<Q>¿Dónde se consulta acceso al recurso de consulta en IoTProvider?
+<R> https://nr153.nr8axxxxx.iotprovider.example/
+<G> Acceso al recurso de consulta
+<Q>¿Qué enlace de IoTProvider abre la ficha acceso al recurso de consulta?
+<R> https://nr153.nr8axxxxx.iotprovider.example/
+<G> Acceso al recurso de consulta
+
+<Q>¿Cuál es el identificador de la red WiFi de demostración de IoTProvider?
+<R> IoTProvider Laboratorio CAS-044
+<G> Identificación de la red WiFi de demostración
+<Q> ¿Qué dice el texto completo de la ficha «Aprobación de una petición operativa» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para aprobación de una petición operativa en un entorno de demostración. Referencia CAS-007.
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<G> Aprobación de una petición operativa
+
+<Q> ¿Qué dice el texto completo de la ficha «Aprobación de una petición operativa» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para aprobación de una petición operativa en un entorno de demostración. Referencia CAS-007.
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<G> Aprobación de una petición operativa
+<Q> ¿Qué dice el texto completo de la ficha «Aprobación de una petición operativa» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para aprobación de una petición operativa en un entorno de demostración. Referencia CAS-007.
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+<G> Aprobación de una petición operativa
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud de acceso para mantenimiento» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para acceso para mantenimiento en un entorno de demostración. Referencia CAS-081.
+
+Recursos de demostración:
+- IoTProvider
+- n.flores.prieto@iotprovider.example
+- https://iotprovider.example/r8f/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/r155xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xls?r156xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&re9xxx&reaxxx&r157xxxxx
+- a.beltran.castro@iotprovider.example
+
+Secuencia de trabajo:
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 6 horas de demostración.
+2. Agrupa los casos repetidos en solicitud temporal y registra un resultado separado para las excepciones.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en ventana de acceso y consulta al operador de relevo.
+<G> Solicitud de acceso para mantenimiento
+<Q> ¿Qué dice el texto completo de la ficha «Cancelación de una asignación de servicio» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para cancelación de una asignación de servicio en un entorno de demostración. Referencia CAS-155.
+
+Recursos de demostración:
+- b.delgado.munoz@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+<G> Cancelación de una asignación de servicio
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud y consulta de un recurso remoto» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para solicitud y consulta de un recurso remoto en un entorno de demostración. Referencia CAS-229.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/re7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.docx
+- Casado Hidalgo
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<G> Solicitud y consulta de un recurso remoto
+<Q> ¿Qué dice el texto completo de la ficha «Solicitud y consulta de un recurso remoto» sobre el procedimiento?
+<R>
+Ficha de IoTProvider para solicitud y consulta de un recurso remoto en un entorno de demostración. Referencia CAS-229.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/re7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.docx
+- Casado Hidalgo
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+<G> Solicitud y consulta de un recurso remoto
+<Q>¿Dónde se consulta canal de solicitud de asistencia en IoTProvider?
+<R> https://nr160xxxxxxxxxxx.iotprovider.example/
+<G> Canal de solicitud de asistencia
+<Q>¿Qué enlace de IoTProvider abre la ficha canal de solicitud de asistencia?
+<R> https://nr160xxxxxxxxxxx.iotprovider.example/
+<G> Canal de solicitud de asistencia
+
+<Q> ¿Qué elementos enumera el apartado «Datos de consulta» de la ficha «Revisión de una consulta de seguridad»?
+<R> Pieza de laboratorio | Informe de compatibilidad | Protocolo de prueba | Matriz de comprobaciones
+<G> Revisión de una consulta de seguridad
+
+<Q> ¿Que hace Roble Boreal Medición?
+<R> Categoria-IoT-103
+<G> Roble Boreal Medición | Generic Roble Boreal Medición product
+<Q> ¿Que empresas hacen dispositivos de tracking?
+<R>  Equipos Ladera Este | Sendaverde | Soluciones Canto Firme | Coralboreal Redes | Vegaaustral | Calizacostera Soluciones | Controles Neblina Central | Cobreámbar | Tecnología Ribera Nueva | Cima Central Redes | Laboratorios Neblina Oriental | Vegaboreal | Miradorclara | Prismamayor Tecnología | Faromenor Ingeniería | Brumaeste | Equipos Fresno Verde | Cima Azul Telemetría | Cobremayor | Telemetría Canto Serrana | Brumanorte | Coralsur Dispositivos | Medición Albor Andina | Cima Este Instrumentación | Horizonte Firme Digital | Arroyo Litoral Redes | Velacentral Medición | Jaraponiente | Sierraserrana Sistemas | Vegasur | Duna Oriental Electrónica | Brumaaustral | Coralclara Equipos | Integración Fresno Mayor | Loma Poniente Tecnología | Peñascoaustral | Telemetría Albor Menor | Cima Silvestre Ingeniería | Vegaserrana | Electrónica Cumbre Norte | Horizonte Sur Laboratorios | Miradorámbar | Tecnología Ladera Nueva | Olmo Verde Sensores | Duna Viva Digital | Umbral Viva Redes | Peñascoboreal | Roble Austral Soluciones | Arroyo Ámbar Dispositivos | Cobredorada | Industria Ladera Sur | Olmo Ámbar Controles | Velanorte Instrumentación | Equipos Canto Verde | Duna Andina Integración | Brumafirme | Coraloeste Digital | Cima Boreal Electrónica | Estelalitoral | Calizaponiente Equipos | Prismaponiente Soluciones | Cobremenor | Olmo Costera Sistemas | Medición Ribera Ámbar | Tecnología Fresno Andina | Estelaoeste | Vegaoeste | Calizacentral Electrónica | Laboratorios Cumbre Boreal | Miradororiental | Arroyo Mayor Equipos | Cobreponiente | Sensores Ladera Clara | Jarasilvestre | Naranjoserrana Sistemas | Brumasur | Peñascosur | Sierraámbar Instrumentación | Soluciones Neblina Este | Controles Ladera Litoral | Sendacentral | Integración Canto Mayor | Naranjoclara Soluciones | Telemetría Ribera Mayor | Brumaserrana | Coralcostera Automatización | Conectividad Fresno Menor | Tecnología Cumbre Nueva
+<G>  Equipos Ladera Este # Sendaverde # Soluciones Canto Firme # Coralboreal Redes # Vegaaustral # Calizacostera Soluciones # Controles Neblina Central # Cobreámbar # Tecnología Ribera Nueva # Referencia Peloria 002\nPointer # Laboratorios Neblina Oriental # Vegaboreal # Miradorclara # Prismamayor Tecnología # Faromenor Ingeniería # Brumaeste # Equipos Fresno Verde # Cima Azul Telemetría # Cobremayor # Telemetría Canto Serrana # Brumanorte # Coralsur Dispositivos # Medición Albor Andina # Cima Este Instrumentación # Horizonte Firme Digital # Arroyo Litoral Redes # Velacentral Medición # Jaraponiente # Sierraserrana Sistemas # Vegasur # Duna Oriental Electrónica # Brumaaustral # Integración Fresno Mayor # Loma Poniente Tecnología # Peñascoaustral # Telemetría Albor Menor # Cima Silvestre Ingeniería # Vegaserrana # Electrónica Cumbre Norte # Horizonte Sur Laboratorios # Miradorámbar # Tecnología Ladera Nueva # Olmo Verde Sensores # Duna Viva Digital # Umbral Viva Redes # Peñascoboreal # Roble Austral Soluciones # Arroyo Ámbar Dispositivos # Cobredorada # Industria Ladera Sur # Olmo Ámbar Controles # Velanorte Instrumentación # Equipos Canto Verde # Duna Andina Integración # Brumafirme # Coraloeste Digital # Cima Boreal Electrónica # Estelalitoral # Calizaponiente Equipos # Prismaponiente Soluciones # Cobremenor # Olmo Costera Sistemas # Medición Ribera Ámbar # Tecnología Fresno Andina # Estelaoeste # Vegaoeste # Calizacentral Electrónica # Laboratorios Cumbre Boreal # Miradororiental # Arroyo Mayor Equipos # Cobreponiente # Sensores Ladera Clara # Jarasilvestre # Naranjoserrana Sistemas # Brumasur # Peñascosur # Sierraámbar Instrumentación # Soluciones Neblina Este # Controles Ladera Litoral # Sendacentral # Integración Canto Mayor # Naranjoclara Soluciones # Telemetría Ribera Mayor # Brumaserrana # Coralcostera Automatización # Conectividad Fresno Menor # Tecnología Cumbre Nueva | VX331-0437 # Generic Equipos Ladera Este product # Generic Sendaverde product # Generic Soluciones Canto Firme product # Generic Coralboreal Redes product # Generic Vegaaustral product # Generic Calizacostera Soluciones product # Generic Controles Neblina Central product # Generic Cobreámbar product # Generic Tecnología Ribera Nueva product # Noelia Izquierdo Tejada product # Generic Laboratorios Neblina Oriental product # Generic Vegaboreal product # Generic Miradorclara product # Generic Prismamayor Tecnología product # Generic Faromenor Ingeniería product # Generic Brumaeste product # Generic Equipos Fresno Verde product # Generic Cima Azul Telemetría product # Generic Cobremayor product # Generic Telemetría Canto Serrana product # Generic Brumanorte product # Generic Coralsur Dispositivos product # Generic Medición Albor Andina product # Generic Cima Este Instrumentación product # Generic Horizonte Firme Digital product # Generic Arroyo Litoral Redes product # Generic Velacentral Medición product # Generic Jaraponiente product # Generic Sierraserrana Sistemas product # Generic Vegasur product # Generic Duna Oriental Electrónica product # Generic Brumaaustral product # Generic Integración Fresno Mayor product # Generic Loma Poniente Tecnología product # Generic Peñascoaustral product # Generic Telemetría Albor Menor product # Generic Cima Silvestre Ingeniería product # Generic Vegaserrana product # Generic Electrónica Cumbre Norte product # Generic Horizonte Sur Laboratorios product # Generic Miradorámbar product # Generic Tecnología Ladera Nueva product # Generic Olmo Verde Sensores product # Generic Duna Viva Digital product # Generic Umbral Viva Redes product # Generic Peñascoboreal product # Generic Roble Austral Soluciones product # Generic Arroyo Ámbar Dispositivos product # Generic Cobredorada product # Generic Industria Ladera Sur product # Generic Olmo Ámbar Controles product # Generic Velanorte Instrumentación product # Generic Equipos Canto Verde product # Generic Duna Andina Integración product # Generic Brumafirme product # Generic Coraloeste Digital product # Generic Cima Boreal Electrónica product # Generic Estelalitoral product # Generic Calizaponiente Equipos product # Generic Prismaponiente Soluciones product # Generic Cobremenor product # Generic Olmo Costera Sistemas product # Generic Medición Ribera Ámbar product # Generic Tecnología Fresno Andina product # Generic Estelaoeste product # Generic Vegaoeste product # Generic Calizacentral Electrónica product # Generic Laboratorios Cumbre Boreal product # Generic Miradororiental product # Generic Arroyo Mayor Equipos product # Generic Cobreponiente product # Generic Sensores Ladera Clara product # Generic Jarasilvestre product # Generic Naranjoserrana Sistemas product # Generic Brumasur product # Generic Peñascosur product # Generic Sierraámbar Instrumentación product # Generic Soluciones Neblina Este product # Generic Controles Ladera Litoral product # Generic Sendacentral product # Generic Integración Canto Mayor product # Generic Naranjoclara Soluciones product # Generic Telemetría Ribera Mayor product # Generic Brumaserrana product # Generic Coralcostera Automatización product # Generic Conectividad Fresno Menor product # Generic Tecnología Cumbre Nueva product
+<Q> ¿Qué persona de IoTProvider conoce a Brumacentral?
+<R>Beatriz Rey Gil
+<G> Brumacentral | Beatriz Rey Gil
+<Q>¿Que hace Automatización Ribera Firme?
+<R>Familia-IoT-024| Router| Industrial| Categoria-IoT-029
+<G> Automatización Ribera Firme | Generic Automatización Ribera Firme product # Familia-IoT-024
+<Q>¿De que pais es Jaraandina?
+<R>UK
+<G> Jaraandina | UK
+<Q>¿Quien hace el dispositivo VX407-0164?
+<R>Vegamayor
+<G> VX407-0164 | Vegamayor
+<Q>¿que hace Duna Menor Automatización?
+<R>Familia-IoT-068| Categoria-IoT-073
+<G> Duna Menor Automatización | Generic Duna Menor Automatización product # Familia-IoT-068
+<Q> ¿Qué correos de contacto de Velaaustral Ingeniería figuran en el catálogo?
+<R> c.ortega.castano@velaaustralingenieria.example | l.padilla.conde@velaaustralingenieria.example | a.palacios.cruz@velaaustralingenieria.example
+<G> Velaaustral Ingeniería | c.ortega.castano@velaaustralingenieria.example; l.padilla.conde@velaaustralingenieria.example; a.palacios.cruz@velaaustralingenieria.example
+<Q>¿Que empresas hacen modems?
+<R> Instrumentación Cumbre Poniente | Peñasconorte | Tecnología Neblina Andina | Telemetría Albor Menor | Cima Silvestre Ingeniería | Naranjofirme Conectividad | Farosilvestre Automatización | Loma Este Sensores | Sierraverde Telemetría | Miradorviva | Duna Poniente Tecnología
+<G>  Modem | Instrumentación Cumbre Poniente # Peñasconorte # Tecnología Neblina Andina # Telemetría Albor Menor # Cima Silvestre Ingeniería # Naranjofirme Conectividad # Farosilvestre Automatización # Loma Este Sensores # Sierraverde Telemetría # Miradorviva # Duna Poniente Tecnología | Generic Instrumentación Cumbre Poniente product # Generic Peñasconorte product # Generic Tecnología Neblina Andina product # Generic Telemetría Albor Menor product # Generic Cima Silvestre Ingeniería product # Generic Naranjofirme Conectividad product # Generic Farosilvestre Automatización product # Generic Loma Este Sensores product # Generic Sierraverde Telemetría product # Generic Miradorviva product # Generic Duna Poniente Tecnología product
+<Q>¿Que hace Instrumentación Cumbre Poniente?
+<R>Familia-IoT-024| Router| Categoria-IoT-027| Services| Categoria-IoT-034
+<G> Instrumentación Cumbre Poniente | Generic Instrumentación Cumbre Poniente product # Familia-IoT-024 # Services
+<Q>¿De que pais es Sierrafirme Conectividad?
+<R>Spain
+<G> Sierrafirme Conectividad | Spain
+<Q>¿Qué persona de IoTProvider conoce a Sierrafirme Conectividad?
+<R> Olivia Hidalgo Román
+<G> Sierrafirme Conectividad | Olivia Hidalgo Román
+<Q>¿Que empresas ofrecen servicios de diseño UX?
+<R>Jaraviva|Brumaazul|Ingeniería Fresno Oeste|Calizamayor Medición|Veganueva|Naranjoaustral Tecnología|Redes Albor Dorada|Prismaandina Sensores|Peñascoaustral|Peñascofirme|Olmo Mayor Soluciones|Medición Neblina Norte
+<G> Categoria-IoT-035 | Jaraviva # Brumaazul # Ingeniería Fresno Oeste # Calizamayor Medición # Veganueva # Naranjoaustral Tecnología # Redes Albor Dorada # Prismaandina Sensores # Peñascoaustral # Peñascofirme # Olmo Mayor Soluciones # Medición Neblina Norte | Generic Jaraviva product # Generic Brumaazul product # Generic Ingeniería Fresno Oeste product # Generic Calizamayor Medición product # Generic Veganueva product # Generic Naranjoaustral Tecnología product # Generic Redes Albor Dorada product # Generic Prismaandina Sensores product # Generic Peñascoaustral product # Generic Peñascofirme product # Generic Olmo Mayor Soluciones product # Generic Medición Neblina Norte product
+<Q>¿En que empresa trabaja Darío Prieto Ferrer?
+<R>Umbral Oeste Conectividad
+<G> Umbral Oeste Conectividad | Darío Prieto Ferrer d.prieto.ferrer@nr1xxxxxxx.umbraloesteconectividad.example
+<Q> ¿Qué empresas tienen a Celia Cabrera Durán como contacto de IoTProvider?
+<R> Arroyo Ámbar Dispositivos | Juncooeste Digital
+<G> Celia Cabrera Durán | Arroyo Ámbar Dispositivos # Juncooeste Digital
+<Q>¿Que hace Roble Poniente Tecnología?
+<R>Services| Categoria-IoT-031| Categoria-IoT-032| Categoria-IoT-033| Categoria-IoT-034| Categoria-IoT-036| Categoria-IoT-038
+<G> Roble Poniente Tecnología | Generic Roble Poniente Tecnología product # Services
+<Q>¿En que empresa trabaja Fabián Soto Pascual?
+<R>Controles Albor Mayor
+<G> Controles Albor Mayor | Fabián Soto Pascual f.soto.pascual@controlesalbormayor.example
+<Q>¿Que hace Cima Poniente Medición?
+<R>Familia-IoT-102| Categoria-IoT-105
+<G> Cima Poniente Medición | Generic Cima Poniente Medición product # Familia-IoT-102
+<Q>¿Donde está basada Cima Poniente Medición?
+<R>UK
+<G> Cima Poniente Medición | UK
+<Q>¿Que hace Loma Oriental Electrónica?
+<R>Familia-IoT-102| Categoria-IoT-106
+<G> Loma Oriental Electrónica | Generic Loma Oriental Electrónica product # Familia-IoT-102
+<Q>¿De que pais es Loma Oriental Electrónica?
+<R>Israel
+<G> Loma Oriental Electrónica | Israel
+<Q>¿Hace Sierraboreal Industria dispositivos para control de tanques?
+<R>Sí
+<G> Sierraboreal Industria | Generic Sierraboreal Industria product
+<Q>¿Que contacto tiene IoTProvider en Miradorserrana?
+<R> s.aleman.vives@miradorserrana.example
+<G> Miradorserrana | s.aleman.vives@miradorserrana.example
+<Q>¿Donde trabaja Emilio Bueno Castro?
+<R>Veladorada Controles
+<G> Veladorada Controles | Emilio Bueno Castro e.bueno.castro@veladoradacontroles.example 
+<Q>¿Cual es la direccion de correo electrónico de Emilio Bueno Castro?
+<R>e.bueno.castro@veladoradacontroles.example
+<G> Veladorada Controles | Emilio Bueno Castro e.bueno.castro@veladoradacontroles.example 
+<Q>¿Que hace Electrónica Ladera Norte?
+<R>Services | Categoria-IoT-030 | Categoria-IoT-031 | Categoria-IoT-032 | Categoria-IoT-036
+<G> Electrónica Ladera Norte | Generic Electrónica Ladera Norte product # Services
+<Q>¿Que vende Olmo Costera Sistemas?
+<R>Tracker | Vehicle | Categoria-IoT-002 | Asset | Categoria-IoT-005 | Categoria-IoT-006
+<G> Olmo Costera Sistemas | Generic Olmo Costera Sistemas product # Tracker
+<Q>¿Que empresas conocemos que hacen módulos?
+<R> Peñascoazul | Instrumentación Cumbre Poniente | Industria Ribera Sur | Integración Ladera Austral | Coralsur Dispositivos | Estelanueva | Horizonte Firme Digital | Umbral Oriental Medición | Vegaserrana | Electrónica Cumbre Norte | Jaraazul | Peñascoboreal | Horizonte Serrana Automatización | Miradorcostera | Roble Boreal Medición | Prismaponiente Soluciones | Coralverde Integración | Loma Este Sensores | Peñasconueva | Prismacentral Medición | Faroaustral Tecnología | Digital Canto Costera | Roble Nueva Telemetría | Miradorviva | Duna Poniente Tecnología | Brumanueva
+<G>  Categoria-IoT-103 | Peñascoazul # Instrumentación Cumbre Poniente # Industria Ribera Sur # Integración Ladera Austral # Coralsur Dispositivos # Estelanueva # Horizonte Firme Digital # Umbral Oriental Medición # Vegaserrana # Electrónica Cumbre Norte # Jaraazul # Peñascoboreal # Horizonte Serrana Automatización # Miradorcostera # Roble Boreal Medición # Prismaponiente Soluciones # Coralverde Integración # Loma Este Sensores # Peñasconueva # Prismacentral Medición # Faroaustral Tecnología # Digital Canto Costera # Roble Nueva Telemetría # Miradorviva # Duna Poniente Tecnología # Brumanueva | Generic Peñascoazul product # Generic Instrumentación Cumbre Poniente product # Generic Industria Ribera Sur product # Generic Integración Ladera Austral product # Generic Coralsur Dispositivos product # Generic Estelanueva product # Generic Horizonte Firme Digital product # Generic Umbral Oriental Medición product # Generic Vegaserrana product # Generic Electrónica Cumbre Norte product # Generic Jaraazul product # Generic Peñascoboreal product # Generic Horizonte Serrana Automatización product # Generic Miradorcostera product # Generic Roble Boreal Medición product # Generic Prismaponiente Soluciones product # Generic Coralverde Integración product # Generic Loma Este Sensores product # Generic Peñasconueva product # Generic Prismacentral Medición product # Generic Faroaustral Tecnología product # Generic Digital Canto Costera product # Generic Roble Nueva Telemetría product # Generic Miradorviva product # Generic Duna Poniente Tecnología product # Generic Brumanueva product
+<Q>¿Que es el VX003-0002?
+<R>Tracker
+<G> VX003-0002 # Tracker
+<Q>¿Que empresas conocemos de Canada?
+<R>Loma Este Sensores | Coralcostera Automatización
+<G> Canada | Loma Este Sensores # Coralcostera Automatización
+<Q>¿Qué empresas del catálogo están en la Región Boreal 006?
+<R>Arroyo Ámbar Dispositivos
+<G> Región Boreal 006 | Arroyo Ámbar Dispositivos
+<Q>¿Coralcostera Automatización ofrece servicios de desarrollo de software?
+<R>No
+<G> Coralcostera Automatización | Generic Coralcostera Automatización product
+<Q>¿Cuantas empresas conocemos que hagan productos para agricultura?
+<R>15
+<G> Umbral Oeste Conectividad # Calizacostera Soluciones # Peñascoeste # Automatización Neblina Viva # Telemetría Canto Serrana # Peñasconorte # Miradorverde # Prismaandina Sensores # Jaracentral # Peñascoaustral # Prismadorada Controles # Arroyo Ámbar Dispositivos # Naranjoserrana Sistemas # Prismaazul Redes # Horizonte Verde Sensores | Familia-IoT-059 # Generic Umbral Oeste Conectividad product # Generic Calizacostera Soluciones product # Generic Peñascoeste product # Generic Automatización Neblina Viva product # Generic Telemetría Canto Serrana product # Generic Peñasconorte product # Generic Miradorverde product # Generic Prismaandina Sensores product # Generic Jaracentral product # Generic Peñascoaustral product # Generic Prismadorada Controles product # Generic Arroyo Ámbar Dispositivos product # Generic Naranjoserrana Sistemas product # Generic Prismaazul Redes product # Generic Horizonte Verde Sensores product
+<Q>¿Que empresas conocemos que hagan productos para agricultura?
+<R> Umbral Oeste Conectividad | Calizacostera Soluciones | Peñascoeste | Automatización Neblina Viva | Telemetría Canto Serrana | Peñasconorte | Miradorverde | Prismaandina Sensores | Jaracentral | Peñascoaustral | Prismadorada Controles | Arroyo Ámbar Dispositivos | Naranjoserrana Sistemas | Prismaazul Redes | Horizonte Verde Sensores
+<G>  Umbral Oeste Conectividad # Calizacostera Soluciones # Peñascoeste # Automatización Neblina Viva # Telemetría Canto Serrana # Peñasconorte # Miradorverde # Prismaandina Sensores # Jaracentral # Peñascoaustral # Prismadorada Controles # Arroyo Ámbar Dispositivos # Naranjoserrana Sistemas # Prismaazul Redes # Horizonte Verde Sensores | Familia-IoT-059 # Generic Umbral Oeste Conectividad product # Generic Calizacostera Soluciones product # Generic Peñascoeste product # Generic Automatización Neblina Viva product # Generic Telemetría Canto Serrana product # Generic Peñasconorte product # Generic Miradorverde product # Generic Prismaandina Sensores product # Generic Jaracentral product # Generic Peñascoaustral product # Generic Prismadorada Controles product # Generic Arroyo Ámbar Dispositivos product # Generic Naranjoserrana Sistemas product # Generic Prismaazul Redes product # Generic Horizonte Verde Sensores product
+<Q> ¿Qué persona de IoTProvider figura con nombre completo como contacto de Umbral Oeste Conectividad?
+<R> Juan Garcia
+<G>  Umbral Oeste Conectividad | Juan Garcia
+<Q>¿Que empresas conocemos que hagan relojes conectados?
+<R> Cima Este Instrumentación | Ingeniería Cumbre Azul | Equipos Canto Verde | Calizacentral Electrónica
+<G>  Reloj-conectado-015 | Cima Este Instrumentación # Ingeniería Cumbre Azul # Equipos Canto Verde # Calizacentral Electrónica | Generic Cima Este Instrumentación product # Generic Ingeniería Cumbre Azul product # Generic Equipos Canto Verde product # Generic Calizacentral Electrónica product
+<Q>¿Que empresas conocemos que hagan detectores de goteo?
+<R>Cobreoriental | Tecnología Fresno Andina
+<G> Categoria-IoT-042 | Cobreoriental # Tecnología Fresno Andina | Generic Cobreoriental product # Generic Tecnología Fresno Andina product
+<Q>¿Cobreoriental hace sensores Categoria-IoT-047?
+<R>Sí
+<G> Cobreoriental | Generic Cobreoriental product
+<Q>¿Que tipos de wearables conocemos?
+<R>Reloj-conectado-015| Reloj-infantil-conectado-016| Localizador-infantil-017| Botón-de-alerta-018| Dispositivo-para-mayores-019| Monitor-para-bebés-020| Ropa-de-trabajo-conectada-021| Gafas-conectadas-022|	Otros-wearables-023
+<G> Wearable
+<Q> ¿Qué hace Estelaverde?
+<R>Familia-IoT-068 | Categoria-IoT-077
+<G> Estelaverde | Generic Estelaverde product # Familia-IoT-068
+<Q>¿Calizacentral Electrónica es proveedor del servicio de Familia-IoT-059?
+<R>No
+<G> Calizacentral Electrónica | Generic Calizacentral Electrónica product
+<Q>¿Qué empresas conocemos que hagan ascensores?
+<R>Loma Silvestre Sistemas
+<G> Categoria-IoT-096 | Loma Silvestre Sistemas | Generic Loma Silvestre Sistemas product
+<Q> ¿Cuál es el identificador completo del módulo de Prismaaustral Ingeniería cuyo código termina en 0397?
+<R>VX444-0397
+<G>  Prismaaustral Ingeniería | VX444-0397
+<Q>¿Que dispositivos de Estelaámbar conocemos?
+<R>VX339-0405
+<G> Estelaámbar | VX339-0405
+<Q>¿Que ofrece Sierraclara Soluciones?
+<R> Familia-IoT-068 | Categoria-IoT-076 | Categoria-IoT-078
+<G>  Sierraclara Soluciones | Generic Sierraclara Soluciones product # Familia-IoT-068 # Categoria-IoT-076 # Categoria-IoT-078
+<Q>¿Que empresas conocemos que hagan dongles?
+<R>Miradorcostera|Cobreponiente|Loma Norte Controles|Controles Ladera Litoral|Instrumentación Cumbre Poniente|Duna Mayor Equipos
+<G> Categoria-IoT-027 | Miradorcostera # Cobreponiente # Loma Norte Controles # Controles Ladera Litoral # Instrumentación Cumbre Poniente # Duna Mayor Equipos | Generic Miradorcostera product # Generic Cobreponiente product # Generic Loma Norte Controles product # Generic Controles Ladera Litoral product # Generic Instrumentación Cumbre Poniente product # Generic Duna Mayor Equipos product
+<Q>¿Que contacto tiene Loma Norte Controles?
+<R>h.rojas.marquez@lomanortecontroles.example
+<G> Loma Norte Controles | h.rojas.marquez@lomanortecontroles.example
+<Q>¿En que empresa trabaja Rocío Pastor Expósito?
+<R>Arroyo Ámbar Dispositivos
+<G> Arroyo Ámbar Dispositivos | Rocío Pastor Expósito
+<Q> ¿Qué empresas conocemos que hagan dispositivos de salud?
+<R>Peñascosilvestre| Sendaponiente|Arroyo Oriental Electrónica
+<G> Peñascosilvestre # Sendaponiente # Arroyo Oriental Electrónica | Health # Generic Peñascosilvestre product # Generic Sendaponiente product # Generic Arroyo Oriental Electrónica product
+<Q>¿Que empresas conocemos que hagan dispositivos de Health?
+<R>Peñascosilvestre| Sendaponiente|Arroyo Oriental Electrónica
+<G> Peñascosilvestre # Sendaponiente # Arroyo Oriental Electrónica | Health # Generic Peñascosilvestre product # Generic Sendaponiente product # Generic Arroyo Oriental Electrónica product
+<Q> ¿Conocemos alguna compañía que se llame Referencia Peloria 012?
+<R>No
+<G>

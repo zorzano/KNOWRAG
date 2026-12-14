@@ -1,0 +1,4064 @@
+{
+  "commit": "c1ad5a643205c56aed52fffea6fea582ef58be2a",
+  "config_sha256": "444e576480a2d52925b376bedc9bc2d3c0e98fee431d85b2da7eb0ec8469e3a8",
+  "seed": 20261209,
+  "confidence_level": 0.95,
+  "resamples": 10000,
+  "numpy_version": "1.26.1",
+  "groups": [
+    {
+      "benchmark": "IRN",
+      "modality": "literal",
+      "model": "meta-llama/llama-3.1-70b-instruct",
+      "corpus": {
+        "filename": "questionsIRN.2.txt",
+        "sha256": "e47dc3d2fafe699d4dccd443f9e89b86fccf0e1d94b9250ff6572b5574ba7c15"
+      },
+      "runs": [
+        {
+          "configuration": "F000",
+          "execution": "execution_2611282321",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "14e4b638c1e0e79317dcf70b2714e1a4f8713ca9fe609abceb8d28f536b422f4"
+        },
+        {
+          "configuration": "F000",
+          "execution": "execution_2611282324",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "158731733150e5b329f0174af87d430c9289e05cb21772d92d0950e73f650465"
+        },
+        {
+          "configuration": "F000",
+          "execution": "execution_2611282329",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "028637a1b28098a1bf7bcf8e91150ac102b40eb2de22b5e8f43b0e95cbb3c8d1"
+        },
+        {
+          "configuration": "F000",
+          "execution": "execution_2611282333",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "42f54495a51b2f0ee3f302e85748cb8a9c87a0fe5efd469ee3fe20806ebd8e2c"
+        },
+        {
+          "configuration": "F000",
+          "execution": "execution_2611282336",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0311b0daae1697360f0603b2214af059c2689f77ecd4a5b274b0427e9edc3c3e"
+        },
+        {
+          "configuration": "F001",
+          "execution": "execution_2611282345",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "05a6fcb322be8bf7e47d1818acfb5211b6610f184d2ddedfaed5a9f127d7b2ec"
+        },
+        {
+          "configuration": "F001",
+          "execution": "execution_2611282348",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0097ab217d7c7dddd58118672db90772aee10ed3988bffc5f6f9ae882b307a4d"
+        },
+        {
+          "configuration": "F001",
+          "execution": "execution_2611282351",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "22c63d11f7d0feed2c9f64b36933cc1b9f5b4cd4ef56b1905908f7a1ccd90490"
+        },
+        {
+          "configuration": "F001",
+          "execution": "execution_2611282354",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "011bb9dc003dc8b0829d0e4ffba6148cfd3e15bfb07c5a59c4f29073c0d11366"
+        },
+        {
+          "configuration": "F001",
+          "execution": "execution_2611282357",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4715a1db1ee0e01f2b0c99113c203d03906e4ea75cfc9ae75341e935e2c2bb57"
+        },
+        {
+          "configuration": "F002",
+          "execution": "execution_2611290001",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9d50043d0d5b6fa20f14080f975748135ba2e4c0227151bd2f453effe9fa0737"
+        },
+        {
+          "configuration": "F002",
+          "execution": "execution_2611290005",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "cf0e719bc54004575f6aaa9afc6b6d742e2bf58680799216ff0039ff79a3d19c"
+        },
+        {
+          "configuration": "F002",
+          "execution": "execution_2611290009",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "18d9e75a5616f9f3e6e12a12f3db8d70a8d1946df7e4f019003916c7eba9b334"
+        },
+        {
+          "configuration": "F002",
+          "execution": "execution_2611290013",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "978d9e1a5ab6e2c1b02edcd0d52c4d27e2428a0beac7261a58742df6dfe7ea16"
+        },
+        {
+          "configuration": "F002",
+          "execution": "execution_2611290017",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8d13082802c23517cf2123a6abaca5e5af85aa9b783cac503144dde4e3a66ef3"
+        },
+        {
+          "configuration": "F003",
+          "execution": "execution_2611290022",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "01ec6dfbfc47890acd768b714d97fbd90465d24b6f84b36c3eed529b750b70f8"
+        },
+        {
+          "configuration": "F003",
+          "execution": "execution_2611290036",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c908c05b06fe6ec9133f7e0dc504785a2751565aab7ea8762a6b695da82a6390"
+        },
+        {
+          "configuration": "F003",
+          "execution": "execution_2611290047",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f0cc7d777d55c6ab22bcd4da720a6a2c484978cdbd10721a9cff7b7d539ca523"
+        },
+        {
+          "configuration": "F003",
+          "execution": "execution_2611290058",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c169bfad4228aefc90593623e1a629ad6619225ffe2a52a3cc99ac42c508ad0c"
+        },
+        {
+          "configuration": "F003",
+          "execution": "execution_2611290110",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "500f99d87b3f8d184b62d374b4876886b1dceebf3251402db8b56ffc1bd344c9"
+        },
+        {
+          "configuration": "F004",
+          "execution": "execution_2611290118",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4a9b26e801bdf2813c5ba28e13706f539f9e407c8b1d6d67159f0a5d41d242db"
+        },
+        {
+          "configuration": "F004",
+          "execution": "execution_2611290131",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e44337f9313cdb4b8a0afd996a178f97680da30d6c18badb52a9f4ef315b417a"
+        },
+        {
+          "configuration": "F004",
+          "execution": "execution_2611290144",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "074524dd3f1c61b29365d75a822a8e78146ba60d7678193e3b0bb3f90b5ff80e"
+        },
+        {
+          "configuration": "F004",
+          "execution": "execution_2611290203",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0ea6b67379c802d2d02df608dd9a670fddfd90f0ab547741ab871ec910a2cf1a"
+        },
+        {
+          "configuration": "F004",
+          "execution": "execution_2611290210",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c1fc91fa8f0435c4aec5d7dd6ad2d7c99f9088b0b9dd472cfec1e902d59b0204"
+        },
+        {
+          "configuration": "F005",
+          "execution": "execution_2611290224",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aec75e5a28facd3f9969c20a85ec24e7197c01d4e29e5324e6f685d481c9dfe0"
+        },
+        {
+          "configuration": "F005",
+          "execution": "execution_2611290232",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "128a4c3800b004b77b1b716e0764d54f5d0f549136a893b6065d5ab93b4df5ba"
+        },
+        {
+          "configuration": "F005",
+          "execution": "execution_2611290246",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0408f16378407f26f9e57bb8ecacd1ad7abc8d7e8c8097ab7c776a5b9dea599a"
+        },
+        {
+          "configuration": "F005",
+          "execution": "execution_2611290254",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4f4c4e3ea4cb1a89b43a3e9c8ed94bc7178589e178582bad3b17497d8a95eada"
+        },
+        {
+          "configuration": "F005",
+          "execution": "execution_2611290302",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "740911ce7a213f9a6234dd7a155d4984a3fa4d026e84fe9a2f839a16b9c84b7d"
+        },
+        {
+          "configuration": "F006",
+          "execution": "execution_2611290308",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "11132e0b4dcdc8561c3c97e9cf5b5aea66916fde867466f61ed6210c33aa6734"
+        },
+        {
+          "configuration": "F006",
+          "execution": "execution_2611290314",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e487fb19f538c68a9fd5ea0a1a3ebd1899afd4f2d231a0c05acf1342f54a0d57"
+        },
+        {
+          "configuration": "F006",
+          "execution": "execution_2611290321",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "26c7f1451875517d5443c53b77a14e36c00057e25ada3faf5ab1ffc260fbd98f"
+        },
+        {
+          "configuration": "F006",
+          "execution": "execution_2611290333",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "60d5c73c0ed8c5c6eca0bd5959c68e16ffe73dd17cbb073df49d02a63d1d1cb7"
+        },
+        {
+          "configuration": "F006",
+          "execution": "execution_2611290345",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ef1848ade3bdf39e7a9292a6677c73913f81c2aff16b181ababf3804c09cc284"
+        },
+        {
+          "configuration": "F007",
+          "execution": "execution_2611290359",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "69022431d396cf29d15b6ac7beecf51dab053a235019817eaaf017e7a67e75e1"
+        },
+        {
+          "configuration": "F007",
+          "execution": "execution_2611290409",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fd36067ec89c5fd0cfeeea597e16dc3fabf3a1987fd392b392b24b37f22812e9"
+        },
+        {
+          "configuration": "F007",
+          "execution": "execution_2611290417",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bf31ac980481977de8bc89a68e33af840f90d422cd7e8c4b9ff8ca98b7c286fb"
+        },
+        {
+          "configuration": "F007",
+          "execution": "execution_2611290431",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "92a718d3929b9a7bc1e8bb3a47d343e1e54e4edf5f941cd39bcfde7de5252cdd"
+        },
+        {
+          "configuration": "F007",
+          "execution": "execution_2611290438",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a170c79657c2b641b816bf59a483874cabe5300dd29b8680bb98029c711431ef"
+        },
+        {
+          "configuration": "F008",
+          "execution": "execution_2611290446",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7f66b1b23d935dc73b0cafa359d7cfbeabb12d73089178d95aeeb67865c652da"
+        },
+        {
+          "configuration": "F008",
+          "execution": "execution_2611290454",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b7537665645523fb52906b550cee1066251dcfccbb39206a0bd1128066e1287e"
+        },
+        {
+          "configuration": "F008",
+          "execution": "execution_2611290514",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4754d22dadee91e425c61c976110af69073ee57e47c3c3a58906f3fd848e56a1"
+        },
+        {
+          "configuration": "F008",
+          "execution": "execution_2611290528",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "744bdf6483c83e4b34808870b2dcf95abfda82d55fdadf5a503c73418ca413fc"
+        },
+        {
+          "configuration": "F008",
+          "execution": "execution_2611290537",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b180e3e168fd005d0c86aa52c4fb2f759010d866f95be4c201c369c2573a5497"
+        },
+        {
+          "configuration": "F009",
+          "execution": "execution_2611290549",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e43edebaa5305742211d2d1b627da0701fb898bfec27f5701c89b0be2900e7b6"
+        },
+        {
+          "configuration": "F009",
+          "execution": "execution_2611290555",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "10a87979bd1c2edda0c7d66f9cd53f0954c322706d2a30debb5720a86e9137f7"
+        },
+        {
+          "configuration": "F009",
+          "execution": "execution_2611290601",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eb789eb13386371aa00ce4a2f6f887df1b6700a74f175f0fa4c006e85ed86e59"
+        },
+        {
+          "configuration": "F009",
+          "execution": "execution_2611290607",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c4e975257bf0fe02d6f8f61d05d4cfb80bd69cd39ffdc2756bc627eb6183920f"
+        },
+        {
+          "configuration": "F009",
+          "execution": "execution_2611290619",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8b733627c52a9b3a9ae4ffa2353b42a798460a992cacee6975315086618730b3"
+        },
+        {
+          "configuration": "F010",
+          "execution": "execution_2611290627",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e614c706f353ad8e4d40ffe78e2fd062cd5031ab7947b6445994820aa576c67c"
+        },
+        {
+          "configuration": "F010",
+          "execution": "execution_2611290634",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "78f8d8e85b3a3ae29f6baebe5a9901911f610f1ecd863f150c467f47162f612b"
+        },
+        {
+          "configuration": "F010",
+          "execution": "execution_2611290648",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "72d6c733621c55add9cf9d411474a8393827e2a8d60d6d2c7c04684eb00b361c"
+        },
+        {
+          "configuration": "F010",
+          "execution": "execution_2611290656",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a63999f512ba6cd36cbd24c810da63222542b888ade26b9f39115462edb99c28"
+        },
+        {
+          "configuration": "F010",
+          "execution": "execution_2611290710",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1de4b6b1c337f5765044f2b1fc1950e2ae69904a8832dd4c26ece9fa23f2aae7"
+        },
+        {
+          "configuration": "F011",
+          "execution": "execution_2611290730",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "22461512cb8d0e7e355962128f414812a142167fc7edb1339842dae235fb2265"
+        },
+        {
+          "configuration": "F011",
+          "execution": "execution_2611290738",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "244c105bd8e4e2fe4b690174eda531535d665a54c0613b3df84661fc1ccd9b62"
+        },
+        {
+          "configuration": "F011",
+          "execution": "execution_2611290746",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aa1804d5ccb26e26edb457c6850658e6078c694d48885ebb5362f69199eb78cc"
+        },
+        {
+          "configuration": "F011",
+          "execution": "execution_2611290754",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3106f5751db15b9b4cebf7c874480706353c0b2d6b4bc2b5d9b5e2576ebacfea"
+        },
+        {
+          "configuration": "F011",
+          "execution": "execution_2611290803",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "66003c23f7581742d9c6179cfbd6891d9dc0c6fedfb326110d886f0a9aa22be3"
+        },
+        {
+          "configuration": "F012",
+          "execution": "execution_2611290811",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4e86b7b0ffac0084ccf36107fd85ffacd90d4de838c5b923031bf167ead69e35"
+        },
+        {
+          "configuration": "F012",
+          "execution": "execution_2611290819",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1119e4d58949c2d9aa9a76e3cd959d8dc73a1bac2def382761f6c8315514b80d"
+        },
+        {
+          "configuration": "F012",
+          "execution": "execution_2611290827",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f622d41a42757cf3ea68773fc10446d9a44e8f9dfc912e9071d33b8727eb279b"
+        },
+        {
+          "configuration": "F012",
+          "execution": "execution_2611290836",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "10faf51ac3e7624f37c5d5aefcbee8072a989c341e5d248b24d93f0b6a0a61f0"
+        },
+        {
+          "configuration": "F012",
+          "execution": "execution_2611290844",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d96ea0b5935aae5b46c42f502ce71719b41bdfa0f89455cc8807de4a897a8e80"
+        },
+        {
+          "configuration": "F013",
+          "execution": "execution_2611290854",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "10def1c7d85bc83922e64b516b50ae1290fcaaa734d482fb5f4192aa5aa44d2e"
+        },
+        {
+          "configuration": "F013",
+          "execution": "execution_2611290904",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9323a39048593947f0a2a3716d47404c4d531abb42ac5d8fc67aad0984b4b4ca"
+        },
+        {
+          "configuration": "F013",
+          "execution": "execution_2611290914",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e555e43f30e7e8e0685570ed90ec18e439eea89395c86509fba052288a70fd50"
+        },
+        {
+          "configuration": "F013",
+          "execution": "execution_2611290924",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "afdd035e96abfaeadbc2d3593da8c507ae17384d242db0c1c1607b6a6ad30e44"
+        },
+        {
+          "configuration": "F013",
+          "execution": "execution_2611290935",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "043265edf1926600122ee214c55bcd1c2fab7f3ddedf75fbcad1c8ab0f5dd49f"
+        },
+        {
+          "configuration": "F014",
+          "execution": "execution_2611290946",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fec2b103d021eeee358437610c70a90dda429cb8cc0e2d58e6089df7056f7bd4"
+        },
+        {
+          "configuration": "F014",
+          "execution": "execution_2611290956",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6e209db545054c73bf50fc13a73c2df12b7d22faabb6da22839ead92b63272e7"
+        },
+        {
+          "configuration": "F014",
+          "execution": "execution_2611291007",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9209947c68b9251bea8b1ea7bb04f55a73691098c95851d1b62e272db826003a"
+        },
+        {
+          "configuration": "F014",
+          "execution": "execution_2611291017",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7324971484cd658134fc619019b644ae8c8b245a6b19944b9f52bbdad1608ba9"
+        },
+        {
+          "configuration": "F014",
+          "execution": "execution_2611291033",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "75b6cedfac60017846852e776117747f97617f54edaef1a9238a04108811b3d6"
+        },
+        {
+          "configuration": "K001",
+          "execution": "execution_2611291039",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b74a5cdb16b6da2f9d1423d286bd27f7f7dd8d484fd781c98a65fcba7a332581"
+        },
+        {
+          "configuration": "K001",
+          "execution": "execution_2611291044",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c7deddf1beb44173f18e9f96a2096dd7acb12871de1cd637c15f5f9690926f73"
+        },
+        {
+          "configuration": "K001",
+          "execution": "execution_2611291051",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2a5d39f88a97dc0b8a590d6ce8e927f4151ef02fa85e3294144917053db58ba0"
+        },
+        {
+          "configuration": "K001",
+          "execution": "execution_2611291056",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4df355bc79a83ea30a1574c31ed5a05f51e5e4aa660ef78af065480ef8b5b9bf"
+        },
+        {
+          "configuration": "K001",
+          "execution": "execution_2611291101",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c8c956aa519847ede289a3a443afa9252424226bd8306752a7e91bee2fccf03e"
+        },
+        {
+          "configuration": "K002",
+          "execution": "execution_2611291111",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b0725c7b0143e581b866c24775273295c4625632a94f267226746549cc0963db"
+        },
+        {
+          "configuration": "K002",
+          "execution": "execution_2611291120",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "76bb6478c7e3ccc68ae59ebf30456c82dbe36e1ae716335849062f61f7b92715"
+        },
+        {
+          "configuration": "K002",
+          "execution": "execution_2611291131",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "972a9ff5f3a4f7dd97551caf0efea603d655be3d318583457c1b6f9a03e9ef9f"
+        },
+        {
+          "configuration": "K002",
+          "execution": "execution_2611291140",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9711708b8711254175a00bbe08e4e327d84c01c5911dcd6e23788db109ddb2f0"
+        },
+        {
+          "configuration": "K002",
+          "execution": "execution_2611291149",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aafc2e1c2afebba41763825a96d2e454f32c3c6d8e5813d6d449da67974dafa2"
+        }
+      ]
+    },
+    {
+      "benchmark": "IRN",
+      "modality": "literal",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "corpus": {
+        "filename": "questionsIRN.2.txt",
+        "sha256": "e47dc3d2fafe699d4dccd443f9e89b86fccf0e1d94b9250ff6572b5574ba7c15"
+      },
+      "runs": [
+        {
+          "configuration": "F100",
+          "execution": "execution_2611282330",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e57eddc391950bc2cd753182a2e6549a8741f4e7b1d6491556df36515a773fac"
+        },
+        {
+          "configuration": "F100",
+          "execution": "execution_2611282351",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "532bf5061af7f59a3775c6c6267a27b5d6259c90d24b8f680537bc9cbe294eb8"
+        },
+        {
+          "configuration": "F100",
+          "execution": "execution_2611290015",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "09304061782c3d2a0639c3b845431663d48143b00cca0cccec26de7a954a389f"
+        },
+        {
+          "configuration": "F100",
+          "execution": "execution_2611290031",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "236639ebc587a0d199a52a74089983266c390d8c18d76b6971a5c009e281c30c"
+        },
+        {
+          "configuration": "F100",
+          "execution": "execution_2611290048",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ac596e2fbffa2120d2e2a57fa4b4950d946a7dbb5fad2d98284cf3c86e34c187"
+        },
+        {
+          "configuration": "F101",
+          "execution": "execution_2611290052",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fb6a3effdad858e52bbe7afcfe6a6c8fef54f319c7c10fb128209c92b13545b7"
+        },
+        {
+          "configuration": "F101",
+          "execution": "execution_2611290054",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e2c049b175d8daa996f1d6ba71e0e0ca3d2a92ed035438be557da8b2a9799e0e"
+        },
+        {
+          "configuration": "F101",
+          "execution": "execution_2611290057",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b7d24cd0b0a6614665314af9be4d5f8e6c2cddea384122e8c38ce4515183f09b"
+        },
+        {
+          "configuration": "F101",
+          "execution": "execution_2611290101",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "76feb8560d5af6fb287126dba3b469147d83e003d638702740b28ce6bcc2f6f2"
+        },
+        {
+          "configuration": "F101",
+          "execution": "execution_2611290104",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "cb740124363678d8ae888c542b887b0947bd45d8440884ad9b399ee83901602f"
+        },
+        {
+          "configuration": "F102",
+          "execution": "execution_2611290107",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6bee723d07f484618295be2a1dc5633a702ae687ed62aa0423b81ee37af95c9d"
+        },
+        {
+          "configuration": "F102",
+          "execution": "execution_2611290110",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5526f964df6fbf4e82a621b705b88a6776eb43f0b7259dcb31db042611361e50"
+        },
+        {
+          "configuration": "F102",
+          "execution": "execution_2611290113",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "16d8227615e1059899fa46654d8f11eec34c22af75b5499ec213c5490ec7846e"
+        },
+        {
+          "configuration": "F102",
+          "execution": "execution_2611290116",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1a5ceeb0e3f9a26948cf9225d0271ea3bce7271fc8b3ed6e40bb264baf8feea6"
+        },
+        {
+          "configuration": "F102",
+          "execution": "execution_2611290120",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5bb1131979a76192ad2d684786272c2a6315a74a707729e7a89dd028df2e3125"
+        },
+        {
+          "configuration": "F103",
+          "execution": "execution_2611290124",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0bfd0389c95ec01dbce7d5e9ec10cd2911b3ac777b939af3427d1fea4fea3a1a"
+        },
+        {
+          "configuration": "F103",
+          "execution": "execution_2611290129",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "76cc84d9769d5607622c2ee16c85767fc973b8b0fed9de48f6e3f0e359c81b39"
+        },
+        {
+          "configuration": "F103",
+          "execution": "execution_2611290135",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "61dcd656844c6607141da49e044ffe4f47062f58441bdeaefc9524742859aa0b"
+        },
+        {
+          "configuration": "F103",
+          "execution": "execution_2611290138",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "637ee4f96afa7120faeb39df18dc20899f47a1b9256a02a46e40fbf4c50e7f64"
+        },
+        {
+          "configuration": "F103",
+          "execution": "execution_2611290142",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b3e42dc26f971ee764c5fc9c5a465cec733ef240212840591866df1fa47fe56e"
+        },
+        {
+          "configuration": "F104",
+          "execution": "execution_2611290148",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "45dbbe6ab56288ddd83960109fa46b985b84222b05f0ec9c3d352c5b5a871f6f"
+        },
+        {
+          "configuration": "F104",
+          "execution": "execution_2611290153",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ea3b711e1f60039e695d028703667c95441ec3b4557162097962919e681c6822"
+        },
+        {
+          "configuration": "F104",
+          "execution": "execution_2611290200",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "af2db83cecb6630e6f590e7a66bc1698e8298f3bfb81522301ab4eaf61f3db06"
+        },
+        {
+          "configuration": "F104",
+          "execution": "execution_2611290207",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d3ccb5a3dedb7ffd7c9b80ccafdc27826e68051441335aac3d9c2d4e201b4868"
+        },
+        {
+          "configuration": "F104",
+          "execution": "execution_2611290214",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0dd79aa40d7cbe2c6f7bd0726f1cfeccaf36d58119ec7a9fab49072aa5262a23"
+        },
+        {
+          "configuration": "F105",
+          "execution": "execution_2611290224",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "290255647db45f59d5743203271a0d45174c73c92bab36a1344bde7b2a5a8199"
+        },
+        {
+          "configuration": "F105",
+          "execution": "execution_2611290236",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eb96bbaf5c9b4e1c6137e64af619a189cd286dcaa87d55e71f2038a6687a8f34"
+        },
+        {
+          "configuration": "F105",
+          "execution": "execution_2611290248",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1c1e8bdd8ccc5a5f11e58c03ed36e70131310490f0ef3e1e505e41fa518eb2c1"
+        },
+        {
+          "configuration": "F105",
+          "execution": "execution_2611290258",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "533c5b74d85b25ad360995649ba14dce093cf2ee3fe7633a55da1a47e03f12f1"
+        },
+        {
+          "configuration": "F105",
+          "execution": "execution_2611290310",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c54aa711ebf72cf59f071fb2c9dabeef5297062887c38bda63db54f675ff191c"
+        },
+        {
+          "configuration": "F106",
+          "execution": "execution_2611282322",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bd9ed09510a6f4e4bb996993a73bccee03fb750794f3299b873998b79784eb8e"
+        },
+        {
+          "configuration": "F106",
+          "execution": "execution_2611282327",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3e858a30e8c0fdecdf8a0b28c828f8cd07c2b96d9efba08c8560bdab2401bcc2"
+        },
+        {
+          "configuration": "F106",
+          "execution": "execution_2611282336",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d1dba58660549ae2686ecbef833905d83b3bd2f79ecf6f30cb07f8209d210cf1"
+        },
+        {
+          "configuration": "F106",
+          "execution": "execution_2611282340",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0a9bfca5a89034419108c8de164616c4c83397cbfca0f6bc23bf52ba03a6b5d9"
+        },
+        {
+          "configuration": "F106",
+          "execution": "execution_2611282346",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dc63f38ee12435509bff8600bfcf83fa8895849faf8767648a0bab98af420923"
+        },
+        {
+          "configuration": "F107",
+          "execution": "execution_2611282356",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1458550e59e8f642ed72f9a9637098e941e6634840176e2942ecb3db549c32c3"
+        },
+        {
+          "configuration": "F107",
+          "execution": "execution_2611290005",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8cea4ae1cfc1ffafa509416a68566efd48b7bf9bae65b1e830b0182b3c50380e"
+        },
+        {
+          "configuration": "F107",
+          "execution": "execution_2611290013",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a9735406bc0d1839643aa29e950a66ff7a2145115ff7a0149e241e5c1b9dde85"
+        },
+        {
+          "configuration": "F107",
+          "execution": "execution_2611290023",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ef55c352033cd9f4016857cc38611a4662af803089df92d8465be727252dbcb4"
+        },
+        {
+          "configuration": "F107",
+          "execution": "execution_2611290030",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "90f3cd2357e5515305c5d28868791c711917a84b32659c32f8929e17bdf6c3d5"
+        },
+        {
+          "configuration": "F108",
+          "execution": "execution_2611290051",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "33d3e72009c7058b1f698930a8d121c305a4e1f5a8679d466f33a5c9f6d7357a"
+        },
+        {
+          "configuration": "F108",
+          "execution": "execution_2611290113",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1cbe414167894a9fe5d89af51849892cda79667a186c33d6bb5464dcfc5e2d44"
+        },
+        {
+          "configuration": "F108",
+          "execution": "execution_2611290133",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dc73edee328ba93a6c0e764a62bccdd7232afe6a6d532bfc7df42f1490dda0f1"
+        },
+        {
+          "configuration": "F108",
+          "execution": "execution_2611290152",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2756ec15854d11f10d22d69915ece8606dde464f5b94abb6ba0bad8fca91d520"
+        },
+        {
+          "configuration": "F108",
+          "execution": "execution_2611290211",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "868b160bb609b8e7190e3d2555c6070bd4110289cfa04fed1b9b74cfbd262cc9"
+        },
+        {
+          "configuration": "F109",
+          "execution": "execution_2611290215",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1389ee00c44ed675ed373931e940bbef6ac2c6e5f74506a24352518ef52414dc"
+        },
+        {
+          "configuration": "F109",
+          "execution": "execution_2611290219",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fbd3a28f77afe6aa1930413cd46610c2ad91d2bf6468674fd0e85eb28a4551d5"
+        },
+        {
+          "configuration": "F109",
+          "execution": "execution_2611290224",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e57e6d146b021a419c9d8338cb7c58558576cf01aa59eb76cc25b7e4b06a7e3f"
+        },
+        {
+          "configuration": "F109",
+          "execution": "execution_2611290229",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a0c6b20b1bef8e63a08eaa06d023b3d537b7245569eee93f14492e670207bd40"
+        },
+        {
+          "configuration": "F109",
+          "execution": "execution_2611290233",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a225557369339de7e629c0d1d5fd29ff6a4476a8de4371867a29fde22b2054b7"
+        },
+        {
+          "configuration": "F110",
+          "execution": "execution_2611290241",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d9e6b1ff106cb0d8aa4981594d13238a613761ca457b800a9f478cb8c0ad0468"
+        },
+        {
+          "configuration": "F110",
+          "execution": "execution_2611290248",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "08dec9df727bf855cbbbacb5855e8ddb3c095600df798dfa3b32753754d0777e"
+        },
+        {
+          "configuration": "F110",
+          "execution": "execution_2611290255",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f7c2e0d7860803ec800a0b38262c41786a36c2036105d41546ef159d4a7da9dd"
+        },
+        {
+          "configuration": "F110",
+          "execution": "execution_2611290302",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "33d9b8791211e3d0b18d2d64fddabd30a47982bd959a44584657ebccd18d8ac7"
+        },
+        {
+          "configuration": "F110",
+          "execution": "execution_2611290310",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1f619e2f46bd6862c3a303b95cc9abc3ee23236c7eb60b6c93d6c5b9e31250e0"
+        },
+        {
+          "configuration": "F111",
+          "execution": "execution_2611290329",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5828e41298077a83a217f76482c24b04f120e71d01d2d74141a5a65ab2729ff8"
+        },
+        {
+          "configuration": "F111",
+          "execution": "execution_2611290349",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f538edaaf364ded5ca3d110af8902d77ff56e30f536aa18540376d6e52d845d1"
+        },
+        {
+          "configuration": "F111",
+          "execution": "execution_2611290407",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "95a1cede14aa822d5f99510dd7f500858b8754f46971f3cdc170e657f8777872"
+        },
+        {
+          "configuration": "F111",
+          "execution": "execution_2611290426",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7495d4eef2b795a41d7b38f7e3fd060e4e94f81e36e200f3a713041d08486f87"
+        },
+        {
+          "configuration": "F111",
+          "execution": "execution_2611290444",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bd837949bf4100d1b5a6ab7d811eb34e66278716e299070af6609e9d86db335b"
+        },
+        {
+          "configuration": "F112",
+          "execution": "execution_2611282329",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3f50d9b8c9026d1dcec2dc403740fa260d2cf6a7f14360edac215eae61012dad"
+        },
+        {
+          "configuration": "F112",
+          "execution": "execution_2611282338",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fb97fe7716a404cd52941f3cff572076ae8934fa236f159ce32c7bb2d91abc0d"
+        },
+        {
+          "configuration": "F112",
+          "execution": "execution_2611282347",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "01faa138a0898813a6f90617128e8d87e35d79e886faabec918c8c86aeeca3f9"
+        },
+        {
+          "configuration": "F112",
+          "execution": "execution_2611282357",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9aa2e44f51d9a1daecaa3c75444f9b321fb1e9ee999189fd47f59ccc634a6542"
+        },
+        {
+          "configuration": "F112",
+          "execution": "execution_2611290006",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c5933a511bdcc7164decd422ff2c4604fc3bcae6901667552194bba4b7e25c1e"
+        },
+        {
+          "configuration": "F113",
+          "execution": "execution_2611290020",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b794b82f9ad50fb60b165ae776ebeaf826e1bc6dda300d26f6c950f148db90b2"
+        },
+        {
+          "configuration": "F113",
+          "execution": "execution_2611290037",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1d49bc0ed6564be1b97cc0ffc4565f2106fd07f125ee9d5ded974bde58dea46d"
+        },
+        {
+          "configuration": "F113",
+          "execution": "execution_2611290053",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fb4db8137fb199fbb0d7cbb80dd38f493ae8a51fcf29beac18dc817142868e9c"
+        },
+        {
+          "configuration": "F113",
+          "execution": "execution_2611290113",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fcf086cb48e49977c23efaffc4d67194015cf497914c0dc36021727f088266a0"
+        },
+        {
+          "configuration": "F113",
+          "execution": "execution_2611290130",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7f9394becca6714f2b2e7e87c7b4e84a820e60564938ff2a79aa29e52395e8c5"
+        },
+        {
+          "configuration": "F114",
+          "execution": "execution_2611290201",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a02e0e3cdd1671dc4b2dc60ae9d6bf082e8b71df3d9e324201fb54f48369cca4"
+        },
+        {
+          "configuration": "F114",
+          "execution": "execution_2611290230",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2aacedc77d2ebaaa2400aa9241bcd7d0ed10cec8df7ebde1b0d85fbbbcee16c6"
+        },
+        {
+          "configuration": "F114",
+          "execution": "execution_2611290303",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d45650bed42967af8e10b18e21315bec9552e5e2c96b99cabc66abfd319bfe54"
+        },
+        {
+          "configuration": "F114",
+          "execution": "execution_2611290338",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9e79512802b62b8ee54d4f80f9c06a67eed2fec5d23634c8d230941d5c0d3d30"
+        },
+        {
+          "configuration": "F114",
+          "execution": "execution_2611290408",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c9b60aafffc0a9b87b38eb7695bc176e3294f990b5da607074054432ebb8a0c9"
+        },
+        {
+          "configuration": "K101",
+          "execution": "execution_2611290420",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d0eb34d1d46b13a142c8ba274d7186a56db94ba1bec53892efd1492313d63de2"
+        },
+        {
+          "configuration": "K101",
+          "execution": "execution_2611290429",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bbf23ec5198a4a06e198247e2857947aca126040dbc23b7b8006ef4c3a7da95d"
+        },
+        {
+          "configuration": "K101",
+          "execution": "execution_2611290440",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e9fd6a968a13c9307c58ed815cddc0db2984247a5d8fc4e36f82947d80c9bcc3"
+        },
+        {
+          "configuration": "K101",
+          "execution": "execution_2611290452",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c031a2714993c0885d4879e33927b2d488aa492d5bd820405e33366ea59911e1"
+        },
+        {
+          "configuration": "K101",
+          "execution": "execution_2611290501",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "423aad4ea42ea9efc96a2ed6eebf867aa1c216034dec04daccb1ee6748d49be2"
+        },
+        {
+          "configuration": "K102",
+          "execution": "execution_2611290514",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e56eb5df7b7bfed9a35f13cf0cda5b49f59be78add3fa39ee16d2a0059303c3f"
+        },
+        {
+          "configuration": "K102",
+          "execution": "execution_2611290530",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "db3a3b54501874c8f734f01e8e1271d1cc9b773569b9559ebc237e8bf5eb6c32"
+        },
+        {
+          "configuration": "K102",
+          "execution": "execution_2611290548",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a250759c2bfc5237e1806b3f94595d87ca72ccfc9c2d0d96d8f77c4a5a3ff2e5"
+        },
+        {
+          "configuration": "K102",
+          "execution": "execution_2611290606",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "af205aaf2e926bc1f6639a5d305fcdb1674e0ab1598bbda1609ee5052a15d486"
+        },
+        {
+          "configuration": "K102",
+          "execution": "execution_2611290620",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "34449301c6f291e28e7831136ea20897a2c7943578b860b7836d748126252f30"
+        }
+      ]
+    },
+    {
+      "benchmark": "IRN",
+      "modality": "literal",
+      "model": "qwen/qwen3-32b",
+      "corpus": {
+        "filename": "questionsIRN.2.txt",
+        "sha256": "e47dc3d2fafe699d4dccd443f9e89b86fccf0e1d94b9250ff6572b5574ba7c15"
+      },
+      "runs": [
+        {
+          "configuration": "F200",
+          "execution": "execution_2611290014",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f86e7f71bf5a8e0e67d5c80b4862ba6306e3db901519b615f9caabf71237df30"
+        },
+        {
+          "configuration": "F200",
+          "execution": "execution_2611290055",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "325ec3f81d4c7edd466414a25a5d753b660f48c4fa89fc0da75e3a99a06b3133"
+        },
+        {
+          "configuration": "F200",
+          "execution": "execution_2611290139",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b14cfeba830eeab121a4bed866dddab06b039edb11f11c22ebe3b7169ba8738a"
+        },
+        {
+          "configuration": "F200",
+          "execution": "execution_2611290227",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b4a0c6d0688a85ecb47dc44c4920105fd02b545241c62049ddcc3839cf1ddde3"
+        },
+        {
+          "configuration": "F200",
+          "execution": "execution_2611290335",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "11daa4779597e414aa948e92e954094f6f7668e974cc298d4d246d3073593587"
+        },
+        {
+          "configuration": "F201",
+          "execution": "execution_2611290357",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5f1863f38fa4e5603c2cee4dc1eb6e942b3485643691ddcab5bbc8c45e20706d"
+        },
+        {
+          "configuration": "F201",
+          "execution": "execution_2611290423",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fb19a7772354add82fe067253b501b598cf407c978696f2feb3d3d05c8d5d009"
+        },
+        {
+          "configuration": "F201",
+          "execution": "execution_2611290447",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4b85b87d88f738f3e9bc541046d74de1d0e9a37d05409d9dce798814bafb731a"
+        },
+        {
+          "configuration": "F201",
+          "execution": "execution_2611290510",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1ba2c6396d68e2542c65e25f01afb059579c4844f76e76a6b5c0692a931fdd44"
+        },
+        {
+          "configuration": "F201",
+          "execution": "execution_2611290534",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "12c633f3388cbc5bc241e2a2c338814d900b07f8f48606b78bd1ec7218772e21"
+        },
+        {
+          "configuration": "F202",
+          "execution": "execution_2611290606",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "75bb9045ffd59745207efcc5970ce96ffa5d31946050e935e17bea4002108b19"
+        },
+        {
+          "configuration": "F202",
+          "execution": "execution_2611290640",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e47445143970d05c2e6445c5b501bf785faa474d67ff64a4ab6d0478ada1fd56"
+        },
+        {
+          "configuration": "F202",
+          "execution": "execution_2611290710",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d83f4ec2dc55a868bb4578e06e67444f21b784b0366a5bac6c71548773f7bd23"
+        },
+        {
+          "configuration": "F202",
+          "execution": "execution_2611290746",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f00c90909512a0026b83cb79c15746f22f54085a97ae62f8e12a3dbf6fed5522"
+        },
+        {
+          "configuration": "F202",
+          "execution": "execution_2611290813",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dd3dae1e57db749df48637aa5430e73b69bfea9593c3014d2deb1d5b91e2e5d6"
+        },
+        {
+          "configuration": "F203",
+          "execution": "execution_2611290027",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4e63513ea57ee901a07588b33a0a88074ba10f773d01e8f683e381d4323ac7ea"
+        },
+        {
+          "configuration": "F203",
+          "execution": "execution_2611290129",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "be9f5c3dc7daeb23c0bbaf9b8c0a06cbff3592fef594ed61c52c01e2932782f2"
+        },
+        {
+          "configuration": "F203",
+          "execution": "execution_2611290217",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "505599dcca7b362fec666fe996ee0f4828ab0c125f30a2cecb16bf172e0eb1e1"
+        },
+        {
+          "configuration": "F203",
+          "execution": "execution_2611290328",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bd376fcbd8f912c2277017ca1cf852aec791f3e4c6bd96c0c4f67b9780b35f43"
+        },
+        {
+          "configuration": "F203",
+          "execution": "execution_2611290420",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8a399777105d2756b74cafee84ae8f53c87853b72b5fae1e09a1fb39b4cdc582"
+        },
+        {
+          "configuration": "F204",
+          "execution": "execution_2611290529",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fc1c392b9973e0def5e38175ea0e0ccdad58960f88d374a168f72ad620da49c6"
+        },
+        {
+          "configuration": "F204",
+          "execution": "execution_2611290643",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b036df1e73b88ae86bc91deb9d36840d2b80002a871d4fd4396b6528a65e9003"
+        },
+        {
+          "configuration": "F204",
+          "execution": "execution_2611290756",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f007f9b1367499c308c95ee4ea2623950dc3af60bf0ad3afe1fc0932896c57e7"
+        },
+        {
+          "configuration": "F204",
+          "execution": "execution_2611290903",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f63fbe94d90f0224d3b26287711c861c214acf7b055768b3bc6266a8c44fe02e"
+        },
+        {
+          "configuration": "F204",
+          "execution": "execution_2611291021",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7ca69279e2d9405059f2dce76eeb1a169650222bf820d2be4efee3455a8bc3b2"
+        },
+        {
+          "configuration": "F205",
+          "execution": "execution_2611290059",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8df1d0bff10632e101bc202e06e1d65f1d2edb0570279bcd003c60c8e38af988"
+        },
+        {
+          "configuration": "F205",
+          "execution": "execution_2611290226",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "23f562255066143ffb87ccf7a65d775c7a5ba257c87dae1a1ba71a9accbf81ed"
+        },
+        {
+          "configuration": "F205",
+          "execution": "execution_2611290356",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2a31b578439f06af1d66ba2ec03b91a0a82aca8abbff7f9313b0bfcfc1eb6513"
+        },
+        {
+          "configuration": "F205",
+          "execution": "execution_2611290516",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "28527dcb3cd3a7ddfa9a417d3e32cbd166113f7fe91aea6ffbf2bef4382f6a79"
+        },
+        {
+          "configuration": "F205",
+          "execution": "execution_2611290641",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0df094c8e98499402d612855a0f2a5d9f7ee5465b4eba453c9a37dcdeca950ef"
+        },
+        {
+          "configuration": "F206",
+          "execution": "execution_2611290742",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b7ca3ba6b860913d07ee898a22feb2a8c11e5c0cabe1a73807b4dfb3d0a268f0"
+        },
+        {
+          "configuration": "F206",
+          "execution": "execution_2611290837",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7c60ddd24d16505ba93dba9333af1dc8c6696128e7a6755e5c5dbb9bf9a61f8d"
+        },
+        {
+          "configuration": "F206",
+          "execution": "execution_2611290930",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ab46d883de7a4ae8a27d45a05cddaabe8475073ec9097197fb44b527853a2cfc"
+        },
+        {
+          "configuration": "F206",
+          "execution": "execution_2611291032",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2f2b611fd8f3498f6d2e15100fcb46b73be1c31248eadafeda78d9ee0636a4b8"
+        },
+        {
+          "configuration": "F206",
+          "execution": "execution_2611291123",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ce7567eb8d94ce35d51b4641c0e5ed6a487cfaa77b1a1188c973f97050f74656"
+        },
+        {
+          "configuration": "F207",
+          "execution": "execution_2611290058",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8be187755e0a29d33fb3b1ed0e75ee40d7d285f33ccc58b2a9af8e13b35dab46"
+        },
+        {
+          "configuration": "F207",
+          "execution": "execution_2611290216",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "518aa7a54a0a5091a23ff15bcb0ee0d241e9aac07c6c9df77c8aae83f7d58014"
+        },
+        {
+          "configuration": "F207",
+          "execution": "execution_2611290353",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5cf7e6c96118b2922ca8a5acdfbdde334fa674d67cd23c28db56df277d1f0c3c"
+        },
+        {
+          "configuration": "F207",
+          "execution": "execution_2611290509",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eb1dc1357793637edac047c857e4cdadb2c4a83d682ef8dc962caae98038ac2f"
+        },
+        {
+          "configuration": "F207",
+          "execution": "execution_2611290631",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "cc764c8becc2cb963818edd7a957b393a68a438908e50c4088a757b6a9c2c934"
+        },
+        {
+          "configuration": "F208",
+          "execution": "execution_2611290755",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c6d4dcaf557689c4aabe503d5fd258f7f13f06790da543a125b877c7a252e58d"
+        },
+        {
+          "configuration": "F208",
+          "execution": "execution_2611290912",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "046061b7522e17267b020f2fcfe312c707f23787ac6aaea8dd383cc787d7e151"
+        },
+        {
+          "configuration": "F208",
+          "execution": "execution_2611291041",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6e074222a1446a92d249310787574f2fb9661c68349aef5ffaaf13e4e8e4f23b"
+        },
+        {
+          "configuration": "F208",
+          "execution": "execution_2611291142",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9ff6b7b0df9da29de6a4bfe5166335ff8b7a09e152eac0e86b22bc41f1516515"
+        },
+        {
+          "configuration": "F208",
+          "execution": "execution_2611291257",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5323fd1d22cecb506ff342cf1cf9bb3d55f41727000758b096f257a7547f52a3"
+        },
+        {
+          "configuration": "F209",
+          "execution": "execution_2611290048",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9f3161b8b4d1639d84dcddcb5fba53b4120bde40d0e97e98db8ee0846c0eac93"
+        },
+        {
+          "configuration": "F209",
+          "execution": "execution_2611290158",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "05c2a5b9eec4e456a024c7367b8b2b08a1374e911c9bc91e0af4f057b65e103e"
+        },
+        {
+          "configuration": "F209",
+          "execution": "execution_2611290335",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "76b4d31fda08501b9de8dc532b853ed724b0200b2a7e1e6f10c74c96c85d5761"
+        },
+        {
+          "configuration": "F209",
+          "execution": "execution_2611290442",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "85c26bfdb9d4474bb8dfd1a5c8af1dc0c1a95abbad193112d6479d954f507e0a"
+        },
+        {
+          "configuration": "F209",
+          "execution": "execution_2611290550",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bf5e02a9c0b9f36da705ec486511b6be1910e233da5b3fae6896490ec680691d"
+        },
+        {
+          "configuration": "F210",
+          "execution": "execution_2611290732",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "01253e7d31d566e49d28641f4e646bec5327aea09f8ff12eb0cbead1d1d1bde4"
+        },
+        {
+          "configuration": "F210",
+          "execution": "execution_2611290857",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2e769cbff8acf194faf2b962bbbc70c07234e6195093169b23caae20c10d6a1a"
+        },
+        {
+          "configuration": "F210",
+          "execution": "execution_2611291030",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bbc29f7fe62056ebdc8578638a9f913e12c1d2f56ec4390cdc54d642841d4077"
+        },
+        {
+          "configuration": "F210",
+          "execution": "execution_2611291145",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3ea5bfbcbe5cd953b2bdd066185562c62377ed647e1e13da7296e8b6ff4aaeb0"
+        },
+        {
+          "configuration": "F210",
+          "execution": "execution_2611291307",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "537bec6de518c0d36dbb5254507baae05a9e8d95bdd6984f5e7b5c3230d9b34a"
+        },
+        {
+          "configuration": "F211",
+          "execution": "execution_2611290120",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "64990129e022d79a914a9e6ac7aafdc7b2d2ff012d3dd9e61f466f4b79c28792"
+        },
+        {
+          "configuration": "F211",
+          "execution": "execution_2611290308",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6e59d22b36cc01aec192604c1c16e4608b7994aca8b26afebd2d34dc00db43bf"
+        },
+        {
+          "configuration": "F211",
+          "execution": "execution_2611290447",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0e783b22671ab92615fa0cd1ce998e727e7b0bab33bb32c865252282694c896b"
+        },
+        {
+          "configuration": "F211",
+          "execution": "execution_2611290626",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "67f65c7495f7550a9a0e24e5f115af926e1f9e7fbc4068ba2340b216c8c0ff15"
+        },
+        {
+          "configuration": "F211",
+          "execution": "execution_2611290804",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "65114bbf351430edb838d25a14e3abd6412a39c2979d45a1424194d0bd60df22"
+        },
+        {
+          "configuration": "F212",
+          "execution": "execution_2611290921",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "286be4c60c43fa6cd00c6570fc3d9ec721393e28b88386cf47b88811cd43b729"
+        },
+        {
+          "configuration": "F212",
+          "execution": "execution_2611291049",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "398b51675a7f6e9ba40a9b68fd2278a6ade847d20006cfbf3dee400aeacb3f99"
+        },
+        {
+          "configuration": "F212",
+          "execution": "execution_2611291150",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d29e958e1aa221f9cb805f2d78bf0d9ada59953ce53f9c4ed3104a122fac0d3f"
+        },
+        {
+          "configuration": "F212",
+          "execution": "execution_2611291305",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c2ea18531f79701ff90e77092882ebb7eb3dbd0cac95bb1ba7670a8f1f6fb35c"
+        },
+        {
+          "configuration": "F212",
+          "execution": "execution_2611291347",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3f14fac5d53606b695dedf3e2bc658836d87d0b3e0d274f4c34a10b30dec4feb"
+        },
+        {
+          "configuration": "F213",
+          "execution": "execution_2611290125",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "088663af639b1a03d6b921cc7ba746db89a2f71993b5719de61ca2e05169e6a1"
+        },
+        {
+          "configuration": "F213",
+          "execution": "execution_2611290321",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dbc9fd5255430a3d6a66e2647043e9229a55927ea117e2cfd7f89d6cd2d535ae"
+        },
+        {
+          "configuration": "F213",
+          "execution": "execution_2611290459",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5eb3f76dc092756050de4f7a66a1df62bb3a0827e9aca0bac55320cf46a01f69"
+        },
+        {
+          "configuration": "F213",
+          "execution": "execution_2611290647",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ca04ede8b021d5d1cdfb04ab73395016f959d4573b1f8e19af6ac7da7edb8d93"
+        },
+        {
+          "configuration": "F213",
+          "execution": "execution_2611290833",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8429c58edabc14a41ac001f93626d14ca6d63e1bc8ddaf8e78e91b179a1d6b84"
+        },
+        {
+          "configuration": "F214",
+          "execution": "execution_2611291017",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d922ce5d9e14dc05d9c516b55e3d6b87d93e1c08b1539768f18519c47863c25c"
+        },
+        {
+          "configuration": "F214",
+          "execution": "execution_2611291141",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e9dd4403f66587e98bc38c357658230eb2806e7b24ac55cf811857db0a0ea2ba"
+        },
+        {
+          "configuration": "F214",
+          "execution": "execution_2611291312",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7881374480d9a329526e2e5a783be9245a1d6c52223cb708c7169278e3a2e44b"
+        },
+        {
+          "configuration": "F214",
+          "execution": "execution_2611291408",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "414932af3b24d881360b521c4e7b116f31b09d76eaa67acc75e2d4af3847975e"
+        },
+        {
+          "configuration": "F214",
+          "execution": "execution_2611291539",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d764fb4766b2a8cde2b67b190f26f124f6f5e182c24cb305651c25adada47129"
+        },
+        {
+          "configuration": "K201",
+          "execution": "execution_2611290040",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aab5a66c45da681e4eceecf32b33669366cf191c4fe1ece137b390ecf299c9ca"
+        },
+        {
+          "configuration": "K201",
+          "execution": "execution_2611290142",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "69948c7bfbe975b3c58c31341a05eb5d05466cdd2f9dbe3533c361b88300caa0"
+        },
+        {
+          "configuration": "K201",
+          "execution": "execution_2611290250",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "44affbb284c3d937ccefe99d33680fd148885c31f0f9774d98ed6a6239a64b40"
+        },
+        {
+          "configuration": "K201",
+          "execution": "execution_2611290356",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b5ec661a9eccf4fd8e97294e86a51c8a551027ac9417f59b597ceacc8fef3fed"
+        },
+        {
+          "configuration": "K201",
+          "execution": "execution_2611290458",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "166b904fc59c2ba1eb3e73e6fe318fdb9cf7f4e11e3d0be3675d476f5e17fae0"
+        },
+        {
+          "configuration": "K202",
+          "execution": "execution_2611290648",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2bdbf1bd8bc2f61068631aa3465cfca76103901aa227ba6aeed0b0c00f95cad5"
+        },
+        {
+          "configuration": "K202",
+          "execution": "execution_2611290834",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "176b24c9cb1491773b34642ad9fe7a6a410ab4ab4d45734989a20a18a75072fc"
+        },
+        {
+          "configuration": "K202",
+          "execution": "execution_2611291026",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "af0e9686441591e51d4e38d0d65eec893ed150ff18a275e986fd7c592e74c0fb"
+        },
+        {
+          "configuration": "K202",
+          "execution": "execution_2611291155",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a9b96b80c5e8c321ed7bfd96c7ca8dc9cf77a70a04010aa5f5c0e0b4e9a90cd1"
+        },
+        {
+          "configuration": "K202",
+          "execution": "execution_2611291324",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1a676f3c2fffdabc075ea553648fcbf88b4d7b676e44a9aad903258e93fa8928"
+        }
+      ]
+    },
+    {
+      "benchmark": "IRN",
+      "modality": "textual",
+      "model": "meta-llama/llama-3.1-70b-instruct",
+      "corpus": {
+        "filename": "questionsIRN.2.txt",
+        "sha256": "e47dc3d2fafe699d4dccd443f9e89b86fccf0e1d94b9250ff6572b5574ba7c15"
+      },
+      "runs": [
+        {
+          "configuration": "F600",
+          "execution": "execution_2611282326",
+          "evaluation": "rateresults.txt",
+          "sha256": "3762502742a32d90f01609ff63346788f9b772c5920ffdd16b7e47898d4595dc"
+        },
+        {
+          "configuration": "F600",
+          "execution": "execution_2611282334",
+          "evaluation": "rateresults.txt",
+          "sha256": "827365681f79888a44b64a4f9e497490cd355038ca0ac9b7ec73dc39b2d6d40d"
+        },
+        {
+          "configuration": "F600",
+          "execution": "execution_2611282342",
+          "evaluation": "rateresults.txt",
+          "sha256": "ac622eea831eae6ab59c9f954ddb9d40f561a73c1659c8a9e1b13bc2117542ec"
+        },
+        {
+          "configuration": "F600",
+          "execution": "execution_2611282351",
+          "evaluation": "rateresults.txt",
+          "sha256": "dda21693acdc583b20ee9c97cc3f0472d9ea78b4a1ee5f38e88a4af495281e4a"
+        },
+        {
+          "configuration": "F600",
+          "execution": "execution_2611290006",
+          "evaluation": "rateresults.txt",
+          "sha256": "79d02972bc4500f721a7096bee45c85e4c4c0ee3317eba0420a16e969349e409"
+        },
+        {
+          "configuration": "F601",
+          "execution": "execution_2611290014",
+          "evaluation": "rateresults.txt",
+          "sha256": "a035f4e9f6451fba6fc92a14fd9e669f5d91821d2009519c7d5061b3710e0fb4"
+        },
+        {
+          "configuration": "F601",
+          "execution": "execution_2611290029",
+          "evaluation": "rateresults.txt",
+          "sha256": "43c8c2c35479244f052b262763c3e23089a43ece829ad365efa9b7aab493e81e"
+        },
+        {
+          "configuration": "F601",
+          "execution": "execution_2611290037",
+          "evaluation": "rateresults.txt",
+          "sha256": "52844d616580f4274779d6fe6f949d5e8a8a0a67ab5e95606587f1204658cdad"
+        },
+        {
+          "configuration": "F601",
+          "execution": "execution_2611290045",
+          "evaluation": "rateresults.txt",
+          "sha256": "8214e2ac52d0ecf3f103e2a9c152480a3b1927219b0e0007187cc3d476051ead"
+        },
+        {
+          "configuration": "F601",
+          "execution": "execution_2611290053",
+          "evaluation": "rateresults.txt",
+          "sha256": "4e5614f8dc60388611502dde69b4e9c173d2aaafeeb4e75aacce3a7c0ab01f93"
+        },
+        {
+          "configuration": "F602",
+          "execution": "execution_2611290106",
+          "evaluation": "rateresults.txt",
+          "sha256": "368c5a7fed77548816f6ae232733e3f9f67e4b4c410c578b1c98401810e0d169"
+        },
+        {
+          "configuration": "F602",
+          "execution": "execution_2611290115",
+          "evaluation": "rateresults.txt",
+          "sha256": "fa9995f289803c70841a191b481d464005e4cfb8802bc2241d554fcdfaa2373c"
+        },
+        {
+          "configuration": "F602",
+          "execution": "execution_2611290124",
+          "evaluation": "rateresults.txt",
+          "sha256": "d8dc4fea5549d5f6ce087dacf730470007902ee60108f3a15f0ba88075c245ac"
+        },
+        {
+          "configuration": "F602",
+          "execution": "execution_2611290133",
+          "evaluation": "rateresults.txt",
+          "sha256": "40c9f5651ea2588cc964d5e968bf8ea313bb333f30a35b3d4c916856f771f870"
+        },
+        {
+          "configuration": "F602",
+          "execution": "execution_2611290148",
+          "evaluation": "rateresults.txt",
+          "sha256": "498d238971cbb615cb0c9f11de6a47d5816b8799aaa8d96e8bcce0479f93f8b9"
+        },
+        {
+          "configuration": "F603",
+          "execution": "execution_2611290204",
+          "evaluation": "rateresults.txt",
+          "sha256": "bc8fa6eaacd1b6a6af0ca98cbadd3cf5f17968ab1c14e13859fa34f897380eda"
+        },
+        {
+          "configuration": "F603",
+          "execution": "execution_2611290221",
+          "evaluation": "rateresults.txt",
+          "sha256": "999b3c98a3df9b0d96a33e7c1ac4d23f889e7a0a7c7dedd8ed2c86bc49ea650a"
+        },
+        {
+          "configuration": "F603",
+          "execution": "execution_2611290231",
+          "evaluation": "rateresults.txt",
+          "sha256": "574baff8b9bc4475871a0e77eff16d60c003dde635489e996e79c32c001ebaef"
+        },
+        {
+          "configuration": "F603",
+          "execution": "execution_2611290240",
+          "evaluation": "rateresults.txt",
+          "sha256": "eb1607734d7768ed6f1c4536ec14fd33b97dfcfe60968d891b618b32504d6123"
+        },
+        {
+          "configuration": "F603",
+          "execution": "execution_2611290251",
+          "evaluation": "rateresults.txt",
+          "sha256": "951e75f53f203a67dbf69f09afa6f123208d6802ff3e75e8e393dac70146dc50"
+        },
+        {
+          "configuration": "F604",
+          "execution": "execution_2611290303",
+          "evaluation": "rateresults.txt",
+          "sha256": "5e6e354af59e0c8f27b9c25af76fee16005ac4dc1c4e099c11063d8e16548a38"
+        },
+        {
+          "configuration": "F604",
+          "execution": "execution_2611290314",
+          "evaluation": "rateresults.txt",
+          "sha256": "e708b6660b5c88336d7b163ca85b4c6f2c8e54e1b3ef88df2e087c1fcee7bfa9"
+        },
+        {
+          "configuration": "F604",
+          "execution": "execution_2611290326",
+          "evaluation": "rateresults.txt",
+          "sha256": "8d49e12d8c509c1905acfce72a1654980440da9f3b2cb730cb4cbb0c30f8ebe8"
+        },
+        {
+          "configuration": "F604",
+          "execution": "execution_2611290337",
+          "evaluation": "rateresults.txt",
+          "sha256": "981849b64e4873309d699bfdc66d4428cbd277bf8255f224799d9614676e66c8"
+        },
+        {
+          "configuration": "F604",
+          "execution": "execution_2611290349",
+          "evaluation": "rateresults.txt",
+          "sha256": "973a3bb49ca06424ded6b31b87ab0b3dc6ba50fc74860ef419bd29c0efa5a045"
+        },
+        {
+          "configuration": "F605",
+          "execution": "execution_2611290400",
+          "evaluation": "rateresults.txt",
+          "sha256": "9e4dd6f42eb1d38616d8a0d3fc217bb63a7e3c4a6c0ec6a6ca89f6de7ba37a7d"
+        },
+        {
+          "configuration": "F605",
+          "execution": "execution_2611290414",
+          "evaluation": "rateresults.txt",
+          "sha256": "6dbca03ede191dbd14dee6233a50ac23613f46a1119192596f3a722b829cb519"
+        },
+        {
+          "configuration": "F605",
+          "execution": "execution_2611290427",
+          "evaluation": "rateresults.txt",
+          "sha256": "793b184b6f499ae0ddcaa32d0f5d6337290b4d9b228bf6747af2f192391c438a"
+        },
+        {
+          "configuration": "F605",
+          "execution": "execution_2611290439",
+          "evaluation": "rateresults.txt",
+          "sha256": "62ffd2059b55d9bb76a47d7fff1d4500f8b9d0f13d08166b8b87cdb2aee4fd84"
+        },
+        {
+          "configuration": "F605",
+          "execution": "execution_2611290504",
+          "evaluation": "rateresults.txt",
+          "sha256": "9f82d0a407f91c4ab87df1cf889cecc4160ffebdc20aaa426ff728aa46b2a2a5"
+        },
+        {
+          "configuration": "F606",
+          "execution": "execution_2611290519",
+          "evaluation": "rateresults.txt",
+          "sha256": "a03bc8f77682850d74b4ffc59984408968306d5060c342564a0a4ea7435e267f"
+        },
+        {
+          "configuration": "F606",
+          "execution": "execution_2611290529",
+          "evaluation": "rateresults.txt",
+          "sha256": "62badcd6d09d6b2fea268eebec8b9d8cf0cc213c1a222d5db0aea72f7ed47a50"
+        },
+        {
+          "configuration": "F606",
+          "execution": "execution_2611290545",
+          "evaluation": "rateresults.txt",
+          "sha256": "6ce8bae15253ab778bdba540a3a8d2e85ffb9f36c076265cdf435e8ca13dca90"
+        },
+        {
+          "configuration": "F606",
+          "execution": "execution_2611290600",
+          "evaluation": "rateresults.txt",
+          "sha256": "fd80cfc3d77d065e176664d70ade8f49e1fecc21f9b6e3d43d2181ba2008c858"
+        },
+        {
+          "configuration": "F606",
+          "execution": "execution_2611290611",
+          "evaluation": "rateresults.txt",
+          "sha256": "315f6eb26113e97d096b23007437e4ca251bf276679ada969c71dea4aebab7a3"
+        },
+        {
+          "configuration": "F607",
+          "execution": "execution_2611290623",
+          "evaluation": "rateresults.txt",
+          "sha256": "53db444bff094e82787c5d673b5f7d7f48c344c0aa5cb6a9fbf4810cf5585796"
+        },
+        {
+          "configuration": "F607",
+          "execution": "execution_2611290635",
+          "evaluation": "rateresults.txt",
+          "sha256": "0bba507a87460aee137fd69d3926c99afe53e8e6bc664928360a30a398f88e9e"
+        },
+        {
+          "configuration": "F607",
+          "execution": "execution_2611290659",
+          "evaluation": "rateresults.txt",
+          "sha256": "4e0a581c52dedf2a212b878be63e3e9ca89ef0ced10ae4357995e233bbcade77"
+        },
+        {
+          "configuration": "F607",
+          "execution": "execution_2611290712",
+          "evaluation": "rateresults.txt",
+          "sha256": "23eb91dfa3c0a018451eabbc9a17518343644c75bccaa30f3201da7306284b9e"
+        },
+        {
+          "configuration": "F607",
+          "execution": "execution_2611290732",
+          "evaluation": "rateresults.txt",
+          "sha256": "c4bd35faaa550eda05ea3a4dfafcf22287165b01968417a88229f0259e005203"
+        },
+        {
+          "configuration": "F608",
+          "execution": "execution_2611290745",
+          "evaluation": "rateresults.txt",
+          "sha256": "a3cf2f5f1250179b82423934fac0fee982481f65d0bc010df1fdb3b04fdc9a94"
+        },
+        {
+          "configuration": "F608",
+          "execution": "execution_2611290757",
+          "evaluation": "rateresults.txt",
+          "sha256": "84f5a61369ed389e046cca994b38e9769ca2331801f314178be9a96fb887a953"
+        },
+        {
+          "configuration": "F608",
+          "execution": "execution_2611290810",
+          "evaluation": "rateresults.txt",
+          "sha256": "63a02f0b162abc36132d7bbb89dbd58d3c47b13d0f2c552cbff56a86c3d8ce74"
+        },
+        {
+          "configuration": "F608",
+          "execution": "execution_2611290822",
+          "evaluation": "rateresults.txt",
+          "sha256": "5e708aba7aa5651ae4a023fbccdf781da46f5ccef890b2dc60f77adca00d8334"
+        },
+        {
+          "configuration": "F608",
+          "execution": "execution_2611290834",
+          "evaluation": "rateresults.txt",
+          "sha256": "9dd6562f2da2896c3eb6031ab973662f7568361f4558df04deacd1b1b5edd94d"
+        },
+        {
+          "configuration": "F609",
+          "execution": "execution_2611290844",
+          "evaluation": "rateresults.txt",
+          "sha256": "127ecf8d051304e7065469559a6fbac0713ab5dc95d3101556de106ecc5f0c88"
+        },
+        {
+          "configuration": "F609",
+          "execution": "execution_2611290855",
+          "evaluation": "rateresults.txt",
+          "sha256": "e591f90d6d6ab7924c9e37d1d7f1d94a97f289c06d93584d993e04b3ee6c4ced"
+        },
+        {
+          "configuration": "F609",
+          "execution": "execution_2611290906",
+          "evaluation": "rateresults.txt",
+          "sha256": "f751277940b0fc971e11fe9ac4bfd0622bd11d8825a8ea2d45538462cd7861e8"
+        },
+        {
+          "configuration": "F609",
+          "execution": "execution_2611290916",
+          "evaluation": "rateresults.txt",
+          "sha256": "58fb7678d841d4bf45d7d9485e67d73fff69aabb8efe9dd8de07db26f03cba81"
+        },
+        {
+          "configuration": "F609",
+          "execution": "execution_2611290926",
+          "evaluation": "rateresults.txt",
+          "sha256": "d1cb98e0ecf55705549a717a29812f7946224d6957aea172b80a7a67ea73c3dd"
+        },
+        {
+          "configuration": "F610",
+          "execution": "execution_2611290939",
+          "evaluation": "rateresults.txt",
+          "sha256": "c0e88527502ec3a2efb5cf54317cb4b7b68646a9dd9a363a0de2f8bd39c2eb4d"
+        },
+        {
+          "configuration": "F610",
+          "execution": "execution_2611290951",
+          "evaluation": "rateresults.txt",
+          "sha256": "2a3b63b1a3cc4dcaddd97fe5a75d6520f8187ecb36c11738878232b6fc920a96"
+        },
+        {
+          "configuration": "F610",
+          "execution": "execution_2611291004",
+          "evaluation": "rateresults.txt",
+          "sha256": "9168781bcbefa2721a98451bc6fa7e543682d5ed4b699bd08abbd7581c1dcea2"
+        },
+        {
+          "configuration": "F610",
+          "execution": "execution_2611291017",
+          "evaluation": "rateresults.txt",
+          "sha256": "0123b044e53c667867e5a40f7060c7928a60750e3779ec506a0e8461ea3316b9"
+        },
+        {
+          "configuration": "F610",
+          "execution": "execution_2611291037",
+          "evaluation": "rateresults.txt",
+          "sha256": "45aee8352720c9d9fb455ee04940641181d3f6bbbd6ecbfbf81e74b00c4988b5"
+        },
+        {
+          "configuration": "F611",
+          "execution": "execution_2611291051",
+          "evaluation": "rateresults.txt",
+          "sha256": "8b597b0527b3de695752d68d61e3938d2a86cf6b6cd5d9900d9c539c0f6648ae"
+        },
+        {
+          "configuration": "F611",
+          "execution": "execution_2611291104",
+          "evaluation": "rateresults.txt",
+          "sha256": "c3f4629baff0a157a2f896f2f551ffd56175b6d45f7464d8d0c75346259308e0"
+        },
+        {
+          "configuration": "F611",
+          "execution": "execution_2611291118",
+          "evaluation": "rateresults.txt",
+          "sha256": "c3ce817f6515b1944208c1c8ff09aaa6497ab78cb930a25c40cc2a2ce776f49a"
+        },
+        {
+          "configuration": "F611",
+          "execution": "execution_2611291130",
+          "evaluation": "rateresults.txt",
+          "sha256": "b89cb82bb56d4c6e4a3a3d9b6ec275fab1ec4c17c489ac72550e93f716525979"
+        },
+        {
+          "configuration": "F611",
+          "execution": "execution_2611291145",
+          "evaluation": "rateresults.txt",
+          "sha256": "83f30748bf1da169a331cc30bd876de51b2d0b7f156906990ee9e4ac02130ee7"
+        },
+        {
+          "configuration": "F612",
+          "execution": "execution_2611291201",
+          "evaluation": "rateresults.txt",
+          "sha256": "738274890089b1b6593231774cfa4c76cfb15493516e7a8b6907fedc29046d0f"
+        },
+        {
+          "configuration": "F612",
+          "execution": "execution_2611291217",
+          "evaluation": "rateresults.txt",
+          "sha256": "fb5512bc6847aed9aea2e863973d7401808c566e006746c8bfdc2182b2853b2a"
+        },
+        {
+          "configuration": "F612",
+          "execution": "execution_2611291231",
+          "evaluation": "rateresults.txt",
+          "sha256": "4f7499e98db55031d247d69daeb436dfca04b523ebcc1ca125f28901c8cbadf0"
+        },
+        {
+          "configuration": "F612",
+          "execution": "execution_2611291245",
+          "evaluation": "rateresults.txt",
+          "sha256": "34d3d1c123b950485501064c4fe46a087e6b8ea67056c1f6aed557f130ebb649"
+        },
+        {
+          "configuration": "F612",
+          "execution": "execution_2611291258",
+          "evaluation": "rateresults.txt",
+          "sha256": "1e72fc728d8854e8fbd475d34b5ea59add6fb1a4996ebdcc3db8fcd5753fc083"
+        },
+        {
+          "configuration": "F613",
+          "execution": "execution_2611291316",
+          "evaluation": "rateresults.txt",
+          "sha256": "4d931c6f28832040635e2dd0905d50a33ab4bce9aac8c806feb0cb02a485e66e"
+        },
+        {
+          "configuration": "F613",
+          "execution": "execution_2611291332",
+          "evaluation": "rateresults.txt",
+          "sha256": "ab3cf520ad7f9846748194ca06dfb7a2738a436c1bc916f84459cfc73d153d37"
+        },
+        {
+          "configuration": "F613",
+          "execution": "execution_2611291347",
+          "evaluation": "rateresults.txt",
+          "sha256": "6e8c01bbd46479167d1b7613f52b01a95fd2229d8657f56f882adf657b727bde"
+        },
+        {
+          "configuration": "F613",
+          "execution": "execution_2611291405",
+          "evaluation": "rateresults.txt",
+          "sha256": "c3c76ea2223d4aaf60484c87307db6f47555a209460dc223e11df2774a805d54"
+        },
+        {
+          "configuration": "F613",
+          "execution": "execution_2611291421",
+          "evaluation": "rateresults.txt",
+          "sha256": "f59f429c20f617935d767a6672eb48f3e105dd7151702a04b900c17580e7fbae"
+        },
+        {
+          "configuration": "F614",
+          "execution": "execution_2611291436",
+          "evaluation": "rateresults.txt",
+          "sha256": "d1611f74409ea243f06d9100f17031f48df048785e0afebd76fb6a3c435bf7b4"
+        },
+        {
+          "configuration": "F614",
+          "execution": "execution_2611291452",
+          "evaluation": "rateresults.txt",
+          "sha256": "a144931f699fac8e94e999974cdacdd09e8a743d2b8d0a66aa68cfeed3d61f24"
+        },
+        {
+          "configuration": "F614",
+          "execution": "execution_2611291507",
+          "evaluation": "rateresults.txt",
+          "sha256": "b4e26a5c8a293da0e24284b44adc79d15ca0792afa0d9577e42c36ecdbbeea2e"
+        },
+        {
+          "configuration": "F614",
+          "execution": "execution_2611291523",
+          "evaluation": "rateresults.txt",
+          "sha256": "3c0978ac7aad7cf3fd0c5d319dd011b033c40d5d3de6e319eb88a107c7cb7a36"
+        },
+        {
+          "configuration": "F614",
+          "execution": "execution_2611291537",
+          "evaluation": "rateresults.txt",
+          "sha256": "1b26b9248cd1f11a2c745acce6e866b814b192fadceacc01316096e6b9159101"
+        }
+      ]
+    },
+    {
+      "benchmark": "KITI",
+      "modality": "literal",
+      "model": "meta-llama/llama-3.1-70b-instruct",
+      "corpus": {
+        "filename": "questions.KITI.literal.2.txt",
+        "sha256": "dae38d1a4512837a9786302bc1b74702da9d756fc9e9eeb210b2b15c3930c4bd"
+      },
+      "runs": [
+        {
+          "configuration": "F300",
+          "execution": "execution_2611291930",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "23e09a2956f5fef4b93bc52a737cdae3ec1913482c026be0790181f1ce0bf237"
+        },
+        {
+          "configuration": "F300",
+          "execution": "execution_2611291934",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "482f8dad0e3cac6597bf83bf0fcc375e4ad3a397153a89404e38e99ec9a2164e"
+        },
+        {
+          "configuration": "F300",
+          "execution": "execution_2611291937",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "645e4c7e2741f5a7923537f114705aee4d114c4fca38a9d5b6ea1d3242ef7f72"
+        },
+        {
+          "configuration": "F300",
+          "execution": "execution_2611291938",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "35db0e567900d227c36b00e28ef254cf29ed644520b3b9042a28c1bba8b7c9ee"
+        },
+        {
+          "configuration": "F300",
+          "execution": "execution_2611291943",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "92af4abb1682f4cf478553ea8f7e8f7ff53667e5a4ed4431ed13ee29d5ce6690"
+        },
+        {
+          "configuration": "F301",
+          "execution": "execution_2611291945",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "55b2692fab3a8ae65fe681a573585fb6112424329b6a0899115354d676c54311"
+        },
+        {
+          "configuration": "F301",
+          "execution": "execution_2611291947",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "285c29c6a306b87f10f57cf64a1c4dccc50857ca40949ed07083d0034bafb610"
+        },
+        {
+          "configuration": "F301",
+          "execution": "execution_2611291948",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a08bcca1cc20c4cf3c604fd4b3c31c9f0fe9881b72dfa450c025ecf3dfbd973f"
+        },
+        {
+          "configuration": "F301",
+          "execution": "execution_2611291950",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "98c08b41c4860f1eea76ffbb9f3fb0cce1ae767300be6b8d3d261176838f1afe"
+        },
+        {
+          "configuration": "F301",
+          "execution": "execution_2611291952",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b74293060f32b1739cc8583bc3e0e68bc7db5b1dc519a61548b864b2baa9fc73"
+        },
+        {
+          "configuration": "F302",
+          "execution": "execution_2611291954",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e799304d0125082320404aeb5d3977dd087bbdc57ebbd67528508dff298cc077"
+        },
+        {
+          "configuration": "F302",
+          "execution": "execution_2611291957",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "36d499a7b9ddc9aeeb52411ab5a899d4fd26746fb7de837105423b72f76a35e5"
+        },
+        {
+          "configuration": "F302",
+          "execution": "execution_2611291959",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a979c737bd902c4fd3df0d288ef9e4c245599d0928b9f72938b8bcc624cfc71a"
+        },
+        {
+          "configuration": "F302",
+          "execution": "execution_2611292001",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "50b280e5a60e19dc959772c88ceddd698ae32cb1c7401f42c62095547235ee44"
+        },
+        {
+          "configuration": "F302",
+          "execution": "execution_2611292004",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e842a7648a75f354e9858059a2c19a35968f34d6e3479bb6a4babb013d3278da"
+        },
+        {
+          "configuration": "F303",
+          "execution": "execution_2611292007",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "75ea1a768944e3daa1f6f969413fd04e21fcf0a51a894a496bfd87e9589fe533"
+        },
+        {
+          "configuration": "F303",
+          "execution": "execution_2611292010",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "07b4fdb0f5d520cb7029c686669b77b0005640aaea729730909173edeb691d1f"
+        },
+        {
+          "configuration": "F303",
+          "execution": "execution_2611292013",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ff7b757fb477efdb657fd581603f48e1b4f04e4ff502ffa3400f947313db6bc6"
+        },
+        {
+          "configuration": "F303",
+          "execution": "execution_2611292017",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e1dd752e6ed39e786d5a3beaafac35eb66b8b83c3536c0cb81d82ecc6465ba53"
+        },
+        {
+          "configuration": "F303",
+          "execution": "execution_2611292020",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "330cba4d9e65f39fc3595c7db81c7a542f70d98d9fefee4992f22eedc33bf08d"
+        },
+        {
+          "configuration": "F304",
+          "execution": "execution_2611292024",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dfc74fd52973880d1e1cf8d8f46e496295d3813ef7af64a8384c9b928fccae84"
+        },
+        {
+          "configuration": "F304",
+          "execution": "execution_2611292029",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eb24cbed548b76fe4edb567674ad4d7ba330876e50e19f08677e1778ff3b5232"
+        },
+        {
+          "configuration": "F304",
+          "execution": "execution_2611292033",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "97f381be31fa4dea3c8aaa3602bf916b2f07439a2ed67b4c75b190a9f0459d43"
+        },
+        {
+          "configuration": "F304",
+          "execution": "execution_2611292038",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "47715326e0c2a3c2bf7912825ca923e3a294874a318eb7e09049633a684b7343"
+        },
+        {
+          "configuration": "F304",
+          "execution": "execution_2611292042",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1a8fa246a41f82615661702756e8247443352dfa24a5000ec4bb74c9940e414d"
+        },
+        {
+          "configuration": "F305",
+          "execution": "execution_2611292050",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2f7ad7662837b8cb38b4586407522ce9202706a1137d8c0df0f16f258f8b48a1"
+        },
+        {
+          "configuration": "F305",
+          "execution": "execution_2611292057",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "37ea0ec8e4c1c22fb19652045a7e346e7059ac5ffbd1385a707212f0ffb04f19"
+        },
+        {
+          "configuration": "F305",
+          "execution": "execution_2611292106",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "13de154c053c6b4a8bb8636f4d393b1f4a0fcaf49f5838d702dad0f26c1163d8"
+        },
+        {
+          "configuration": "F305",
+          "execution": "execution_2611292114",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5c8c1953723471084c4faff18da9066973045698b9dc94cda0636211f7050398"
+        },
+        {
+          "configuration": "F305",
+          "execution": "execution_2611292122",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "60cd2c2c2dd2011bb5fdba445985e1cfbbdaa45f98ee910aea4d336e4ef3a8d8"
+        },
+        {
+          "configuration": "F306",
+          "execution": "execution_2611292126",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fe7f6dfa9f15306425c6c569af33ef69cd6ad79b2d8162cdf9271fbff749e6b4"
+        },
+        {
+          "configuration": "F306",
+          "execution": "execution_2611292130",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "030195db751878c7b0f0c4635ed15ed05a62c77683d25849877edfbe69b2cb90"
+        },
+        {
+          "configuration": "F306",
+          "execution": "execution_2611292134",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f5aeba1cb897c6cc170b7af88ce4470eb7ad367513bf19f5f5345129110a8b05"
+        },
+        {
+          "configuration": "F306",
+          "execution": "execution_2611292138",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a5a0dfbcf2089bf9e553b2092f8c7416768adc0908c6228b51cf72d2155beea8"
+        },
+        {
+          "configuration": "F306",
+          "execution": "execution_2611292141",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "44074dcbad0b9452e82a945fedc587a1d4bd31b30290448b44cdaff45565eba6"
+        },
+        {
+          "configuration": "F307",
+          "execution": "execution_2611292146",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2956640d6dcf2376778cc60fabcf16dc9489b45243540814ae6a4fd3f91d6294"
+        },
+        {
+          "configuration": "F307",
+          "execution": "execution_2611292151",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ed43e1aee35e03a7cc5cebcf8b8714b456f3597957311036b6c98a4d6a4e772e"
+        },
+        {
+          "configuration": "F307",
+          "execution": "execution_2611292156",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d0d6032281f655bc513d74d74d3d5cc01063478d66be13698dca1f5269352474"
+        },
+        {
+          "configuration": "F307",
+          "execution": "execution_2611292202",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "994cef584e1d87a5c4d4b60dd566a2e3fe5cf9876779b8c9519e0d4ea160e354"
+        },
+        {
+          "configuration": "F307",
+          "execution": "execution_2611292207",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "898b5680b282bf7c4ee1b9f5405622270400de5129b1a42d6ed9767c8fcba110"
+        },
+        {
+          "configuration": "F308",
+          "execution": "execution_2611292214",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5c5f9ee8a13b27c2f756d5a98b8192a0dd31f65fbdb1d2f500abc67e5230e9f6"
+        },
+        {
+          "configuration": "F308",
+          "execution": "execution_2611292222",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "08982f883f3ead62f70443423d44cd8aa97ddd46cfeaa43126acec67c29ee751"
+        },
+        {
+          "configuration": "F308",
+          "execution": "execution_2611292230",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a3337e58b9e3d6ec791be38d4fcd5275810f16a0fdd7c0fab45930e4a09ad726"
+        },
+        {
+          "configuration": "F308",
+          "execution": "execution_2611292237",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e7d39d13609ee22191e26e646625987ebb7ad37d63fd9e89eb0a72c23ddf8857"
+        },
+        {
+          "configuration": "F308",
+          "execution": "execution_2611292244",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b1e8e022ebb93a6455177d4126ac3ada1a1071066b7e86000fdede9cad9bf495"
+        },
+        {
+          "configuration": "F309",
+          "execution": "execution_2611292248",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e351d9a4dc830e0c1363465befcb9562a99153f3bbea7b5bf02fcf9a570b813b"
+        },
+        {
+          "configuration": "F309",
+          "execution": "execution_2611292251",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aca20b9dc5650b9d0e2658e0058e0fa755180b10751879194181729d962df30e"
+        },
+        {
+          "configuration": "F309",
+          "execution": "execution_2611292255",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c4fb40bfe435f285898bdae569c4695f3052ffec3ce4c4f02800b85d4c973d3a"
+        },
+        {
+          "configuration": "F309",
+          "execution": "execution_2611292258",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "562aa291fb68f92f1cdcdd39911015fbae1369f509e38efde0360e2089573b26"
+        },
+        {
+          "configuration": "F309",
+          "execution": "execution_2611292302",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3a6ac2b78012e7960abe97d278ab7301c5f04c99d85d596aa0fa43f9b695376d"
+        },
+        {
+          "configuration": "F310",
+          "execution": "execution_2611292307",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bf81ab4f4c2db0d3c26e52f646503dd4bcd2d9577e9f4316dc7a3270999d6bed"
+        },
+        {
+          "configuration": "F310",
+          "execution": "execution_2611292313",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9ffdeb19a720284ca9a5b263235b91965865a52638ab5cfd62ab5cb016a42211"
+        },
+        {
+          "configuration": "F310",
+          "execution": "execution_2611292319",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f86e9cb6a5ce111423bef25a11a76cf6550663cf233ba58ccb88709eaf3eb0d2"
+        },
+        {
+          "configuration": "F310",
+          "execution": "execution_2611292324",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b415e552473c23d6ccdb557453d84bc1fdbe82ed69ba50b34ad9c1bee89419b6"
+        },
+        {
+          "configuration": "F310",
+          "execution": "execution_2611292329",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "828d34e4f57b58e5e80336dd19faf7534e6cb1b951e72f3c52d074a4e4b806ab"
+        },
+        {
+          "configuration": "F311",
+          "execution": "execution_2611292337",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "84be57bffabf5f11093ce0d76b4a617b2fd30ed7a7042bd855512e9463d87f5b"
+        },
+        {
+          "configuration": "F311",
+          "execution": "execution_2611292345",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4fd461ea04a8ac2f3e7c5137bb6dcc58901be5f1835d873bb6eea2e138bae902"
+        },
+        {
+          "configuration": "F311",
+          "execution": "execution_2611292353",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "83583b2523a0d8ec0e2c4047ff34ddad48824ec42ed38b709500ea299578a650"
+        },
+        {
+          "configuration": "F311",
+          "execution": "execution_2611300001",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "94e8f0a83c315b49b3c888b13b655309068cd4da16f07ede8348348a87bda19a"
+        },
+        {
+          "configuration": "F311",
+          "execution": "execution_2611300011",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1ac83fd81b5af181ae5e6bb3459bf25c4205c8e7ddd12a10caaeeffd5ad61a2c"
+        },
+        {
+          "configuration": "F312",
+          "execution": "execution_2611300016",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4a229e3f70d27df64da0ecba6e56fda58bae5f3fb4d29e979b4b4fc113d110ec"
+        },
+        {
+          "configuration": "F312",
+          "execution": "execution_2611300021",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "54ee413484ae48d56377f5c0eb1c96c1fb07a6a83bc94e5f9b7652dd14fd67bf"
+        },
+        {
+          "configuration": "F312",
+          "execution": "execution_2611300025",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "36995dea860285f60b8fd7f78aa8c90ae2c54442f0e723ce33c706731c9890aa"
+        },
+        {
+          "configuration": "F312",
+          "execution": "execution_2611300030",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "11755b467aafd8ffb494ee4f4d630316803ecf20844bf5e49facdd82f0ec1977"
+        },
+        {
+          "configuration": "F312",
+          "execution": "execution_2611300035",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7546a76303f5f1b3bca175577681ed9b39677f05c6b75434a19adbbc810a1760"
+        },
+        {
+          "configuration": "F313",
+          "execution": "execution_2611300041",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c9f88edbcd77fd957cdde042052924bd4fc33315d9ba77e72ccb64487938b115"
+        },
+        {
+          "configuration": "F313",
+          "execution": "execution_2611300048",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9da03f0281493b7bb5759a4ea189f1213e0de4d3aa4bedf4648c78cdc868d76c"
+        },
+        {
+          "configuration": "F313",
+          "execution": "execution_2611300054",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ce3a354515b51871ba3e36bed6fbc7449097900c701c11d1f2e6993755633d5f"
+        },
+        {
+          "configuration": "F313",
+          "execution": "execution_2611300101",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "653678c11ea692900c800f46ede79399995ad086871ca512e71f222801350825"
+        },
+        {
+          "configuration": "F313",
+          "execution": "execution_2611300107",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "67e75115fb746ad090df5916619686bbf7f01dd06a8467c2535e664aa0d59e94"
+        },
+        {
+          "configuration": "F314",
+          "execution": "execution_2611300116",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5a8cd6c5cd5d73fcd17fab6263a3b88a7eabc6f6be7b586fc3aaec9636e7af65"
+        },
+        {
+          "configuration": "F314",
+          "execution": "execution_2611300126",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ce5522a3ffbbe77bde76700f3acd52ae733b3574d660a7ac2f0b1d196a605044"
+        },
+        {
+          "configuration": "F314",
+          "execution": "execution_2611300134",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6ba957565935cc330779b629874a161dd22bcdf0853839504a4413f41eff2fda"
+        },
+        {
+          "configuration": "F314",
+          "execution": "execution_2611300144",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0e88cf7ebec9974a90ff644a1c1282af93efe60cc4ca1747bde285bec009fa83"
+        },
+        {
+          "configuration": "F314",
+          "execution": "execution_2611300152",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "94b1f0ccf0bb74f5b03f3546083045ec1a9e1e73d385c57b0c45fa9e3bc0e5d6"
+        },
+        {
+          "configuration": "K301",
+          "execution": "execution_2611300154",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7e783b90774eee5662b5b4cc57e84dab4f3d16cb12e306d727ce0c235ca26150"
+        },
+        {
+          "configuration": "K301",
+          "execution": "execution_2611300157",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c8c6db29f989492e1c2d60dd8d48e632b7a8e1a8173d48d5fceaa479133053eb"
+        },
+        {
+          "configuration": "K301",
+          "execution": "execution_2611300201",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3e35c15d548e934c3638ee2e14f2e5ebe80437b466febf3465d7c1c05ebd9da3"
+        },
+        {
+          "configuration": "K301",
+          "execution": "execution_2611300203",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "907f639dcdf7c7053b2373e55a7c85300465dac01ccc6e581dfc2872bf405df3"
+        },
+        {
+          "configuration": "K301",
+          "execution": "execution_2611300207",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "61c32785a9a5b7432012d69b850896fb61bc252169d8a7cc7bbe702b205a99b4"
+        },
+        {
+          "configuration": "K302",
+          "execution": "execution_2611300212",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "77c662f677be888d26ea4e6e51295bc8e4ba8ee4667e6b9acccd1b8204709010"
+        },
+        {
+          "configuration": "K302",
+          "execution": "execution_2611300216",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2a785a0f048bef990e437fdaae87d25b68a3143d5a44fc02c1b89ef3d0c555e5"
+        },
+        {
+          "configuration": "K302",
+          "execution": "execution_2611300220",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c2a64392f11fe3df9001ba4301187a1cc109e0ebc66f3ff4111c590752ad9341"
+        },
+        {
+          "configuration": "K302",
+          "execution": "execution_2611300224",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e8fc96f85e454ed49a127c689dead5875c966040f10d3db387827c4b6fd567eb"
+        },
+        {
+          "configuration": "K302",
+          "execution": "execution_2611300228",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "54874ca7b8fed6d5d16343cc8114db21e203aaec829da3cf5579824e7b75eb70"
+        }
+      ]
+    },
+    {
+      "benchmark": "KITI",
+      "modality": "literal",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "corpus": {
+        "filename": "questions.KITI.literal.2.txt",
+        "sha256": "dae38d1a4512837a9786302bc1b74702da9d756fc9e9eeb210b2b15c3930c4bd"
+      },
+      "runs": [
+        {
+          "configuration": "F400",
+          "execution": "execution_2611291941",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2cbfc769b03e13f31c3750c67c8ce2158cec385af1c9132342fd92d30e208dee"
+        },
+        {
+          "configuration": "F400",
+          "execution": "execution_2611301144",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4962a53d6a09cd7a3e30c5a1c3c5bc468a90c31241f9bb9c39ed06dee46b6846"
+        },
+        {
+          "configuration": "F400",
+          "execution": "execution_2611301153",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "537384a8343fc460a3402c5096693438af0b6f529cf2125ff3dd458a0ad9f334"
+        },
+        {
+          "configuration": "F400",
+          "execution": "execution_2611301200",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c3e9c473a0fe21963f1435a919d3add512a6f9040072ca3ceefe2eee2fc7becd"
+        },
+        {
+          "configuration": "F400",
+          "execution": "execution_2611301219",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "93207f3205b1f5f98c081dbb01fe73fbc1581dc707365f29f1790e89f547a4e5"
+        },
+        {
+          "configuration": "F401",
+          "execution": "execution_2611292005",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6ef7b7bce31d263eb335f0c582ec3ce6946515a489e08ad849797d4710279fb1"
+        },
+        {
+          "configuration": "F401",
+          "execution": "execution_2611292009",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "53dc30df5794826c1ad526cd2057bdb64981c07ac6fcc09125fd8317341e0667"
+        },
+        {
+          "configuration": "F401",
+          "execution": "execution_2611292010",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6780bed29636e2348ca459aaf20080ac0b36a7c143847d2b5b6c843725243419"
+        },
+        {
+          "configuration": "F401",
+          "execution": "execution_2611292012",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "71731375ee201f9fbf22dda4b9b29709362a56527de171563085c7ae5b5cb0a0"
+        },
+        {
+          "configuration": "F401",
+          "execution": "execution_2611292014",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "11fbdcec65488a71a7c3e66b52cfe40fee270909f6af8dce05875f34f8add87b"
+        },
+        {
+          "configuration": "F402",
+          "execution": "execution_2611292016",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a9c97eb8948a4c18aaa1ec54d4c4057e8cb1ed598199dc17a419eff0a84a7228"
+        },
+        {
+          "configuration": "F402",
+          "execution": "execution_2611292019",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ff91ccf26586b01331ffea33aca28e8cb1db93fedd67896e99bc81ff26a87481"
+        },
+        {
+          "configuration": "F402",
+          "execution": "execution_2611292021",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ea42c097af259e4cebad116b2f19961168e0c3d733c822fb21d5c6fd311bdb21"
+        },
+        {
+          "configuration": "F402",
+          "execution": "execution_2611292025",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8fbea2e6e437594d6133b9dc1af7dc082b782048890ecf7ad8be9ab7260af807"
+        },
+        {
+          "configuration": "F402",
+          "execution": "execution_2611292028",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "340107a0dd73948aee5d1569505e42eac3e43bbadc6e2e31ea64fda51cd7bbd3"
+        },
+        {
+          "configuration": "F403",
+          "execution": "execution_2611292030",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f8c789b1d6092ad1a89d0992188ca9116c6ad815b28393c293756bf4ec0539bc"
+        },
+        {
+          "configuration": "F403",
+          "execution": "execution_2611292033",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e696d1e059d06872764ebe082b12c7b3b7fafe39ef99a982493e333456a03bee"
+        },
+        {
+          "configuration": "F403",
+          "execution": "execution_2611292037",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7ee4c072ffa4ed7724607866cd791d7666897d70d9bafbcd0261edb20d930335"
+        },
+        {
+          "configuration": "F403",
+          "execution": "execution_2611292041",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3f7e4444a78d51f336ecbbaf9d6c4d36e3a702edfe09ff5494ae481e4f7b21f4"
+        },
+        {
+          "configuration": "F403",
+          "execution": "execution_2611292050",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2679cc980f28919f4cd8c53bd389d2f6e53c35fbc10f19c865560ab81815d239"
+        },
+        {
+          "configuration": "F404",
+          "execution": "execution_2611292058",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "caae42650ca7fb2172930eb29435f53f46d4497ac4858f67b26f6e9ecf0ed045"
+        },
+        {
+          "configuration": "F404",
+          "execution": "execution_2611292109",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0a1f8ec357623c6501cbc62a1219e2625391d32202765369c804aa58cdbcca75"
+        },
+        {
+          "configuration": "F404",
+          "execution": "execution_2611292116",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0628d38b804575262fb6b64eaa8f068670cbcec95aecee3371ac7afe52373768"
+        },
+        {
+          "configuration": "F404",
+          "execution": "execution_2611292120",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4e04cbe2ab24f6866bba79f216debb3d87f8954dd933365d31e4d81bb3e72a23"
+        },
+        {
+          "configuration": "F404",
+          "execution": "execution_2611292126",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b346c69cc3c773f2ff7fa4ca050025870d37ad636c0cff4b38e73366d15ce10c"
+        },
+        {
+          "configuration": "F405",
+          "execution": "execution_2611292152",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4eb1877f1d39f8bb15d1787f0b5f65f9b3b38310314a2320c8999a41b1062209"
+        },
+        {
+          "configuration": "F405",
+          "execution": "execution_2611292205",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d88bdb48fc8cd3ed3d4f0891c81d3cea89e3336c87c7b017b3460e7bb4d40507"
+        },
+        {
+          "configuration": "F405",
+          "execution": "execution_2611292216",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7adc8665ade92d49728c5cb9aa42a9f5a05ae9756622efc4d05d09c2146df7a6"
+        },
+        {
+          "configuration": "F405",
+          "execution": "execution_2611292230",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c8e2793e12ce5d62718c62c5d9f08a102e8d4599861a50b3700e2204d0ae066a"
+        },
+        {
+          "configuration": "F405",
+          "execution": "execution_2611292242",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "de3e9e99e6845ceaeaa89ea07c4dd5930137dd4a8649ed6ede0c7401d9e0bb78"
+        },
+        {
+          "configuration": "F406",
+          "execution": "execution_2611291936",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3264cec796e042f801f9310f41a8015b373b7f71ad454f7721cc31cfe5d8e079"
+        },
+        {
+          "configuration": "F406",
+          "execution": "execution_2611291943",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5de1771113a6732e8e7bff83eae38c692cc7ed256ae0dcef2345d9c10eb509b3"
+        },
+        {
+          "configuration": "F406",
+          "execution": "execution_2611291949",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e319b771e0ba35aa2c65b2b8eb5334e3b6ca7f923e349c1db74c9e6a684c4d90"
+        },
+        {
+          "configuration": "F406",
+          "execution": "execution_2611291956",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fd837b560292da9eb63a2e251205669deef6f59ca6d96eddfda7f4135cf6e828"
+        },
+        {
+          "configuration": "F406",
+          "execution": "execution_2611292000",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "296dbaf11a0a6803224c10f987f5fb2c3b3d47dabd0b961591bbaf1971b870a2"
+        },
+        {
+          "configuration": "F407",
+          "execution": "execution_2611292008",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5d7ba34409b2f2c3d61576ae95f5a5aebe5fa838b8433bd38d73e90b412176db"
+        },
+        {
+          "configuration": "F407",
+          "execution": "execution_2611292015",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dd37a08a4a7bcdea0c2f4ccc2c2f6370f101d8b37df33793b733cfc8af8b5a0f"
+        },
+        {
+          "configuration": "F407",
+          "execution": "execution_2611292024",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3da1ecd2e94b2add29b59683295cd761f0e638cc6de25e7edd0278e00cd6e7d6"
+        },
+        {
+          "configuration": "F407",
+          "execution": "execution_2611292031",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e2a42fa5b845729be4c039d19082c3bf6f25e1d7d11dc310d7fb0f0582c0a990"
+        },
+        {
+          "configuration": "F407",
+          "execution": "execution_2611292037",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eb300d6c180b4b5666c3c17bc79a24ff992ec52cd9be0a085db934505f11d961"
+        },
+        {
+          "configuration": "F408",
+          "execution": "execution_2611292102",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6ad8e5edb6e0ae02cfd4ddd060e5a10236087ad6e08e8716085ecb5c2ec6a35d"
+        },
+        {
+          "configuration": "F408",
+          "execution": "execution_2611292124",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bcdf42e57717daa5c5c59067944bf255b93567523f57d7eb09708898a74f23ac"
+        },
+        {
+          "configuration": "F408",
+          "execution": "execution_2611292152",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9db6a895a558c93ea0323cfada026c24ebf25d4bdddec5e5197c0181d7e5b0f1"
+        },
+        {
+          "configuration": "F408",
+          "execution": "execution_2611292210",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a274cbd6de0024a7d8cc0a5d54440a92c7409e707e27892567b70b3aef4832dc"
+        },
+        {
+          "configuration": "F408",
+          "execution": "execution_2611292226",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a098d9f5804aef555efaafa4f482aec28fe6c8fbcbc738e3935ebddefda5fa4c"
+        },
+        {
+          "configuration": "F409",
+          "execution": "execution_2611292229",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c34cd5b2e4f182e8b3048efdb13f24041d36f7bf6e1b77c53f1e57198c5daa96"
+        },
+        {
+          "configuration": "F409",
+          "execution": "execution_2611292233",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1f5a30ee1ff805029939cc0380506e9bcb888ee4297f27c1ffbfb3280e369580"
+        },
+        {
+          "configuration": "F409",
+          "execution": "execution_2611292236",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "16ce1659d00af132f5b2fbba5b1495cf51a44f9de4c84f0c26fd4029804684ca"
+        },
+        {
+          "configuration": "F409",
+          "execution": "execution_2611292239",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e9c799316253a02d846cbaf713e077ef94ace3129ba78a69caf0912ee7722e83"
+        },
+        {
+          "configuration": "F409",
+          "execution": "execution_2611292243",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "eca5752b3ac45c1c2b5ad44ff53e9915796675e099acbb81b8216b5794f7ac91"
+        },
+        {
+          "configuration": "F410",
+          "execution": "execution_2611292252",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a746b972d706f25030ddf2180c89c8a72e1fee13e7cbe7134b3b4216937e9e52"
+        },
+        {
+          "configuration": "F410",
+          "execution": "execution_2611292300",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b440a7faf3bd2cc4f443385b1d986d44b979e9c516b9276969b94c2cdad2d068"
+        },
+        {
+          "configuration": "F410",
+          "execution": "execution_2611292305",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0d317ad99732969f5d40bd005b65bdaccfe22208814e6bf77be151b7c639f053"
+        },
+        {
+          "configuration": "F410",
+          "execution": "execution_2611292310",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e9f39fb9b52cf5f2689081d39b15ed6e61b29b2566d8eac7eab1143f7c7add8c"
+        },
+        {
+          "configuration": "F410",
+          "execution": "execution_2611292317",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "db08805d7dcc2768541f1a78b03d170ab985c6fea4aa4447585d3bb8a42372d8"
+        },
+        {
+          "configuration": "F411",
+          "execution": "execution_2611292333",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "86257d84d678b50d4f3fab57d22ac7e3f83ea88ef90f31d01610ac878c8fee34"
+        },
+        {
+          "configuration": "F411",
+          "execution": "execution_2611292359",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dd3e047d43911eaab0745379775826ea030047254d64b516799fd183823a38f5"
+        },
+        {
+          "configuration": "F411",
+          "execution": "execution_2611300015",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d70638e80e4363189e5b23e55e0c46d20b3ab4b567e54c7846e559f9f0338f20"
+        },
+        {
+          "configuration": "F411",
+          "execution": "execution_2611300032",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3a074f44936681dec18f6e75388474f1e0144513d64c0247cc448d2474915be2"
+        },
+        {
+          "configuration": "F411",
+          "execution": "execution_2611300103",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b0787fc8e4463eed02f4e5ad04435b5d9ed199a2940562c5601bdb39c778d3bf"
+        },
+        {
+          "configuration": "F412",
+          "execution": "execution_2611291941",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8bb9193720fa22d036fc379e3bc8cb64554fc9a689b3a02347843c95ca7cd610"
+        },
+        {
+          "configuration": "F412",
+          "execution": "execution_2611291951",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e81a4b8944b1125bd7df4fd87658260b6261537ed16cf328166b9516379c65d4"
+        },
+        {
+          "configuration": "F412",
+          "execution": "execution_2611292002",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2a7fffbe47ab429f83c920c7adf49fec90ce8e8b4e22a406b97b9722b9d08c31"
+        },
+        {
+          "configuration": "F412",
+          "execution": "execution_2611292013",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dca5c30348590818ee46f27f79970494091e57659dda75a282e4685d9e7360e3"
+        },
+        {
+          "configuration": "F412",
+          "execution": "execution_2611292018",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0343e29e584f24c84951374c5b84845ff3c7d371eb90ef00cf81157c29d2dbd5"
+        },
+        {
+          "configuration": "F413",
+          "execution": "execution_2611292030",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d6588dc912009e4b194fceb5216e8efb123ba6c4afc9bc3f61f5220d62be839d"
+        },
+        {
+          "configuration": "F413",
+          "execution": "execution_2611292054",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c5d028c0d9de9f20de0b84498b2b8b846a4ef21c2a2b04c0fdc759bfb5f0c723"
+        },
+        {
+          "configuration": "F413",
+          "execution": "execution_2611292112",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b2ea193529a15ed0d0a2febf6baa9ac07bb570ff0942b159b3e82c91537e991d"
+        },
+        {
+          "configuration": "F413",
+          "execution": "execution_2611292131",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4661bc414d81d3c32f7559484d5cef2068ee8cf4eb6b9a015f9934dbecf126da"
+        },
+        {
+          "configuration": "F413",
+          "execution": "execution_2611292153",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f27a82ded303c74096150f046091170de7634df36ec46b53a13620785df4b8d9"
+        },
+        {
+          "configuration": "F414",
+          "execution": "execution_2611292222",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b34901adc42bef21ee047929d3819f3737f13b7114155e2673a1e7542dd17e55"
+        },
+        {
+          "configuration": "F414",
+          "execution": "execution_2611292300",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ae8b3f0904a2ad10243d771e3c9da4514cd611f79fc1b93a2da11dd93eb233ff"
+        },
+        {
+          "configuration": "F414",
+          "execution": "execution_2611292337",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1d42d1f5cd2e6d72d00d2878547f2d43374fec3a72adf99727f3df69e03869f1"
+        },
+        {
+          "configuration": "F414",
+          "execution": "execution_2611300019",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8725b4839afdbc93520cb61a4dd5fd1ea3272bdd76aab21335749096b36c2a9c"
+        },
+        {
+          "configuration": "F414",
+          "execution": "execution_2611300105",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "044dea5dded88e69104cc06db41a9092dbaab2e6c4bbbc0a102b9666e7d49476"
+        },
+        {
+          "configuration": "K401",
+          "execution": "execution_2611300111",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2ae676eb28e92ee06bf9f9c5f355594a28fc38b2996c9d45c7ff336d2611acdf"
+        },
+        {
+          "configuration": "K401",
+          "execution": "execution_2611300117",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c061c696e820498af488b5aaded768b0bd4cf55eed1f676ca96c80e2b9fda8fb"
+        },
+        {
+          "configuration": "K401",
+          "execution": "execution_2611300124",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9c6c9fe652be95ccad26260208be996047c1f3fdb13cd83d1ee2ef0c83f68b26"
+        },
+        {
+          "configuration": "K401",
+          "execution": "execution_2611300128",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "95df18f7d9a34045c102fc7a5389f0f6461dc81fb2e2adf52f5001ff3464aacf"
+        },
+        {
+          "configuration": "K401",
+          "execution": "execution_2611300130",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8db1e7a93ae5d24766b2ae9f0be34fccb2f5899cdc9b5f0f6d6e07adff8b808e"
+        },
+        {
+          "configuration": "K402",
+          "execution": "execution_2611300138",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e372ad6925d3b4ffdb5d85893e92ffe7693f9fb6bbc1850fb1907885a3f4c0e0"
+        },
+        {
+          "configuration": "K402",
+          "execution": "execution_2611300148",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8c332966233e8cfd2d8d0262e69deb72acae00843944ea828c23ac3c90a02d09"
+        },
+        {
+          "configuration": "K402",
+          "execution": "execution_2611300156",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3db36b6061e2a96753e939a209cb3cbe13d7aa9672352477cf620361c96feb68"
+        },
+        {
+          "configuration": "K402",
+          "execution": "execution_2611300202",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d59baa77f32084d08e6479289aa4e0b019f3c90d50ac2aa45c1df811b6d940ef"
+        },
+        {
+          "configuration": "K402",
+          "execution": "execution_2611300212",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d866be0593b827075d79fa82da29e08f6ee7514ca487421584db29f89163c56c"
+        }
+      ]
+    },
+    {
+      "benchmark": "KITI",
+      "modality": "literal",
+      "model": "qwen/qwen3-32b",
+      "corpus": {
+        "filename": "questions.KITI.literal.2.txt",
+        "sha256": "dae38d1a4512837a9786302bc1b74702da9d756fc9e9eeb210b2b15c3930c4bd"
+      },
+      "runs": [
+        {
+          "configuration": "F500",
+          "execution": "execution_2611291952",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "95aeeba97c223bfaaa9288dacd6dc1dba65932a7743e4a70ecee68d573f2c3ac"
+        },
+        {
+          "configuration": "F500",
+          "execution": "execution_2611292016",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "723e48615142347f275ae0220b87a3597a552882fb4f3a72c1187befa6ed6dc7"
+        },
+        {
+          "configuration": "F500",
+          "execution": "execution_2611292042",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "3b2e0f54abf1e1586ee172f69e0c6ff461ecfb26cbdf57b7f71555bde8ad4bdb"
+        },
+        {
+          "configuration": "F500",
+          "execution": "execution_2611292123",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7376991c3d01ed157a09a5460aa74772026f603ef67f250263e2d5d05d57e0a4"
+        },
+        {
+          "configuration": "F500",
+          "execution": "execution_2611292158",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "124427946db4533c48956eda76c5570f190779fc94ba2041e68fc2d447e01d3d"
+        },
+        {
+          "configuration": "F501",
+          "execution": "execution_2611292221",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "73415a0bbd90abf233816399d41eff60465e54d1af692fcea0f11cd5c924472a"
+        },
+        {
+          "configuration": "F501",
+          "execution": "execution_2611292245",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "591f4f342629e76ac18dc3dd421b5f350abe60246e127c1998960bcc0302b61f"
+        },
+        {
+          "configuration": "F501",
+          "execution": "execution_2611292307",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "e1d327f8fb2224046220ce05088ca44a500ff0e0c7ef77e1bdd0932d670f4a43"
+        },
+        {
+          "configuration": "F501",
+          "execution": "execution_2611292336",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f704054ca616db17ae1b5bafa676bc7e6078ec8678e2ee0e7588aef696dd2aee"
+        },
+        {
+          "configuration": "F501",
+          "execution": "execution_2611292355",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b4256e2c303597d80ece2f924cde63c1e5c709e38ea4eedf17d7995f7ee1eef4"
+        },
+        {
+          "configuration": "F502",
+          "execution": "execution_2611300022",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9e2e7cc3b36b5dae024affc6050705b2532deb0fed92bc637f6e1faf7ac5a448"
+        },
+        {
+          "configuration": "F502",
+          "execution": "execution_2611300051",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c9eeb3569ac56ea7c77462fc165c75eba332143300d32c4ce885ef794c758395"
+        },
+        {
+          "configuration": "F502",
+          "execution": "execution_2611300122",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "2feae7a872f6e341018a1dce78142f8660169e7f2d40d9a921fd156b98eda393"
+        },
+        {
+          "configuration": "F502",
+          "execution": "execution_2611300156",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "138f33a65a30e872b6f8916bb96dc327fc4386955f0d8437091d52955b9b71ec"
+        },
+        {
+          "configuration": "F502",
+          "execution": "execution_2611300234",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d6d336f7653d5747a42900effe56ab1d82c3dc6efcce02d0f8f723e4dcf27a37"
+        },
+        {
+          "configuration": "F503",
+          "execution": "execution_2611292014",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "90808149316bbafc36fb72291fce39d4098afdb8310a3c9d41b0e36be7867eb9"
+        },
+        {
+          "configuration": "F503",
+          "execution": "execution_2611292057",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ff1f800847a79cde3cf22228cfb2effc4d206a9bbb8decd1460483f6bbd97812"
+        },
+        {
+          "configuration": "F503",
+          "execution": "execution_2611292201",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6d479ba86a158b26ec677da84db6fdfe2870f2b62e00f54c27b43a9e9ae37653"
+        },
+        {
+          "configuration": "F503",
+          "execution": "execution_2611292254",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5aa0ba6aff6aec9049664915551fd9135c10e20ccf6c20689101860d1ad2c1dd"
+        },
+        {
+          "configuration": "F503",
+          "execution": "execution_2611292348",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "18e040b32b094e1a2c2d281faedafa3e87451f420b9eab9ad54d2f43e01963a7"
+        },
+        {
+          "configuration": "F504",
+          "execution": "execution_2611300045",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b45cc2e468d7253d97666c9b41ad9361d52895358009d1b4e5e6e74a16e0287a"
+        },
+        {
+          "configuration": "F504",
+          "execution": "execution_2611300157",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9145bd2fb0cdbc1056997bee06f6289a9e65001d3b4b460b2abbd0a37ff9a225"
+        },
+        {
+          "configuration": "F504",
+          "execution": "execution_2611300314",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "627441335b117706c55b99a9b4b72f2d6aa83287e7875862c5d12c50f4aa83a7"
+        },
+        {
+          "configuration": "F504",
+          "execution": "execution_2611300417",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c670a8eab1d252ede37360f705ff619635438c1c30d097a5caba3ec0ddbbe46a"
+        },
+        {
+          "configuration": "F504",
+          "execution": "execution_2611300459",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8a7eb1e7d63fe65ef4f6627093a7014e89e05741cdd8b76e4573b2cec40b2425"
+        },
+        {
+          "configuration": "F505",
+          "execution": "execution_2611292122",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "333b6081a4c982407956b55f28ab0a1f108a27f4a1613ef60369063e5982fcdf"
+        },
+        {
+          "configuration": "F505",
+          "execution": "execution_2611292323",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "806ab1af7cea0ad421209a8124f47215a7b485dc3e32fd3adb2dc89589c18aeb"
+        },
+        {
+          "configuration": "F505",
+          "execution": "execution_2611300115",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8f7b572ccbe8829cd85cd6bde55201274940ccafb12dea22b0d314e4530ab0ec"
+        },
+        {
+          "configuration": "F505",
+          "execution": "execution_2611300327",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b0b6de9a36a5ff153c22300a2543aaa45d8349fecdcba290db1c211df5eb0ec7"
+        },
+        {
+          "configuration": "F505",
+          "execution": "execution_2611300456",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dcb2f32d462ae3f1ba6f8cacc7d29ac95935c6e73de5b585f757d7c89c567778"
+        },
+        {
+          "configuration": "F506",
+          "execution": "execution_2611300539",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ee51469fda22a96c015b0c4938507dc50686a51fb102e385af2075729efe82cc"
+        },
+        {
+          "configuration": "F506",
+          "execution": "execution_2611300633",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "82c90fedd06ec0b7bd173136f2d87a2b9e1da09916837c0ac011fd11109a9e1a"
+        },
+        {
+          "configuration": "F506",
+          "execution": "execution_2611300711",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5a046e57c656c0d3acf0ec31ec03e508f1fa6542831ea6c0d70ef1f95879b0ca"
+        },
+        {
+          "configuration": "F506",
+          "execution": "execution_2611300806",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0b0509b2b2ad23ab9fa87964c625d3e80aa1ea9f48e69ce9aac1d6157973b372"
+        },
+        {
+          "configuration": "F506",
+          "execution": "execution_2611300904",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "c30b9165d10a2838fdc41b3e7a23f0889bda661caf52f95b7a44dcaccbf70575"
+        },
+        {
+          "configuration": "F507",
+          "execution": "execution_2611292035",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4e815930c51142d73978a9ff2f5bf735b2fa71defa3727498c28a9f5a5a1ff6e"
+        },
+        {
+          "configuration": "F507",
+          "execution": "execution_2611292159",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "819f62cc13b6bd5bf8f792bb6132082e30f15c4f9812f90aa28c90bce2349db6"
+        },
+        {
+          "configuration": "F507",
+          "execution": "execution_2611292312",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6a6d18fa962a38460eb544da40b5a043f0b224e8d460130d864d633aba43d199"
+        },
+        {
+          "configuration": "F507",
+          "execution": "execution_2611300021",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "455b9b8ae41aa6114438af0505015b95fe8a04bd4622dfe7d99f5e74b7f23ba7"
+        },
+        {
+          "configuration": "F507",
+          "execution": "execution_2611300145",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "1df8c074f119e567176dd2503f63b4aa42c5ee9bba55645312b928fcd4b8e2cc"
+        },
+        {
+          "configuration": "F508",
+          "execution": "execution_2611300338",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a5a813a224a5e13efaf9b18eecf92d92f4d0cf254ce4275f14a11f7a833796ef"
+        },
+        {
+          "configuration": "F508",
+          "execution": "execution_2611300451",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "49d2459339b4086e47fe8599ab7de35172f5b62d5451d8dca46d417d25dbc3bc"
+        },
+        {
+          "configuration": "F508",
+          "execution": "execution_2611300610",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "900de3abaf434d40c65ba6a97df887d0be2856c4c70deb6d609e98fa67a7f7e1"
+        },
+        {
+          "configuration": "F508",
+          "execution": "execution_2611300727",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7480f6fdba3cb8d2d5f78e0fff6521fb11d1db1506970c05826b42c1ccac747d"
+        },
+        {
+          "configuration": "F508",
+          "execution": "execution_2611300926",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "40cd087b68a56c9bfcb1d7c2d27f17b50b922fce1b811b94ac608ef05e1e7366"
+        },
+        {
+          "configuration": "F509",
+          "execution": "execution_2611292014",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "6aeeffbb04c719e971622d10cae79c0054e045856737728663d58f8b7c2954bf"
+        },
+        {
+          "configuration": "F509",
+          "execution": "execution_2611292058",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "0d07bd875811d66e117d6402b16202ab497a34d6777f824843ff569436f80eb6"
+        },
+        {
+          "configuration": "F509",
+          "execution": "execution_2611292202",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8de34476de21a32f9f105ea8eae6dfd915cd02e5a154d6d74aa2ebb75df1c6bd"
+        },
+        {
+          "configuration": "F509",
+          "execution": "execution_2611292249",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "dc11cfc86af5e3d2d2890f3ecca855952d2cc21afe01157923eeb6918a6c8c72"
+        },
+        {
+          "configuration": "F509",
+          "execution": "execution_2611292340",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "13f86d52e464a661399227899f47a431e365701fb9833c029f279d1cdde5b7d1"
+        },
+        {
+          "configuration": "F510",
+          "execution": "execution_2611300039",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "db7922fce30adf7cc238415951c2cae92badb0f64f3b0f4547fa3a0d473decee"
+        },
+        {
+          "configuration": "F510",
+          "execution": "execution_2611300156",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "21a69244ad034f1a8d7e3699e7939fd0e10c19b88f7b854492b11518a99207e1"
+        },
+        {
+          "configuration": "F510",
+          "execution": "execution_2611300314",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d97eee246bf0f56b9a3df53dbe02eda1dfc441e65c84b1b91a15cbb1309c918b"
+        },
+        {
+          "configuration": "F510",
+          "execution": "execution_2611300414",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ccbb7abd6a7a4c380451c1428b0c6ce41ab3fc3b34696f33fd14ee1b28b26cb4"
+        },
+        {
+          "configuration": "F510",
+          "execution": "execution_2611300502",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "11f04ebf06e435d7a989fa659d1fdcba6cec494bfed34a8c69b2290d93e425e9"
+        },
+        {
+          "configuration": "F511",
+          "execution": "execution_2611292052",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "bdf786cb4e0e066bdd6e94287e3e5d30d3bc99ce64cc800013b5a9c034f6bfbd"
+        },
+        {
+          "configuration": "F511",
+          "execution": "execution_2611292246",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "b0e2cf346963415aed1f30b3b8ffcc43b967c37ebeae9e61f60d550eedfd67aa"
+        },
+        {
+          "configuration": "F511",
+          "execution": "execution_2611300015",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4aeeefd42570e812e587cdb4b4af9f7b1aa5faa955481e0d299d79230a05400c"
+        },
+        {
+          "configuration": "F511",
+          "execution": "execution_2611300155",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "83951d4b84e5b36fd66d411b6d2ec3020bf708d4bfcc8fab6234ff2dea4cbbda"
+        },
+        {
+          "configuration": "F511",
+          "execution": "execution_2611300343",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fb7a767fa7972701206542898be8958e2647c93c0c822e8641a8cd0ef2e0390a"
+        },
+        {
+          "configuration": "F512",
+          "execution": "execution_2611300420",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "524bd0932444335c271e3be5e1debf9ddcf4eb211aa4e35093aa8c55ee7e3412"
+        },
+        {
+          "configuration": "F512",
+          "execution": "execution_2611300456",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "4c36cc75942095cd26c8b646a3c1bd96bcb7e28ab38153748f420cd701e311a6"
+        },
+        {
+          "configuration": "F512",
+          "execution": "execution_2611300540",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "69e01e31947b273c9eef5259f32dad00f239669977bfe877c9c99de07f24561c"
+        },
+        {
+          "configuration": "F512",
+          "execution": "execution_2611300629",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d02f5a578a69cc4f51317daf6f0a1beca059c2a9a3d5283ef09bad6aafd4f576"
+        },
+        {
+          "configuration": "F512",
+          "execution": "execution_2611300710",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ed2b33504c1c23175552a9eeb8319b181445c8629b55f22973f643fd5ead1645"
+        },
+        {
+          "configuration": "F513",
+          "execution": "execution_2611292036",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ec5ebf9452a8972c260b0b02d4490c7aa74e75a1c005df00419e92b7864ada84"
+        },
+        {
+          "configuration": "F513",
+          "execution": "execution_2611292205",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "fdca3c96006ad65ced1c1ea56c84b5b45d824f9d29aa50192528e2878634cda5"
+        },
+        {
+          "configuration": "F513",
+          "execution": "execution_2611292317",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "ecc3272bf5985a7b53ecffc7e4f8ad8abd99c7c51e587dd05030f5c0dc8e68b9"
+        },
+        {
+          "configuration": "F513",
+          "execution": "execution_2611300028",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d8936377eb3e0971986191d8765f9bb220fd3cd366a6b58ccda2f879b5546ccc"
+        },
+        {
+          "configuration": "F513",
+          "execution": "execution_2611300150",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "729790fbe12e56a621d0a5bc133a7bf34c84030a4f0529749620ac8574115547"
+        },
+        {
+          "configuration": "F514",
+          "execution": "execution_2611300325",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "5e76bb5ccc1d5c47d07b5d4fb99508c5c7729e27c716eb2b3766f75d5dd2dbf9"
+        },
+        {
+          "configuration": "F514",
+          "execution": "execution_2611300437",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "8d3e0dc4e2c3e55d0b2014f2bba7e4be62ecaeb0fa2124c507df960e8be47004"
+        },
+        {
+          "configuration": "F514",
+          "execution": "execution_2611300548",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "d32adb096d9a52df1fea08e39965877f9fea875fffd2d1fd346dff4c25a86a28"
+        },
+        {
+          "configuration": "F514",
+          "execution": "execution_2611300706",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "809716ba614ba81ae227935792c7549a2839a73360a457a112334b9776ea28dc"
+        },
+        {
+          "configuration": "F514",
+          "execution": "execution_2611300847",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "78d106d22e94a3383df8c779e37e436c43628a0b934651906430ed3312ad2e67"
+        },
+        {
+          "configuration": "K501",
+          "execution": "execution_2611292011",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a25b87a9e4cc6eb4722369f8104c0b7672845505aaf6bd9a94efe76d6f05ccc0"
+        },
+        {
+          "configuration": "K501",
+          "execution": "execution_2611292053",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "9279a9ed4426c3eeff517bac2be67fe91615fdb927ba9e4581b90a9209837a26"
+        },
+        {
+          "configuration": "K501",
+          "execution": "execution_2611292153",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "102b81529a7e2fb840ea07112a691e12d87dadb3acf3921db533d8d7c418e4fb"
+        },
+        {
+          "configuration": "K501",
+          "execution": "execution_2611292251",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "7924b7ac56d1d299eda72f535530d0ebd66331581be4e86eed1eb3ed84a24ae5"
+        },
+        {
+          "configuration": "K501",
+          "execution": "execution_2611292340",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "09236ff59d741b56378a5225539e5aababdac1adacf6a8fdb701b87777a1aed8"
+        },
+        {
+          "configuration": "K502",
+          "execution": "execution_2611300059",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "aabfd7d960a537194e0ac958fb90c5e6492a6a3a278e3c315a9a805f307e3736"
+        },
+        {
+          "configuration": "K502",
+          "execution": "execution_2611300236",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "f0d261afe9f6cd0d02f5e8e1e8f017e64879388e500630d678942da4e1d612ef"
+        },
+        {
+          "configuration": "K502",
+          "execution": "execution_2611300355",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "a0150fb379d2dae80cbe42653bbf2e90e9d2388c8b8aeaf92785891dbbacd3ed"
+        },
+        {
+          "configuration": "K502",
+          "execution": "execution_2611300445",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "65bf47197f30c71be3a7b0afefd4fe9f562406a2e5363b1c569f0a166e62482e"
+        },
+        {
+          "configuration": "K502",
+          "execution": "execution_2611300549",
+          "evaluation": "rateresults_literal.tsv",
+          "sha256": "765a34b4ef998a62713c3622978ae3428151e20fed4e58ef0ffd567a8340f13b"
+        }
+      ]
+    },
+    {
+      "benchmark": "KITI",
+      "modality": "textual",
+      "model": "meta-llama/llama-3.1-70b-instruct",
+      "corpus": {
+        "filename": "questionsKITI.2.txt",
+        "sha256": "b448c7564e310aa4b2c3de4b76d35889ee56160287bffb97b70a856b695a2398"
+      },
+      "runs": [
+        {
+          "configuration": "F700",
+          "execution": "execution_2611291936",
+          "evaluation": "rateresults.txt",
+          "sha256": "f51db5bebd24d284b3dae6510c46827d5708436f7c2403af813f94f14d48503e"
+        },
+        {
+          "configuration": "F700",
+          "execution": "execution_2611291944",
+          "evaluation": "rateresults.txt",
+          "sha256": "a04da3397f1bfa4d87327a6d5f126eeb7361a5859fb2f34b518648d239255927"
+        },
+        {
+          "configuration": "F700",
+          "execution": "execution_2611291953",
+          "evaluation": "rateresults.txt",
+          "sha256": "7b3e68bd0d7557f486ab1bae8cee28ac28b89ef283f6e7a136ae9cc2815d7da6"
+        },
+        {
+          "configuration": "F700",
+          "execution": "execution_2611292001",
+          "evaluation": "rateresults.txt",
+          "sha256": "d173e3fed24bd198731d54faf1c2b426d2ff6fc64a92b6b38c15a5e7a9b2f057"
+        },
+        {
+          "configuration": "F700",
+          "execution": "execution_2611292009",
+          "evaluation": "rateresults.txt",
+          "sha256": "8bab075f03265d51a246523cdf0daf6fb3107ebc8d0156604443b41bfb99560b"
+        },
+        {
+          "configuration": "F701",
+          "execution": "execution_2611292015",
+          "evaluation": "rateresults.txt",
+          "sha256": "95625734d84e61ee796d1db36d6711e72742b7dceb8d5630bec4ad5383b7f1a7"
+        },
+        {
+          "configuration": "F701",
+          "execution": "execution_2611292020",
+          "evaluation": "rateresults.txt",
+          "sha256": "48f7141024ae0ed116c878fa66268f2cb5837e14dc3a8ca63cd01edee0d16a86"
+        },
+        {
+          "configuration": "F701",
+          "execution": "execution_2611292025",
+          "evaluation": "rateresults.txt",
+          "sha256": "2647c424c3dcfd310426856bd16f4143b65d328436486a63026789e3e3c0524f"
+        },
+        {
+          "configuration": "F701",
+          "execution": "execution_2611292030",
+          "evaluation": "rateresults.txt",
+          "sha256": "60290ac0e5aec0fa2ed81c1f2b1531e4e2b0cf708122d02c01b7e44556761c29"
+        },
+        {
+          "configuration": "F701",
+          "execution": "execution_2611292035",
+          "evaluation": "rateresults.txt",
+          "sha256": "22550e19d3c2b35043421aaab08a8e4f84ba7a0e0df8bcd8eb80cee34b40978a"
+        },
+        {
+          "configuration": "F702",
+          "execution": "execution_2611292041",
+          "evaluation": "rateresults.txt",
+          "sha256": "bcd1fc201b8bcf0acef660e1f228a108284a92c2601297f4bfe5978f5921a415"
+        },
+        {
+          "configuration": "F702",
+          "execution": "execution_2611292047",
+          "evaluation": "rateresults.txt",
+          "sha256": "5991d6d7a64c64eb4aadac5aeeba79c1b29e85754a7a9d9a07eace5cc0853d2f"
+        },
+        {
+          "configuration": "F702",
+          "execution": "execution_2611292053",
+          "evaluation": "rateresults.txt",
+          "sha256": "d31a1870e9650e5bf6588b397917d0d64e07d6a5f5372c3a0b6e71adb8f9796e"
+        },
+        {
+          "configuration": "F702",
+          "execution": "execution_2611292059",
+          "evaluation": "rateresults.txt",
+          "sha256": "8577c312127f822f02c14f1a020d73b20dbb297a7e53ca297759cdcccfcb322c"
+        },
+        {
+          "configuration": "F702",
+          "execution": "execution_2611292106",
+          "evaluation": "rateresults.txt",
+          "sha256": "78d442f1dad96f13a1b9cf78147fcddc48bd0fefe17bede67f4234b059025015"
+        },
+        {
+          "configuration": "F703",
+          "execution": "execution_2611292112",
+          "evaluation": "rateresults.txt",
+          "sha256": "4e35bb8e2af95563e1d088e268ddbb2f59c386f16d5cb77986cdd48c1bec8a32"
+        },
+        {
+          "configuration": "F703",
+          "execution": "execution_2611292118",
+          "evaluation": "rateresults.txt",
+          "sha256": "75e067a01fd15d144b1200e4ff031d227a3f85446d29646b28f56acd562661d5"
+        },
+        {
+          "configuration": "F703",
+          "execution": "execution_2611292125",
+          "evaluation": "rateresults.txt",
+          "sha256": "baefd758eb2a9199a1894643afa0198673d02330da91b7b3a2794e234100fcd8"
+        },
+        {
+          "configuration": "F703",
+          "execution": "execution_2611292131",
+          "evaluation": "rateresults.txt",
+          "sha256": "05497a95376b4f762696ba420a13861bb99d788c80838d496eda1e3ba676a967"
+        },
+        {
+          "configuration": "F703",
+          "execution": "execution_2611292137",
+          "evaluation": "rateresults.txt",
+          "sha256": "ae8488cf2fe100311b8ad9db10d0ecf7f124d3096f25a889be2919d6365d1511"
+        },
+        {
+          "configuration": "F704",
+          "execution": "execution_2611292145",
+          "evaluation": "rateresults.txt",
+          "sha256": "0a32da005a02fc50ddf08cd1a939d3a94b110b43b6e67e1b86b353cf950bc6bd"
+        },
+        {
+          "configuration": "F704",
+          "execution": "execution_2611292152",
+          "evaluation": "rateresults.txt",
+          "sha256": "3e5b72f329cf61dbae209a7acd00e7a97e07994bcd658ace344ddc8bf6beea9f"
+        },
+        {
+          "configuration": "F704",
+          "execution": "execution_2611292200",
+          "evaluation": "rateresults.txt",
+          "sha256": "d5d8336d7986340aa22ca23d30533efc93ae160c70b065594b2c9fc94a0658ad"
+        },
+        {
+          "configuration": "F704",
+          "execution": "execution_2611292208",
+          "evaluation": "rateresults.txt",
+          "sha256": "5c10246391d7014c7db6fa2bcfa641bc99ff62d9cc5d67bf4e2023b99e7e1fcf"
+        },
+        {
+          "configuration": "F704",
+          "execution": "execution_2611292216",
+          "evaluation": "rateresults.txt",
+          "sha256": "b7de4df2e21179ee944372e4fcbc0e44b0c7e57ccd2ef29e8e80fb1697e2f46c"
+        },
+        {
+          "configuration": "F705",
+          "execution": "execution_2611292228",
+          "evaluation": "rateresults.txt",
+          "sha256": "8e03226b0a06aa82e5020f83bccd28a810cee8aff585c7c9d5c97cf9122cc022"
+        },
+        {
+          "configuration": "F705",
+          "execution": "execution_2611292239",
+          "evaluation": "rateresults.txt",
+          "sha256": "db89a42974d5d223a571a8e870d362e910f8c5db122a598ed92f63bd56693171"
+        },
+        {
+          "configuration": "F705",
+          "execution": "execution_2611292251",
+          "evaluation": "rateresults.txt",
+          "sha256": "5fc120f132d9f714f9bc229ea2c23edbf469feaa36d94220ddd407c920b52af1"
+        },
+        {
+          "configuration": "F705",
+          "execution": "execution_2611292303",
+          "evaluation": "rateresults.txt",
+          "sha256": "157aef1e6238156f57384eef2591e246eae63cb6c7db1c36747248549f471728"
+        },
+        {
+          "configuration": "F705",
+          "execution": "execution_2611292317",
+          "evaluation": "rateresults.txt",
+          "sha256": "d480658961612ca36494ca73a718914ff8bd5388f601822eeecdf505c23ad8f8"
+        },
+        {
+          "configuration": "F706",
+          "execution": "execution_2611292324",
+          "evaluation": "rateresults.txt",
+          "sha256": "1aeb91acfe06699e64909bd7df2c40617743d9961247e4e8b65902565c09bfb8"
+        },
+        {
+          "configuration": "F706",
+          "execution": "execution_2611292332",
+          "evaluation": "rateresults.txt",
+          "sha256": "58eb261969115ed61d1ec4eb367af2574cd488c67c569dc48dec96d9a2cf000d"
+        },
+        {
+          "configuration": "F706",
+          "execution": "execution_2611292339",
+          "evaluation": "rateresults.txt",
+          "sha256": "624033e98767868e05eecf2be9f0bfe86df04b7a0e195ba0d62252979cc5d500"
+        },
+        {
+          "configuration": "F706",
+          "execution": "execution_2611292346",
+          "evaluation": "rateresults.txt",
+          "sha256": "6d9e3778a5a475edb54e7a7c4bc655ad6ad8e6c4a97b64e74893f3bd965180e5"
+        },
+        {
+          "configuration": "F706",
+          "execution": "execution_2611292354",
+          "evaluation": "rateresults.txt",
+          "sha256": "700039ac36facb35f91885c7fc6c3568f1e3004faa594f63951138224441e276"
+        },
+        {
+          "configuration": "F707",
+          "execution": "execution_2611300003",
+          "evaluation": "rateresults.txt",
+          "sha256": "ab10ad1f22d4750978cc4342e193deb9042da8b36dc7f11a610d528e96370a0b"
+        },
+        {
+          "configuration": "F707",
+          "execution": "execution_2611300012",
+          "evaluation": "rateresults.txt",
+          "sha256": "8af5f3b90e7bc8b3290c921e37e4855fb2371aff31806751cf89a02b133d565c"
+        },
+        {
+          "configuration": "F707",
+          "execution": "execution_2611300021",
+          "evaluation": "rateresults.txt",
+          "sha256": "c1b01bb75324781649e169da086fd33ef75cd87ce1028950e1e0c0b5ecc3b035"
+        },
+        {
+          "configuration": "F707",
+          "execution": "execution_2611300030",
+          "evaluation": "rateresults.txt",
+          "sha256": "52ff773cf68382c710a19de7146e868130cf670b55c96383fb59126ace14b299"
+        },
+        {
+          "configuration": "F707",
+          "execution": "execution_2611300039",
+          "evaluation": "rateresults.txt",
+          "sha256": "03074851480ea84044d89a6859376645153b51d64bccf331f19ce1f95f7e7900"
+        },
+        {
+          "configuration": "F708",
+          "execution": "execution_2611300052",
+          "evaluation": "rateresults.txt",
+          "sha256": "297a7de9557651f70fe59ce58c9ac6463f9cb47efcf38d188ea71d73419e5144"
+        },
+        {
+          "configuration": "F708",
+          "execution": "execution_2611300104",
+          "evaluation": "rateresults.txt",
+          "sha256": "2291e1760ab597cda45549295234e16c88fb62a0023cc94cd810ce87b88640ae"
+        },
+        {
+          "configuration": "F708",
+          "execution": "execution_2611300115",
+          "evaluation": "rateresults.txt",
+          "sha256": "d3369226c0a188b23bc44c920069174674d07b28fc04457c7efa9ee9b5f79d8a"
+        },
+        {
+          "configuration": "F708",
+          "execution": "execution_2611300126",
+          "evaluation": "rateresults.txt",
+          "sha256": "270f32214f13523598cb818b6e860259f7834c045de7a17fe14631c006cd9063"
+        },
+        {
+          "configuration": "F708",
+          "execution": "execution_2611300138",
+          "evaluation": "rateresults.txt",
+          "sha256": "242d3132e96ea29969a74ab906f2b4214a1f5483a83d569697da72b92c70b957"
+        },
+        {
+          "configuration": "F709",
+          "execution": "execution_2611300145",
+          "evaluation": "rateresults.txt",
+          "sha256": "daf6215d267ddc530b028549ce320a8c9d06dd5ed15d81d9c24072dc25a0d5c8"
+        },
+        {
+          "configuration": "F709",
+          "execution": "execution_2611300152",
+          "evaluation": "rateresults.txt",
+          "sha256": "1ff9d926347e1810fe590f5daabf8c70d0bb9ce094144fcbd234eb21783f0aa4"
+        },
+        {
+          "configuration": "F709",
+          "execution": "execution_2611300159",
+          "evaluation": "rateresults.txt",
+          "sha256": "cfe03d9e818c422083db1808473f53cd249b3c9060a450f993d2d8f1b3b057d1"
+        },
+        {
+          "configuration": "F709",
+          "execution": "execution_2611300206",
+          "evaluation": "rateresults.txt",
+          "sha256": "6c99cd167bc7bc895f50b98358d7b6c8a6be01ebe0b78eff536a1b9a45ac2006"
+        },
+        {
+          "configuration": "F709",
+          "execution": "execution_2611300213",
+          "evaluation": "rateresults.txt",
+          "sha256": "b7d2de319636ba0cf56973e78c03abb0eb478652b8702a50af7e437df0225f9c"
+        },
+        {
+          "configuration": "F710",
+          "execution": "execution_2611300221",
+          "evaluation": "rateresults.txt",
+          "sha256": "de3c019494dc29199f5e74eb90fb60dbc5bbcd32ac24afe97adc64ff4dd9b880"
+        },
+        {
+          "configuration": "F710",
+          "execution": "execution_2611300229",
+          "evaluation": "rateresults.txt",
+          "sha256": "655057428356662ae115b4fa78feee4a586fc270aea908052b5f05ea8f7984ba"
+        },
+        {
+          "configuration": "F710",
+          "execution": "execution_2611300238",
+          "evaluation": "rateresults.txt",
+          "sha256": "28609e940ae722612339533303897882dcf09a1e3b8d2de32d87851a304cc912"
+        },
+        {
+          "configuration": "F710",
+          "execution": "execution_2611300246",
+          "evaluation": "rateresults.txt",
+          "sha256": "cf303d59f8f44f49353f7e9b92289db0d30292b4ea4c44f32cb6bc8ae2bcdf82"
+        },
+        {
+          "configuration": "F710",
+          "execution": "execution_2611300255",
+          "evaluation": "rateresults.txt",
+          "sha256": "ea96e4aaaf6d5179f17f70d1a7b8c2024af7fcb09984ac5253696784ec8cd5a8"
+        },
+        {
+          "configuration": "F711",
+          "execution": "execution_2611300306",
+          "evaluation": "rateresults.txt",
+          "sha256": "54fd5c6e4098346633454d748946a1992997efe08134f9352ff01831b8d8bccf"
+        },
+        {
+          "configuration": "F711",
+          "execution": "execution_2611300318",
+          "evaluation": "rateresults.txt",
+          "sha256": "f42f5f75f5e4cefa58538197c19ebd6f9b21195eb3adcae7de34a2fc0d955a26"
+        },
+        {
+          "configuration": "F711",
+          "execution": "execution_2611300329",
+          "evaluation": "rateresults.txt",
+          "sha256": "c876da37aaae8b035a85ed074874b8cced4dedaa8a23d25494e25e38edb562a0"
+        },
+        {
+          "configuration": "F711",
+          "execution": "execution_2611300341",
+          "evaluation": "rateresults.txt",
+          "sha256": "a3fcd9147a8c17dd42495d53f6acdd5942801b2142b24617bc49d658f0ceea44"
+        },
+        {
+          "configuration": "F711",
+          "execution": "execution_2611300352",
+          "evaluation": "rateresults.txt",
+          "sha256": "354f45819124b243cbdb50c110218876b3637ee5e9fccabcc2009b0fdcf66a20"
+        },
+        {
+          "configuration": "F712",
+          "execution": "execution_2611300401",
+          "evaluation": "rateresults.txt",
+          "sha256": "35382ff6cfd1b84ec294af3497265ad3d10418a9dbd2abe9be8347204b0123b7"
+        },
+        {
+          "configuration": "F712",
+          "execution": "execution_2611300409",
+          "evaluation": "rateresults.txt",
+          "sha256": "384ea10146963897c20f3cd589e573c721363974e1a4ad4193c667fa976e8eb0"
+        },
+        {
+          "configuration": "F712",
+          "execution": "execution_2611300417",
+          "evaluation": "rateresults.txt",
+          "sha256": "65a087655987318cee39321de69250e02f1726739961a88e102bea88300de622"
+        },
+        {
+          "configuration": "F712",
+          "execution": "execution_2611300426",
+          "evaluation": "rateresults.txt",
+          "sha256": "cf0b87ef4d2b2ac2f3a053a7389170b9780089ea152b0068fd9e2f9673671032"
+        },
+        {
+          "configuration": "F712",
+          "execution": "execution_2611300435",
+          "evaluation": "rateresults.txt",
+          "sha256": "2575686a386b9eec89b12b5007f9e9534973e3b503d256711a7751dd2376c656"
+        },
+        {
+          "configuration": "F713",
+          "execution": "execution_2611300445",
+          "evaluation": "rateresults.txt",
+          "sha256": "9dde8ab39231af2a0f1dbbcd15acfa3366ed8c3252204b3ecada2adc7339351a"
+        },
+        {
+          "configuration": "F713",
+          "execution": "execution_2611300455",
+          "evaluation": "rateresults.txt",
+          "sha256": "204e3e70a8735acc8f48d129c1ffcfc0ae6811d7b2d539a4afec066df27c9868"
+        },
+        {
+          "configuration": "F713",
+          "execution": "execution_2611300504",
+          "evaluation": "rateresults.txt",
+          "sha256": "62d281d1dc3ff09956cf57b448bc672499fed6431b5e2bb6bb2c1265231f65ad"
+        },
+        {
+          "configuration": "F713",
+          "execution": "execution_2611300514",
+          "evaluation": "rateresults.txt",
+          "sha256": "7963f2be3e9fb7947ec901b5216da2aade20dbe2129821e0dff4a575c24708f4"
+        },
+        {
+          "configuration": "F713",
+          "execution": "execution_2611300525",
+          "evaluation": "rateresults.txt",
+          "sha256": "48fc8c6ed295aba93686aeb1870f32995324627b529547403edc72a57b084a1c"
+        },
+        {
+          "configuration": "F714",
+          "execution": "execution_2611300537",
+          "evaluation": "rateresults.txt",
+          "sha256": "3e580a04b5388d43d4cd8947168a32b3101300856c8eae75f95a6519d0d2acdd"
+        },
+        {
+          "configuration": "F714",
+          "execution": "execution_2611300549",
+          "evaluation": "rateresults.txt",
+          "sha256": "8c8bca3c00aaeddec2fe10629bfc4647206f6b427fa7c77269646b60bbe78948"
+        },
+        {
+          "configuration": "F714",
+          "execution": "execution_2611300601",
+          "evaluation": "rateresults.txt",
+          "sha256": "254d3ec856186682533d4440c9a07823df4189b8c1daf90e85de89e3e9117f7f"
+        },
+        {
+          "configuration": "F714",
+          "execution": "execution_2611300620",
+          "evaluation": "rateresults.txt",
+          "sha256": "7f1a02921a45f6bb084d30aff10d60eab62f367d510ac69d74c71ec47225e66b"
+        },
+        {
+          "configuration": "F714",
+          "execution": "execution_2611300632",
+          "evaluation": "rateresults.txt",
+          "sha256": "ae35ebaa43ec3fcd3ec9caf37f2eadf1e905a68764c9957c1942e35dbc2badc0"
+        }
+      ]
+    }
+  ],
+  "pending_groups": [
+    "IRN/textual/meta-llama/llama-3.1-8b-instruct: (0, 0, 0, 0): 0 configuraciones identificadas; (0, 1, 0, 0): 0 configuraciones identificadas; (0, 5, 0, 0): 0 configuraciones identificadas; (1, 1, 0, 0): 0 configuraciones identificadas; (1, 1, 1, 1): 0 configuraciones identificadas; (1, 1, 1, 8): 0 configuraciones identificadas; (1, 5, 0, 0): 0 configuraciones identificadas; (1, 5, 1, 1): 0 configuraciones identificadas; (1, 5, 1, 8): 0 configuraciones identificadas; (5, 1, 0, 0): 0 configuraciones identificadas; (5, 1, 5, 1): 0 configuraciones identificadas; (5, 1, 5, 8): 0 configuraciones identificadas; (5, 5, 0, 0): 0 configuraciones identificadas; (5, 5, 5, 1): 0 configuraciones identificadas; (5, 5, 5, 8): 0 configuraciones identificadas",
+    "IRN/textual/qwen/qwen3-32b: (0, 0, 0, 0): 0 configuraciones identificadas; (0, 1, 0, 0): 0 configuraciones identificadas; (0, 5, 0, 0): 0 configuraciones identificadas; (1, 1, 0, 0): 0 configuraciones identificadas; (1, 1, 1, 1): 0 configuraciones identificadas; (1, 1, 1, 8): 0 configuraciones identificadas; (1, 5, 0, 0): 0 configuraciones identificadas; (1, 5, 1, 1): 0 configuraciones identificadas; (1, 5, 1, 8): 0 configuraciones identificadas; (5, 1, 0, 0): 0 configuraciones identificadas; (5, 1, 5, 1): 0 configuraciones identificadas; (5, 1, 5, 8): 0 configuraciones identificadas; (5, 5, 0, 0): 0 configuraciones identificadas; (5, 5, 5, 1): 0 configuraciones identificadas; (5, 5, 5, 8): 0 configuraciones identificadas",
+    "KITI/textual/meta-llama/llama-3.1-8b-instruct: (0, 0, 0, 0): 0 configuraciones identificadas; (0, 1, 0, 0): 0 configuraciones identificadas; (0, 5, 0, 0): 0 configuraciones identificadas; (1, 1, 0, 0): 0 configuraciones identificadas; (1, 1, 1, 1): 0 configuraciones identificadas; (1, 1, 1, 8): 0 configuraciones identificadas; (1, 5, 0, 0): 0 configuraciones identificadas; (1, 5, 1, 1): 0 configuraciones identificadas; (1, 5, 1, 8): 0 configuraciones identificadas; (5, 1, 0, 0): 0 configuraciones identificadas; (5, 1, 5, 1): 0 configuraciones identificadas; (5, 1, 5, 8): 0 configuraciones identificadas; (5, 5, 0, 0): 0 configuraciones identificadas; (5, 5, 5, 1): 0 configuraciones identificadas; (5, 5, 5, 8): 0 configuraciones identificadas",
+    "KITI/textual/qwen/qwen3-32b: (0, 0, 0, 0): 0 configuraciones identificadas; (0, 1, 0, 0): 0 configuraciones identificadas; (0, 5, 0, 0): 0 configuraciones identificadas; (1, 1, 0, 0): 0 configuraciones identificadas; (1, 1, 1, 1): 0 configuraciones identificadas; (1, 1, 1, 8): 0 configuraciones identificadas; (1, 5, 0, 0): 0 configuraciones identificadas; (1, 5, 1, 1): 0 configuraciones identificadas; (1, 5, 1, 8): 0 configuraciones identificadas; (5, 1, 0, 0): 0 configuraciones identificadas; (5, 1, 5, 1): 0 configuraciones identificadas; (5, 1, 5, 8): 0 configuraciones identificadas; (5, 5, 0, 0): 0 configuraciones identificadas; (5, 5, 5, 1): 0 configuraciones identificadas; (5, 5, 5, 8): 0 configuraciones identificadas"
+  ]
+}

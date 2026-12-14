@@ -1,0 +1,1307 @@
+<h1>Consulta de recursos de preventa</h1>
+Ficha de IoTProvider para recursos de preventa en un entorno de demostración. Referencia CAS-308.
+
+Datos de consulta: https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+
+Recursos de demostración:
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+<h1>Guía de documentación 002</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-345.
+
+Recursos de demostración:
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r88xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r89xxxxxx
+
+<h1>Guía de documentación 003</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-382.
+
+Recursos de demostración:
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/r8cxxx/r8dxxx/
+- IoTProvider
+
+<h1>Guía de evaluación de dispositivos 004</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-419.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r90xxxxxxxxxxxxxxxxxxxx/r91xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r92xxxxxx
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r8exxxxxx
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r93xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r94xxxxxx
+
+Secuencia de trabajo:
+1. Si un dato de prueba contradice el registro, conserva ambas versiones en informe de compatibilidad y consulta al operador de relevo.
+2. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+3. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+4. Comprueba que protocolo de prueba permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+5. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+
+<h1>Guía de gestión de pedidos 005</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-456.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/r85/r96xxxxxxxxxxxxxxxxxxxxxxxx/r97xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r98xxxxxx
+
+Secuencia de trabajo:
+1. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+2. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+3. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+4. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+5. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+6. Comprueba que presupuesto de demostración permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+
+<h1>Compatibilidad de dispositivos IoT</h1>
+Ficha de IoTProvider para compatibilidad de dispositivos iot en un entorno de demostración. Referencia CAS-493.
+
+Datos de consulta: https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r9axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r9bxxxxxx.
+
+Recursos de demostración:
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/r87xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r8exxxxxx
+
+Secuencia de trabajo:
+1. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+2. Comprueba que configuración provisional permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+3. Coteja configuración provisional con el registro activo y marca como pendiente cualquier campo sin confirmar.
+
+<h1>Documentación - Revisión de evidencias del lote</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-530.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r9axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r9bxxxxxx
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Guía de gestión de accesos 008</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-567.
+
+Recursos de demostración:
+- https://nr9cxxxxx.nr9dxxx.recursocalimatilo.example/
+- Hugo Blanco Carmona
+- Robles Lara
+
+Secuencia de trabajo:
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 10 horas de demostración.
+
+<h1>Consulta de certificados IoT</h1>
+Ficha de IoTProvider para certificados iot en un entorno de demostración. Referencia CAS-604.
+
+Datos de consulta: https://nr9exx.iotprovider.example/r9fxxxxxxxx.
+
+Recursos de demostración:
+- https://nr9exx.iotprovider.example/r9fxxxxxxxx
+- IoTProvider
+
+<h1>Guía de documentación 010</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-641.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?ra5xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- https://iotprovider.example/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?ra4xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- https://iotprovider.example/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?ra6xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+2. Coteja ficha de referencia con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Adjunta una evidencia de prueba a consultas pendientes y comprueba que el resultado coincide con el criterio de aceptación.
+4. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 30 horas de demostración.
+
+<h1>Guía de documentación 011</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-678.
+
+Recursos de demostración:
+- Robles Lara
+- https://iotprovider.example/ra0xx/r99xxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?ra7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-678 en propuesta de revisión antes de trasladar el caso a la bandeja de revisión.
+
+<h1>Guía de documentación 012</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-715.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/r85/r86xxxxxxxxxxxxxxx/raaxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rabxxxxxx
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/ra8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?ra9xxxxxx
+
+Secuencia de trabajo:
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 10 horas de demostración.
+2. Anota el identificador CAS-715 en propuesta de revisión antes de trasladar el caso a la bandeja de revisión.
+3. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+
+<h1>Selección de tecnologías de conectividad</h1>
+Ficha de IoTProvider para selección de tecnologías de conectividad en un entorno de demostración. Referencia CAS-752.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/racxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?radxxxxxx
+
+Secuencia de trabajo:
+1. Comprueba que propuesta de revisión permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+
+<h1>Prueba de conectividad de un prototipo</h1>
+Ficha de IoTProvider para prueba de conectividad de un prototipo en un entorno de demostración. Referencia CAS-789.
+
+Recursos de demostración:
+- Noelia Vila Vega
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Guía de evaluación de dispositivos 015</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-826.
+
+Recursos de demostración:
+- IoTProvider
+- Oliva Calvo
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+3. Registra el resultado en el informe y conserva una copia de revisión junto a protocolo de prueba.
+
+<h1>Revisión de una propuesta técnica</h1>
+Ficha de IoTProvider para revisión de una propuesta técnica en un entorno de demostración. Referencia CAS-863.
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Agrupa los casos repetidos en copia controlada y registra un resultado separado para las excepciones.
+3. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+
+<h1>Guía de asistencia operativa 017</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-900.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/raexxxxxxxxxxxxxxxxxxxxxx/rafxxxxxx/rb0x.aspx
+
+<h1>Biblioteca de recursos operativos</h1>
+Ficha de IoTProvider para biblioteca de recursos operativos en un entorno de demostración. Referencia CAS-937.
+
+Datos de consulta: https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/; Buzón Faro CAS-937.
+
+Recursos de demostración:
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/
+- IoTProvider
+
+<h1>Panel de documentación operativa</h1>
+Ficha de IoTProvider para panel de documentación operativa en un entorno de demostración. Referencia CAS-974.
+
+Datos de consulta: https://www.recursofaroabedul.example/; https://nrb1xxxxxxxxxxx.recursodunaabedul.example/.
+
+Recursos de demostración:
+- https://nrb1xxxxxxxxxxx.recursodunaabedul.example/
+
+<h1>Registro y seguimiento de incidencias</h1>
+Ficha de IoTProvider para registro y seguimiento de incidencias en un entorno de demostración. Referencia CAS-020.
+
+Datos de consulta: https://iotprovider.example/rb2.
+
+Recursos de demostración:
+- https://iotprovider.example/rb2
+
+<h1>Guía de documentación 021</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-057.
+
+Recursos de demostración:
+- Julia Ríos Iglesias
+- https://iotprovider.example/rb3/r85/r86xxxxxxxxxxxxxxx/rb4xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rb5xxxxxx
+
+Secuencia de trabajo:
+1. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 14 horas de demostración.
+2. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+3. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-057.
+4. Si un dato de prueba contradice el registro, conserva ambas versiones en nota de conformidad y consulta al operador de relevo.
+
+<h1>Guía de documentación 022</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-094.
+
+Recursos de demostración:
+- https://iotprovider.example/rb6/r85/r86xxxxxxxxxxxxxxx/rb7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rb8xxxxxx
+
+<h1>Guía de evaluación de dispositivos 023</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-131.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/rb9xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rbaxxxxxx
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en pieza de laboratorio y consulta al operador de relevo.
+3. Comprueba que protocolo de prueba permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+
+<h1>Guía de evaluación de dispositivos 024</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-168.
+
+Recursos de demostración:
+- Muñoz Blanco
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+2. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 42 horas de demostración.
+3. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Resumen de coordinación operativa</h1>
+Ficha de IoTProvider para resumen de coordinación operativa en un entorno de demostración. Referencia CAS-205.
+
+Datos de consulta: Bandeja Marea CAS-205.
+
+<h1>Guía de documentación 026</h1>
+<h1>Guía de gestión de pedidos 027</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-279.
+
+Recursos de demostración:
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/rbbxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rbcxxxxxx
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-279 en acuse de entrega antes de trasladar el caso a la bandeja de revisión.
+
+<h1>Guía de gestión de pedidos 028</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-316.
+
+Recursos de demostración:
+- IoTProvider
+- https://iotprovider.example/r84/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/rc0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rc1=rc2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rc3=rc4&rc5=rc4&rc6=rc7xxx
+
+Secuencia de trabajo:
+1. Comprueba que acuse de entrega permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+4. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+5. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+
+<h1>Guía de gestión de pedidos 029</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-353.
+
+Recursos de demostración:
+- Lozano Vargas
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Registra el resultado en el informe y conserva una copia de revisión junto a acuse de entrega.
+3. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+
+<h1>Guía de gestión de pedidos 030 (CAS-390)</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-390.
+
+Secuencia de trabajo:
+1. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+2. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+3. Anota el identificador CAS-390 en propuesta de servicio antes de trasladar el caso a la bandeja de revisión.
+4. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+
+<h1>Guía de gestión de pedidos 030 (CAS-427)</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-427.
+
+Secuencia de trabajo:
+1. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+2. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+3. Entrega al relevo el expediente y pide que confirme la recepción dentro de 6 horas de demostración.
+4. Comprueba que propuesta de servicio permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+
+<h1>Guía de gestión de pedidos 032</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-464.
+
+Secuencia de trabajo:
+1. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+2. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+3. Anota el identificador CAS-464 en acuse de entrega antes de trasladar el caso a la bandeja de revisión.
+4. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 10 horas de demostración.
+5. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+6. Agrupa los casos repetidos en presupuesto de demostración y registra un resultado separado para las excepciones.
+
+<h1>Guía de asistencia operativa 033</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-501.
+
+Recursos de demostración:
+- IoTProvider
+- https://nrc8xxxx.nrc9xxxxxx.nrca.iotprovider.example/rcb/r4fxxx/rcc
+
+Secuencia de trabajo:
+1. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-501.
+
+<h1>Guía de gestión de pedidos 034</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-538.
+
+Secuencia de trabajo:
+1. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+
+<h1>Guía de gestión de pedidos 035</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-575.
+
+Recursos de demostración:
+- a.aleman.aranda@iotprovider.example
+- Lozano Vargas
+- Blanco Castro
+- e.aroca.caballero@iotprovider.example
+- https://nrcdx.nrc9xxxxxx.iotprovider.example/rcexxxxxxxx/rcfxxxxx/rd0x/rd1xx?rd2xxxxxxxxxxxxxxxxx
+- p.arias.bravo@iotprovider.example
+- m.avila.calvo@iotprovider.example
+- h.aranda.beltran@iotprovider.example
+- IoTProvider
+- l.aguilar.alonso@iotprovider.example
+- j.alonso.aroca@iotprovider.example
+- Nieto Blanco
+- s.amaro.baeza@iotprovider.example
+- Rojas Linares
+
+Secuencia de trabajo:
+1. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+4. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+5. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+6. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+7. Entrega al relevo el expediente y pide que confirme la recepción dentro de 10 horas de demostración.
+8. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+9. Coteja propuesta de servicio con el registro activo y marca como pendiente cualquier campo sin confirmar.
+10. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 10 horas de demostración.
+11. Adjunta una evidencia de prueba a presupuesto de demostración y comprueba que el resultado coincide con el criterio de aceptación.
+12. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+13. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+14. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+15. Registra el resultado en el informe y conserva una copia de revisión junto a propuesta de servicio.
+16. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+17. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-575.
+18. Agrupa los casos repetidos en propuesta de servicio y registra un resultado separado para las excepciones.
+19. Comprueba que propuesta de servicio permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+20. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+21. Si un dato de prueba contradice el registro, conserva ambas versiones en propuesta de servicio y consulta al operador de relevo.
+22. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+23. Anota el identificador CAS-575 en presupuesto de demostración antes de trasladar el caso a la bandeja de revisión.
+24. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+
+<h1>Guía de gestión de pedidos 036</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-612.
+
+Recursos de demostración:
+- Palacios Castaño
+- https://iotprovider.example/rd3/rd4/rd5xxxxx/rd6xxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-612.
+2. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+3. Comprueba que propuesta de servicio permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+4. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+5. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+6. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+7. Entrega al relevo el expediente y pide que confirme la recepción dentro de 30 horas de demostración.
+8. Coteja propuesta de servicio con el registro activo y marca como pendiente cualquier campo sin confirmar.
+9. Anota el identificador CAS-612 en presupuesto de demostración antes de trasladar el caso a la bandeja de revisión.
+10. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+11. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+12. Adjunta una evidencia de prueba a ficha comercial simulada y comprueba que el resultado coincide con el criterio de aceptación.
+13. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+14. Si un dato de prueba contradice el registro, conserva ambas versiones en propuesta de servicio y consulta al operador de relevo.
+15. Agrupa los casos repetidos en acuse de entrega y registra un resultado separado para las excepciones.
+16. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+17. Registra el resultado en el informe y conserva una copia de revisión junto a propuesta de servicio.
+18. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+19. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+20. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+21. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+22. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+23. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 30 horas de demostración.
+
+<h1>Guía de gestión de pedidos 037</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-649.
+
+Recursos de demostración:
+- IoTProvider
+- https://iotprovider.example/rd3/rd4/rd5xxxxx/rd7xxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Registra el resultado en el informe y conserva una copia de revisión junto a ficha comercial simulada.
+2. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Anota el identificador CAS-649 en propuesta de servicio antes de trasladar el caso a la bandeja de revisión.
+5. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+6. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+7. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+8. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+9. Coteja acuse de entrega con el registro activo y marca como pendiente cualquier campo sin confirmar.
+
+<h1>Guía de gestión de pedidos 038</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-686.
+
+Secuencia de trabajo:
+1. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+2. Anota el identificador CAS-686 en ficha comercial simulada antes de trasladar el caso a la bandeja de revisión.
+3. Coteja presupuesto de demostración con el registro activo y marca como pendiente cualquier campo sin confirmar.
+
+<h1>Guía de gestión de pedidos 039</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-723.
+
+Secuencia de trabajo:
+1. Si un dato de prueba contradice el registro, conserva ambas versiones en presupuesto de demostración y consulta al operador de relevo.
+2. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+3. Entrega al relevo el expediente y pide que confirme la recepción dentro de 14 horas de demostración.
+
+<h1>Guía de gestión de accesos 040</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-760.
+
+Recursos de demostración:
+- a.beltran.castro@iotprovider.example
+- b.baeza.carmona@iotprovider.example
+- https://nrd8xx.robleclaraingenieria.example/rd9/rdax/rdbxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rdcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- Roble Clara Ingeniería
+- IoTProvider
+- l.barbero.casado@iotprovider.example
+
+Secuencia de trabajo:
+1. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-760.
+2. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+3. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+5. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+6. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 18 horas de demostración.
+7. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+
+<h1>Guía de logística 041</h1>
+Ficha de IoTProvider para logística en un entorno de demostración. Referencia CAS-797.
+
+Recursos de demostración:
+- l.barbero.casado@iotprovider.example
+- Roble Clara Ingeniería
+- https://nrd8xx.robleclaraingenieria.example/rd9/rdax/rdbxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rdcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rddxxxxxxxxxx&rdexxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xls&rdfxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&re0xxxxxxxxxxxxxxx&re1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&re2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- a.beltran.castro@iotprovider.example
+- IoTProvider
+- b.baeza.carmona@iotprovider.example
+
+Secuencia de trabajo:
+1. Adjunta una evidencia de prueba a orden de transporte y comprueba que el resultado coincide con el criterio de aceptación.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-797.
+
+<h1>Guía de evaluación de dispositivos 042</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-834.
+
+Recursos de demostración:
+- a.beltran.castro@iotprovider.example
+- IoTProvider
+
+<h1>Guía de gestión de accesos 043</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-871.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/re3xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?re4xxxxxx
+- a.beltran.castro@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-871 en solicitud temporal antes de trasladar el caso a la bandeja de revisión.
+2. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+3. Adjunta una evidencia de prueba a comprobante de autorización y comprueba que el resultado coincide con el criterio de aceptación.
+
+<h1>Guía de gestión de accesos 044</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-908.
+
+Recursos de demostración:
+- g.bueno.duran@recursodunabrezo.example
+- Julia Ríos Iglesias
+- j.blanco.cortes@iotprovider.example
+- j.garcia@iotprovider.example
+- s.bravo.delgado@iotprovider.example
+- https://iotprovider.example/r95/r85/r86xxxxxxxxxxxxxxx/re5xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?re6xxxxxx
+- Márquez Aguilar
+- IoTProvider
+- Ríos Iglesias
+- j.alonso.aroca@iotprovider.example
+
+Secuencia de trabajo:
+1. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+2. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+3. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+4. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+
+<h1>Guía de documentación 045</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-945.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/re7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.docx?re8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&re9xxx&reaxxx&rebxxxxxx
+
+Secuencia de trabajo:
+1. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+2. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+3. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+
+<h1>Guía de documentación 046</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-982.
+
+Recursos de demostración:
+- IoTProvider
+- Robles Lara
+- j.robles.lara@iotprovider.example
+
+<h1>Guía de documentación 047</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-028.
+
+Recursos de demostración:
+- IoTProvider
+- https://iotprovider.example/recxxxxxx/redxxxxx
+
+<h1>Guía de documentación 048</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-065.
+
+Recursos de demostración:
+- IoTProvider
+- p.caballero.exposito@iotprovider.example
+
+<h1>Guía de documentación 049</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-102.
+
+Recursos de demostración:
+- IoTProvider
+- e.cabrera.flores@iotprovider.example
+
+Secuencia de trabajo:
+1. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en registro de seguimiento y consulta al operador de relevo.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+
+<h1>Canal de asistencia operativa</h1>
+Ficha de IoTProvider para canal de asistencia operativa en un entorno de demostración. Referencia CAS-139.
+
+Recursos de demostración:
+- p.caballero.exposito@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Si un dato de prueba contradice el registro, conserva ambas versiones en resultado de conexión y consulta al operador de relevo.
+2. Coteja configuración provisional con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Entrega al relevo el expediente y pide que confirme la recepción dentro de 18 horas de demostración.
+
+<h1>Guía de documentación 051</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-176.
+
+Recursos de demostración:
+- m.calvo.galan@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+
+<h1>Guía de documentación 052</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-213.
+
+Recursos de demostración:
+- m.calvo.galan@iotprovider.example
+- IoTProvider
+
+<h1>Guía de documentación 053</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-250.
+
+Recursos de demostración:
+- Roble Clara Ingeniería
+- https://nrd8xx.robleclaraingenieria.example/rd9/reexxxx/refxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/rf0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?re2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rdcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 14 horas de demostración.
+2. Comprueba que nota de conformidad permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+3. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+
+<h1>Guía de asistencia operativa 054</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-287.
+
+Recursos de demostración:
+- https://iotprovider.example/rb2
+- IoTProvider
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/rf1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rf2xxxxxx
+- l.carmona.herrero@iotprovider.example
+- https://iotprovider.example/r84/r85/r86xxxxxxxxxxxxxxx/rf3xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rf4xxxxxx
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Guía de evaluación de dispositivos 055</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-324.
+
+Recursos de demostración:
+- IoTProvider
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/rf5xxxxxx/
+
+<h1>Guía de evaluación de dispositivos 056</h1>
+<h1>Guía de documentación 057</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-398.
+
+Recursos de demostración:
+- IoTProvider
+- http://nrf6xxx.recursodunacedro.example
+- https://nrf7xxxxxxxx.iotprovider.example/rf8xxxxxxxxxx/rf9xxxxxxxxxxx
+
+<h1>Guía de evaluación de dispositivos 058</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-435.
+
+Recursos de demostración:
+- IoTProvider
+- http://host-192-0-2-1.example/rfaxxxxxxxxx/rfbxxxxxxxxxxxxxxxx
+- http://host-192-0-2-1.example/rfaxxxxxxxxx/rfcxx/rfdxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- http://nrfexxxxxxxx.iotprovider.example/rffxxxx/r100/r101x/r102xx/r103xx/r104xxxxxxxxxxxxxxxxxxxx/r105xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.pdf
+
+Secuencia de trabajo:
+1. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+2. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+3. Comprueba que informe de compatibilidad permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+
+<h1>Guía de documentación 059</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-472.
+
+Recursos de demostración:
+- https://www.recursodunaencina.example/r106xxxx
+
+<h1>Consulta de material de soporte</h1>
+Ficha de IoTProvider para material de soporte en un entorno de demostración. Referencia CAS-509.
+
+Recursos de demostración:
+- https://iotprovider.example/r8f/r85/r86xxxxxxxxxxxxxxx/r107xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r108xxxxx
+- IoTProvider
+- a.carrasco.iglesias@iotprovider.example
+- Soler Palacios
+- j.casado.jurado@iotprovider.example
+
+Secuencia de trabajo:
+1. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+
+<h1>Guía de evaluación de dispositivos 061</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-546.
+
+Recursos de demostración:
+- IoTProvider
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/rf5xxxxxx/
+
+<h1>Configuración del correo de servicio</h1>
+Ficha de IoTProvider para configuración del correo de servicio en un entorno de demostración. Referencia CAS-583.
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+
+<h1>Guía de documentación 063</h1>
+<h1>Guía de documentación 064</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-657.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/r85/r86xxxxxxxxxxxxxxx/r109xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r10axxxxx
+
+Secuencia de trabajo:
+1. Si un dato de prueba contradice el registro, conserva ambas versiones en ficha de referencia y consulta al operador de relevo.
+
+<h1>Guía de evaluación de dispositivos 065</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-694.
+
+Recursos de demostración:
+- https://iotprovider.example/rb2
+
+<h1>Guía de documentación 066</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-731.
+
+Recursos de demostración:
+- Oliva Calvo
+
+Secuencia de trabajo:
+1. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-731.
+2. Coteja informe de revisión con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+
+<h1>Tramitación de una solicitud de datos</h1>
+Ficha de IoTProvider para tramitación de una solicitud de datos en un entorno de demostración. Referencia CAS-768.
+
+Recursos de demostración:
+- o.conde.marin@iotprovider.example
+- Cabrera Expósito
+- https://iotprovider.example/r95/r85/r99xxxxxxxxxxxxx/r10bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r10cxxxxx
+- Oliva Calvo
+- IoTProvider
+- d.cortes.medina@iotprovider.example
+- g.castro.lozano@iotprovider.example
+
+Secuencia de trabajo:
+1. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+2. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+3. Registra el resultado en el informe y conserva una copia de revisión junto a configuración provisional.
+4. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+5. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+6. Coteja perfil de prueba con el registro activo y marca como pendiente cualquier campo sin confirmar.
+
+<h1>Guía de documentación 068</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-805.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/r85/r86xxxxxxxxxxxxxxx/r10dxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r10exxxxx
+- https://iotprovider.example/r95/r85/r86xxxxxxxxxxxxxxx/r10fxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r110xxxxx&r111xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r112xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en registro de seguimiento y consulta al operador de relevo.
+3. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+
+<h1>Contacto para consultas operativas</h1>
+Ficha de IoTProvider para contacto para consultas operativas en un entorno de demostración. Referencia CAS-842.
+
+Datos de consulta: Mesa Ronda CAS-842.
+
+<h1>Solicitud logística y seguimiento de entregas</h1>
+Ficha de IoTProvider para solicitud logística y seguimiento de entregas en un entorno de demostración. Referencia CAS-879.
+
+Recursos de demostración:
+- Téllez Román
+- m.cruz.molina@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+2. Si un dato de prueba contradice el registro, conserva ambas versiones en acuse de recepción y consulta al operador de relevo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+4. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+
+<h1>Solicitud de asistencia para un cliente</h1>
+Ficha de IoTProvider para asistencia para un cliente en un entorno de demostración. Referencia CAS-916.
+
+Recursos de demostración:
+- IoTProvider
+- b.delgado.munoz@iotprovider.example
+
+Secuencia de trabajo:
+1. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+2. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 14 horas de demostración.
+3. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-916.
+
+<h1>Funciones del equipo de ingeniería IoT (CAS-953)</h1>
+Ficha de IoTProvider para funciones del equipo de ingeniería iot en un entorno de demostración. Referencia CAS-953.
+
+Secuencia de trabajo:
+1. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+2. Adjunta una evidencia de prueba a informe de compatibilidad y comprueba que el resultado coincide con el criterio de aceptación.
+3. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+
+<h1>Herramientas de consulta y atención</h1>
+Ficha de IoTProvider para herramientas de consulta y atención en un entorno de demostración. Referencia CAS-990.
+
+Datos de consulta: Ficha de referencia; Propuesta de revisión; Registro de seguimiento; Nota de conformidad.
+
+Recursos de demostración:
+- https://iotprovider.example/r116xx/r117xxxxxxxxxxx
+- l.diaz.nieto@iotprovider.example
+- IoTProvider
+- https://www.recursodunafresno.example/r113/r114xx/r115xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/
+
+Secuencia de trabajo:
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 6 horas de demostración.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-990.
+3. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+
+<h1>Disponibilidad de recursos operativos</h1>
+Ficha de IoTProvider para disponibilidad de recursos operativos en un entorno de demostración. Referencia CAS-036.
+
+Datos de consulta: https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r119xx.aspx
+
+<h1>Localización de documentación</h1>
+Ficha de IoTProvider para localización de documentación en un entorno de demostración. Referencia CAS-073.
+
+Datos de consulta: https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/; Buzón Faro CAS-937.
+
+Recursos de demostración:
+- IoTProvider
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/
+
+<h1>Guía de documentación 076</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-110.
+
+Recursos de demostración:
+- IoTProvider
+
+<h1>Guía de asistencia operativa 077</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-147.
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-147 en informe de cierre antes de trasladar el caso a la bandeja de revisión.
+2. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+3. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 18 horas de demostración.
+
+<h1>Guía de gestión de accesos 078</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-184.
+
+Recursos de demostración:
+- Roble Clara Ingeniería
+- b.delgado.munoz@iotprovider.example
+- v.duran.oliva@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+3. Agrupa los casos repetidos en solicitud temporal y registra un resultado separado para las excepciones.
+
+<h1>Guía de evaluación de dispositivos 079</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-221.
+
+Recursos de demostración:
+- https://nrd8xx.robleclaraingenieria.example/rd9/reexxxx/refxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/r11axxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?re2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rdcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- Roble Clara Ingeniería
+- IoTProvider
+- https://nrd8xx.robleclaraingenieria.example/r11b#/files/General?threadId3D19%3A4922a47512e8429d8d7ea664500fa771%40thread.skype&ctx3Dchannel&context3DGeneral&rootfolder3D%252Fsites%252FIoTDevices.TMEHI%252FShared%2520Documents%252FGeneral
+- https://nrd8xx.robleclaraingenieria.example/r11b#/files/General?threadId3D19%3AQQT6XTBwAqiI69AomuzCC9ZLz9MqQzhYW9Ql4M9Shms1%40thread.tacv2&ctx3Dchannel&context3DGeneral&rootfolder3D%252Fsites%252FTechTechTech.TMHSG%252FShared%2520Documents%252FGeneral
+- Julia Ríos Iglesias
+- https://nrd8xx.robleclaraingenieria.example/rd9/reexxxx/refxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/rf0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?re2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rdcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+3. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+4. Comprueba que matriz de comprobaciones permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+5. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+6. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+7. Adjunta una evidencia de prueba a matriz de comprobaciones y comprueba que el resultado coincide con el criterio de aceptación.
+8. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+
+<h1>Guía de conectividad 080</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-258.
+
+Recursos de demostración:
+- https://www.recursodunasauce.example/r128xxxxxxxxxxx/
+- https://www.recursoestelaabedul.example/r12b/r12cxxxxxxxxxxxxxxxxxxxxxxxxxx/
+- https://recursodunatilo.example/r129xxxx/r12axxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- https://www.recursodunalaurel.example/r11cxx/r11dxxx/r11exxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- https://recursodunaolmo.example/r122xxxxxxxx/r123xxxxxxxxxx/r124/r125xx/r126/r12dxxxxxxxxxx
+- https://recursodunaolmo.example/r122xxxxxxxx/r123xxxxxxxxxx/r124/r125xx/r126/r12exxxxxxxxxxxxxxxxxxxxxxx
+- https://recursoestelabrezo.example/r12fxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/
+- https://www.recursodunalaurel.example/r11fxxxxxxxxxxxx/r120xxxxxx/r121xxxxxxxxxx
+- http://recursoestelaencina.example/rfcxx/r134xxxxxxxxxxxxxxxxxxxxxxxxxxxx.pdf
+- https://recursodunaolmo.example/r122xxxxxxxx/r123xxxxxxxxxx/r124/r125xx/r126/r127xxxxxxxxxxxxxx
+- https://nr130xxxxxxxxxxxxx.recursoestelacedro.example/r131/r132/r133xxxxxxxxxxxxxxxxxxxxxxxxxxxx.html
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+2. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+3. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+4. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 18 horas de demostración.
+5. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+
+<h1>Guía de conectividad 081</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-295.
+
+Recursos de demostración:
+- https://iotprovider.example/r143xx/r144xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/
+- https://www.prismacosteraautomatizacion.example/r135xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/r136/r137xxxxxx/r138xxxxxxxxxxxxxxx
+- https://www.recursoestelalaurel.example/r13cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/r136/r13dxxxxxx/r13exxxxxxx?r13fxxxxxxxxxxx&r140xxxxxxxxxxxxxxxxxxxxxxxxx&r141xxxx&r142xxx
+- https://www.recursoestelafresno.example/r139xxx/r13axxxxxxxx/r13bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- Peñascoclara
+
+Secuencia de trabajo:
+1. Registra el resultado en el informe y conserva una copia de revisión junto a configuración provisional.
+2. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+3. Agrupa los casos repetidos en resultado de conexión y registra un resultado separado para las excepciones.
+4. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+5. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+
+<h1>Requisitos de seguridad de dispositivos</h1>
+Ficha de IoTProvider para requisitos de seguridad de dispositivos en un entorno de demostración. Referencia CAS-332.
+
+Datos de consulta: Pieza de laboratorio; Informe de compatibilidad; Protocolo de prueba; Matriz de comprobaciones.
+
+Secuencia de trabajo:
+1. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+2. Anota el identificador CAS-332 en protocolo de prueba antes de trasladar el caso a la bandeja de revisión.
+3. Adjunta una evidencia de prueba a protocolo de prueba y comprueba que el resultado coincide con el criterio de aceptación.
+
+<h1>Guía de evaluación de dispositivos 083</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-369.
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+
+<h1>Guía de asistencia operativa 084</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-406.
+
+Recursos de demostración:
+- j.esteban.padilla@iotprovider.example
+- https://iotprovider.example/rb6/r85/r86xxxxxxxxxxxxxxx/r145xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r146xxxxx"
+- IoTProvider
+
+Secuencia de trabajo:
+1. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+
+<h1>Guía de conectividad 085</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-443.
+
+Recursos de demostración:
+- VX477-0541
+- Robles Lara
+- Digital Cumbre Silvestre
+- Coralcostera Automatización
+- Cobremayor
+- IoTProvider
+
+Secuencia de trabajo:
+1. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 30 horas de demostración.
+2. Comprueba que perfil de prueba permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+3. Anota el identificador CAS-443 en resultado de conexión antes de trasladar el caso a la bandeja de revisión.
+4. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+5. Coteja configuración provisional con el registro activo y marca como pendiente cualquier campo sin confirmar.
+6. Si un dato de prueba contradice el registro, conserva ambas versiones en resultado de conexión y consulta al operador de relevo.
+7. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+8. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+9. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+10. Registra el resultado en el informe y conserva una copia de revisión junto a registro de disponibilidad.
+11. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+12. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+13. Entrega al relevo el expediente y pide que confirme la recepción dentro de 30 horas de demostración.
+
+<h1>Guía de documentación 086</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-480.
+
+Recursos de demostración:
+- https://nr147xxxxxxxxxxxxxxx.recursoestelaolmo.example/r148/r149x
+
+<h1>Guía de documentación 087</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-517.
+
+Recursos de demostración:
+- https://iotprovider.example/
+- IoTProvider
+
+<h1>Guía de gestión de accesos 088</h1>
+Ficha de IoTProvider para gestión de accesos en un entorno de demostración. Referencia CAS-554.
+
+Recursos de demostración:
+- r.exposito.pardo@recursoestelatilo.example
+- Adriana Palacios Castaño
+- https://www.recursoestelasauce.example
+
+Secuencia de trabajo:
+1. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+
+<h1>Guía de documentación 089</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-591.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/rafxxxxxx/r14axxxxxxxxxxxx.aspx
+- https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?r14bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14dxxx&r14ex
+
+Secuencia de trabajo:
+1. Adjunta una evidencia de prueba a nota de conformidad y comprueba que el resultado coincide con el criterio de aceptación.
+2. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+3. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+
+<h1>Tramitación de una baja operativa</h1>
+Ficha de IoTProvider para tramitación de una baja operativa en un entorno de demostración. Referencia CAS-628.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r118xxxxxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx?r14bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r14dxxx&r14ex
+
+Secuencia de trabajo:
+1. Anota el identificador CAS-628 en ficha de referencia antes de trasladar el caso a la bandeja de revisión.
+2. Coteja propuesta de revisión con el registro activo y marca como pendiente cualquier campo sin confirmar.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en propuesta de revisión y consulta al operador de relevo.
+
+<h1>Guía de asistencia operativa 091</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-665.
+
+Recursos de demostración:
+- IoTProvider
+- b.delgado.munoz@iotprovider.example
+- f.ferrer.pastor@iotprovider.example
+
+Secuencia de trabajo:
+1. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+
+<h1>Guía de evaluación de dispositivos 092</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-702.
+
+Recursos de demostración:
+- https://nr8axxxxx.iotprovider.example/r8bxxxxxxxxxxxxxxxxxxxxxxx/r4/r14fxxxxx/r150xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/
+- IoTProvider
+
+<h1>Consulta de material de referencia</h1>
+Ficha de IoTProvider para material de referencia en un entorno de demostración. Referencia CAS-739.
+
+Datos de consulta: https://recursofaroabedul.example/.
+
+Recursos de demostración:
+- https://recursofaroabedul.example/
+
+<h1>Buzón de cambios operativos</h1>
+Ficha de IoTProvider para buzón de cambios operativos en un entorno de demostración. Referencia CAS-776.
+
+Datos de consulta: m.calvo.galan@iotprovider.example.
+
+Recursos de demostración:
+- IoTProvider
+- m.calvo.galan@iotprovider.example
+
+<h1>Coordinación de una solicitud de soporte</h1>
+Ficha de IoTProvider para coordinación de una solicitud de soporte en un entorno de demostración. Referencia CAS-813.
+
+Recursos de demostración:
+- IoTProvider
+- m.calvo.galan@iotprovider.example
+- https://iotprovider.example/rb6/r85/r86xxxxxxxxxxxxxxx/r151xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?r152xxxxx
+
+Secuencia de trabajo:
+1. Registra el resultado en el informe y conserva una copia de revisión junto a registro de seguimiento.
+
+<h1>Canal de atención de segundo nivel</h1>
+Ficha de IoTProvider para canal de atención de segundo nivel en un entorno de demostración. Referencia CAS-850.
+
+Datos de consulta: m.calvo.galan@iotprovider.example.
+
+Recursos de demostración:
+- IoTProvider
+- m.calvo.galan@iotprovider.example
+
+<h1>Guía de conectividad 097</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-887.
+
+Recursos de demostración:
+- j.robles.lara@iotprovider.example
+- Robles Lara
+- IoTProvider
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Acceso al recurso de consulta</h1>
+Ficha de IoTProvider para acceso al recurso de consulta en un entorno de demostración. Referencia CAS-924.
+
+Datos de consulta: https://nr153.nr8axxxxx.iotprovider.example/.
+
+Recursos de demostración:
+- https://nr153.nr8axxxxx.iotprovider.example/
+- IoTProvider
+
+<h1>Guía de documentación 099</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-961.
+
+Recursos de demostración:
+- https://nr154xx.iotprovider.example/
+- IoTProvider
+
+<h1>Aprobación de una petición operativa</h1>
+Ficha de IoTProvider para aprobación de una petición operativa en un entorno de demostración. Referencia CAS-007.
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+2. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-007.
+3. Adjunta una evidencia de prueba a propuesta de revisión y comprueba que el resultado coincide con el criterio de aceptación.
+
+<h1>Identificación de la red WiFi de demostración</h1>
+Ficha de IoTProvider para la red wifi de demostración en un entorno de demostración. Referencia CAS-044.
+
+Datos de consulta: IoTProvider Laboratorio CAS-044.
+
+<h1>Solicitud de acceso para mantenimiento</h1>
+Ficha de IoTProvider para acceso para mantenimiento en un entorno de demostración. Referencia CAS-081.
+
+Recursos de demostración:
+- IoTProvider
+- n.flores.prieto@iotprovider.example
+- https://iotprovider.example/r8f/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/r155xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xls?r156xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&re9xxx&reaxxx&r157xxxxx
+- a.beltran.castro@iotprovider.example
+
+Secuencia de trabajo:
+1. Entrega al relevo el expediente y pide que confirme la recepción dentro de 6 horas de demostración.
+2. Agrupa los casos repetidos en solicitud temporal y registra un resultado separado para las excepciones.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en ventana de acceso y consulta al operador de relevo.
+
+<h1>Guía de documentación 103</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-118.
+
+Secuencia de trabajo:
+1. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+
+<h1>Cancelación de una asignación de servicio</h1>
+Ficha de IoTProvider para cancelación de una asignación de servicio en un entorno de demostración. Referencia CAS-155.
+
+Recursos de demostración:
+- b.delgado.munoz@iotprovider.example
+- IoTProvider
+
+Secuencia de trabajo:
+1. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+
+<h1>Guía de conectividad 105</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-192.
+
+Recursos de demostración:
+- 192.0.2.2
+- 192.0.2.4
+- 192.0.2.3
+- https://nr22.prismacosteraautomatizacion.example/r4/r158xxxx/r159xxxxx/r15a
+
+Secuencia de trabajo:
+1. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+
+<h1>Solicitud y consulta de un recurso remoto</h1>
+Ficha de IoTProvider para solicitud y consulta de un recurso remoto en un entorno de demostración. Referencia CAS-229.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/re7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.docx
+- Casado Hidalgo
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+
+<h1>Guía de documentación 107</h1>
+<h1>Guía de documentación 108</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-303.
+
+Recursos de demostración:
+- https://iotprovider.example/r95/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/r15bxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.docx?r15cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&r15d&r15e&r15fxxx
+- Robles Lara
+
+Secuencia de trabajo:
+1. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+
+<h1>Canal de solicitud de asistencia</h1>
+Ficha de IoTProvider para canal de solicitud de asistencia en un entorno de demostración. Referencia CAS-340.
+
+Datos de consulta: https://nr160xxxxxxxxxxx.iotprovider.example/.
+
+Recursos de demostración:
+- https://nr160xxxxxxxxxxx.iotprovider.example/
+
+<h1>Revisión de una consulta de seguridad</h1>
+Ficha de IoTProvider para revisión de una consulta de seguridad en un entorno de demostración. Referencia CAS-377.
+
+Datos de consulta: Pieza de laboratorio; Informe de compatibilidad; Protocolo de prueba; Matriz de comprobaciones.
+
+<h1>Guía de evaluación de dispositivos 111</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-414.
+
+Recursos de demostración:
+- IoTProvider
+
+Secuencia de trabajo:
+1. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+
+<h1>Guía de evaluación de dispositivos 112</h1>
+Ficha de IoTProvider para evaluación de dispositivos en un entorno de demostración. Referencia CAS-451.
+
+Recursos de demostración:
+- https://iotprovider.example/r84/rbd/ra0xx/r86xxxxxxxxxxxxxxx/ra1xxxxxxxxxxxxxxx/rbexxxx/rbfxxxxxxxx/r161xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?rc1=r162xxxxxxxxxxxxxxxxxxxxxxxxxxxxx&rc3=rc4&rc5=rc4&rc6=r163xx
+
+Secuencia de trabajo:
+1. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+2. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+3. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+
+<h1>Guía de conectividad 113</h1>
+Ficha de IoTProvider para conectividad en un entorno de demostración. Referencia CAS-488.
+
+Recursos de demostración:
+- Juncooriental Industria
+- VX016-0563
+- Robles Lara
+- VX207-0517
+- IoTProvider
+- Beltrán Calvo
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+3. Anota el identificador CAS-488 en resultado de conexión antes de trasladar el caso a la bandeja de revisión.
+4. Si cambia la persona de guardia, transfiere el expediente con el comprobante y deja constancia de la hora.
+5. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+6. Marca la comprobación como repetible si se puede completar otra vez con una muestra del mismo tipo.
+7. Registra el resultado en el informe y conserva una copia de revisión junto a configuración provisional.
+8. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 10 horas de demostración.
+9. Si un dato de prueba contradice el registro, conserva ambas versiones en registro de disponibilidad y consulta al operador de relevo.
+10. Si el caso está duplicado, conserva el expediente más reciente y deja un vínculo al anterior en el registro ficticio.
+11. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+12. Si la comprobación inicial falla, abre un registro de discrepancia y repite únicamente la parte afectada.
+13. Una vez verificada la salida, informa al responsable de seguimiento con el código CAS-488.
+14. Si la fecha de entrega cambia, añade un motivo y conserva el plazo inicial en el histórico de prueba.
+15. Cierra el caso en la consola de ejemplo solo después de comprobar el resultado y archivar el acuse.
+16. Coteja registro de disponibilidad con el registro activo y marca como pendiente cualquier campo sin confirmar.
+17. Elige un caso de muestra y asigna la revisión a un segundo operador del entorno de demostración.
+18. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+19. Agrupa los casos repetidos en perfil de prueba y registra un resultado separado para las excepciones.
+20. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+21. Adjunta una evidencia de prueba a resultado de conexión y comprueba que el resultado coincide con el criterio de aceptación.
+22. Comprueba que registro de disponibilidad permite reconstruir la decisión sin consultar mensajes ni capturas fuera del entorno ficticio.
+23. Comprueba la fecha de vigencia y pide una validación independiente si la fecha cae fuera de la ventana prevista.
+24. Entrega al relevo el expediente y pide que confirme la recepción dentro de 10 horas de demostración.
+
+<h1>Guía de documentación 114</h1>
+<h1>Guía de documentación 115</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-562.
+
+Recursos de demostración:
+- IoTProvider
+- d.fuentes.rey@iotprovider.example
+
+<h1>Guía de documentación 116</h1>
+<h1>Guía de documentación 117</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-636.
+
+Recursos de demostración:
+- m.cruz.molina@iotprovider.example
+- IoTProvider
+
+<h1>Guía de documentación 118</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-673.
+
+Recursos de demostración:
+- l.aguilar.alonso@iotprovider.example
+- IoTProvider
+
+<h1>Guía de gestión de pedidos 119</h1>
+Ficha de IoTProvider para gestión de pedidos en un entorno de demostración. Referencia CAS-710.
+
+Secuencia de trabajo:
+1. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+
+<h1>Guía de documentación 120</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-747.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/r164xxxxxxxxxxxx/r165xxxxxxx/ra1xxxxxxxxxxxxxxx/ra2xx/ra3xxxxx.aspx
+
+<h1>Guía de asistencia operativa 121</h1>
+Ficha de IoTProvider para asistencia operativa en un entorno de demostración. Referencia CAS-784.
+
+Recursos de demostración:
+- https://iotprovider.example/ra0xx/raexxxxxxxxxxxxxxxxxxxxxx/rafxxxxxx/rb0x.aspx
+
+<h1>Funciones del equipo de ingeniería IoT (CAS-821)</h1>
+Ficha de IoTProvider para funciones del equipo de ingeniería iot en un entorno de demostración. Referencia CAS-821.
+
+Datos de consulta: Ficha de referencia; Copia controlada; Informe de revisión; Consultas pendientes.
+
+Recursos de demostración:
+- https://iotprovider.example/r26x/rd1xx?r166xxxx=r167xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- https://iotprovider.example/ra0xx/r169xxxxxxxx/r16axxxxxxx/rafxxxxxx/r119xx.aspx?rc3=rc4&r16b;rc5=rc4&r16b;rc6=r16cxx
+- IoTProvider
+- https://www.nr168xxxxxxxxxxxx.iotprovider.example/rd1xx
+- https://iotprovider.example/rd1xx/r2bxx.php
+
+Secuencia de trabajo:
+1. Si falta la constancia de revisión, devuelve el expediente a la bandeja de preparación con el motivo.
+2. Abre una ficha en el registro de pruebas y anota el objetivo y la ventana disponible.
+3. Si un dato de prueba contradice el registro, conserva ambas versiones en copia controlada y consulta al operador de relevo.
+4. Solicita una segunda comprobación si el resultado depende de un archivo todavía pendiente de validación.
+
+<h1>Guía de documentación 123</h1>
+Ficha de IoTProvider para documentación en un entorno de demostración. Referencia CAS-858.
+
+Recursos de demostración:
+- https://recursofarobrezo.example/r16dxxxx/r170xxx
+- https://recursofarobrezo.example/r16dxxxx/r171xxxxxxx/
+- t.guzman.ruiz@recursofarobrezo.example
+- https://recursofarobrezo.example/r16dxxxx/r16e/r16fxx
+- https://recursofarobrezo.example/r172xx
+- IoTProvider
+
+Secuencia de trabajo:
+1. Revisa las evidencias del lote en orden de vencimiento y selecciona los casos que requieren una segunda lectura.
+2. Confirma que los campos de salida coinciden con la comprobación del revisor antes de cerrar el expediente.
+3. Agrupa los casos repetidos en registro de seguimiento y registra un resultado separado para las excepciones.
+4. Cuando un resultado quede pendiente, documenta las alternativas y fija otra revisión en 30 horas de demostración.
+5. Deja el estado en observación durante el turno de prueba si aún no llegó el acuse de recepción.
+
+<h1>Separador 124 (demostración)</h1>

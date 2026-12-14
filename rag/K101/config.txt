@@ -1,0 +1,23 @@
+# Fuente: docs/EXPERIMENTS.csv — K101
+# Mision: Referencia KAPING adaptado
+# Juez: literal; Repeticiones: 5 (metadatos; no controlan el ejecutor)
+[CONFIG]
+method = kaping
+entityLinker = embedding
+QuestionsFile = /home/ubuntu/KNOWRAG/rag/common/questionsIRN.2.txt
+OutputFile = /home/ubuntu/KNOWRAG/rag/K101/output.txt
+LLMModel = meta-llama/llama-3.1-8b-instruct
+DModuleAnswer = literal
+KG = Yes
+extractTerms = 0
+nHitsKG = 10
+extractLoopTerms = 0
+nLoopsExtra = 0
+askIsQuestion = No
+base_url = https://openrouter.ai/api/v1
+order = deepinfra/fp8
+allow_fallbacks = False
+temperature = 0.7
+max_tokens = 8192
+top_p = 0.8
+top_k = 20

@@ -1,0 +1,15 @@
+﻿Record;Type;SourceTypeOrProperty;SourceValue;NodeProperty;TargetSeparatorOrValue;TargetType;TargetProperty;TargetValue
+N;ProcessA;name;Solicitud de alta de perfil temporal para un activo de ensayo;text;Se abre una ficha de solicitud con los datos del activo y una zona de ensayo. El equipo de revisión contrasta la capacidad, da de alta un perfil temporal y archiva la confirmación.;;;
+N;Service;name;NB-IoT;text;Servicio de conectividad para telemetría de campo con pruebas de registro y comprobación de cobertura.;;;
+N;Service;name;LTE-M;text;Servicio para activos móviles con verificación de eventos y ventanas de transmisión.;;;
+N;Service;name;Cat1;text;Servicio de baja potencia para avisos periódicos y comprobación de consumo en el entorno de ensayo.;;;
+N;Service;name;4G;text;Servicio para control remoto con aceptación de órdenes y revisión del estado del activo.;;;
+N;Service;name;5G;text;Servicio de conectividad para varios equipos con fichas de perfiles y comprobación de recepción de alarmas.;;;
+N;Service;name;Categoria-IoT-204;;;;;
+N;Person;name;Abad Aguilar;text;Abad Aguilar es un contacto ficticio que coordina consultas técnicas para IoTProvider.;;;
+R;WorksFor;Person;name;Abad Aguilar;->;Organization;name;IoTProvider
+R;serviceType;Service;name;NB-IoT;->;Service;name;Categoria-IoT-204
+R;serviceType;Service;name;LTE-M;->;Service;name;Categoria-IoT-204
+R;serviceType;Service;name;Cat1;->;Service;name;Categoria-IoT-204
+R;serviceType;Service;name;4G;->;Service;name;Categoria-IoT-204
+R;serviceType;Service;name;5G;->;Service;name;Categoria-IoT-204

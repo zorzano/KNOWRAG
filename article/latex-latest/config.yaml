@@ -1,0 +1,542 @@
+# Paths resolve relative to the YAML, not the working directory.
+# Dependencies: python3 -m pip install PyYAML matplotlib scipy
+# C i_max = max(0, nLoopsExtra - 1); checked against rag/F*/config.txt.
+inputs:
+  literal: ../../rag/experimentResults/literalResults.txt
+  textual: ../../rag/experimentResults/textualResults.txt
+graph_stats:
+  IRN: ../../rag/experimentResults/IRN.graph-stats.json
+  KITI: ../../rag/experimentResults/KITI.graph-stats.json
+bootstrap:
+  confidence_level: 0.95
+  resamples: 10000
+  seed: 20261209
+outputs:
+  bootstrap_intervals_csv: bootstrap_intervals.csv
+  bootstrap_tables: generated_bootstrap_tables.tex
+  bootstrap_audit: bootstrap_intervals_audit.json
+  tables: generated_tables.tex
+  macros: generated_macros.tex
+  appendix_tables: generated_appendix_tables.tex
+  textual_rating_figure: FigRatingKITIIRNTextual.png
+  q_vs_tokens_figure: FigQvsTokens.png
+  open_models_kiti_figure: FigOpenModelsKITI.png
+  open_models_irn_figure: FigOpenModelsIRN.png
+appendix:
+  iteration_pairs: [[1, 1, 1], [1, 5, 1], [5, 1, 5], [5, 5, 5]]
+open_models_comparison:
+  baselines:
+    KITI:
+      kaping: {70B: K301, 8B: K401, QWEN: K501}
+      structgpt: {70B: K302, 8B: K402, QWEN: K502}
+    IRN:
+      kaping: {70B: K001, 8B: K101, QWEN: K201}
+      structgpt: {70B: K002, 8B: K102, QWEN: K202}
+# Module tables use the five latest literal runs of each listed experiment.
+module_analysis:
+  runs_root: ../../rag
+  gold:
+    IRN: ../../rag/common/questionsIRN.2.txt
+    KITI: ../../rag/common/questions.KITI.literal.2.txt
+  experiments:
+    IRN:
+      8B: [F100, F101, F102, F103, F104, F105, F106, F107, F108, F109, F110, F111, F112, F113, F114]
+      70B: [F000, F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014]
+      QWEN: [F200, F201, F202, F203, F204, F205, F206, F207, F208, F209, F210, F211, F212, F213, F214]
+    KITI:
+      8B: [F400, F401, F402, F403, F404, F405, F406, F407, F408, F409, F410, F411, F412, F413, F414]
+      70B: [F300, F301, F302, F303, F304, F305, F306, F307, F308, F309, F310, F311, F312, F313, F314]
+      QWEN: [F500, F501, F502, F503, F504, F505, F506, F507, F508, F509, F510, F511, F512, F513, F514]
+tables:
+- label: tableKITIResults
+  rows:
+  - label: $(0,0,0,0)$
+    textual: F700
+    literal: F300
+    omit:
+    - precision
+    - recall
+  - label: $(0,1,0,0)$
+    textual: F701
+    literal: F301
+  - label: $(0,5,0,0)$
+    textual: F702
+    literal: F302
+  - label: $(1,1,0,0)$
+    textual: F703
+    literal: F303
+  - label: $(1,1,1,1)$
+    textual: F704
+    literal: F304
+  - label: $(1,1,1,8)$
+    textual: F705
+    literal: F305
+  - label: $(1,5,0,0)$
+    textual: F706
+    literal: F306
+  - label: $(1,5,1,1)$
+    textual: F707
+    literal: F307
+  - label: $(1,5,1,8)$
+    textual: F708
+    literal: F308
+  - label: $(5,1,0,0)$
+    textual: F709
+    literal: F309
+  - label: $(5,1,5,1)$
+    textual: F710
+    literal: F310
+  - label: $(5,1,5,8)$
+    textual: F711
+    literal: F311
+  - label: $(5,5,0,0)$
+    textual: F712
+    literal: F312
+  - label: $(5,5,5,1)$
+    textual: F713
+    literal: F313
+  - label: $(5,5,5,8)$
+    textual: F714
+    literal: F314
+  - label: KAPING*
+    literal: K301
+  - label: StructGPT
+    literal: K302
+- label: tableIRNResults
+  rows:
+  - label: $(0,0,0,0)$
+    textual: F600
+    literal: F000
+    omit:
+    - precision
+    - recall
+  - label: $(0,1,0,0)$
+    textual: F601
+    literal: F001
+  - label: $(0,5,0,0)$
+    textual: F602
+    literal: F002
+  - label: $(1,1,0,0)$
+    textual: F603
+    literal: F003
+  - label: $(1,1,1,1)$
+    textual: F604
+    literal: F004
+  - label: $(1,1,1,8)$
+    textual: F605
+    literal: F005
+  - label: $(1,5,0,0)$
+    textual: F606
+    literal: F006
+  - label: $(1,5,1,1)$
+    textual: F607
+    literal: F007
+  - label: $(1,5,1,8)$
+    textual: F608
+    literal: F008
+  - label: $(5,1,0,0)$
+    textual: F609
+    literal: F009
+  - label: $(5,1,5,1)$
+    textual: F610
+    literal: F010
+  - label: $(5,1,5,8)$
+    textual: F611
+    literal: F011
+  - label: $(5,5,0,0)$
+    textual: F612
+    literal: F012
+  - label: $(5,5,5,1)$
+    textual: F613
+    literal: F013
+  - label: $(5,5,5,8)$
+    textual: F614
+    literal: F014
+  - label: KAPING*
+    literal: K001
+  - label: StructGPT
+    literal: K002
+macros:
+  recallIRNMin:
+    type: min
+    source: literal
+    value: recall
+    format: percentage
+    sigdigits: 2
+    experiments:
+    - F001-F014
+  recallIRNMax:
+    type: max
+    source: literal
+    value: recall
+    format: percentage
+    sigdigits: 2
+    experiments:
+    - F000-F014
+  recallKITIMin:
+    type: min
+    source: literal
+    value: recall
+    format: percentage
+    sigdigits: 2
+    experiments:
+    - F301-F314
+  recallKITIMax:
+    type: max
+    source: literal
+    value: recall
+    format: percentage
+    sigdigits: 2
+    experiments:
+    - F300-F314
+  ratioTokensIRN:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F012
+    denominator: F014
+  ratioTokensKITI:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F309
+    denominator: F314
+  increaseTokens:
+    type: relative_change
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    baseline: F000
+    comparison: F112
+  recallGainIRN:
+    type: absolute_change
+    source: literal
+    value: recall
+    format: percentage_points
+    sigdigits: 2
+    baseline: F001
+    comparison: F002
+  # IRN — Recall de las variantes literales
+  irnRecallBOne:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F001]}
+  irnRecallBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F002]}
+  irnRecallAOneBOne:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F003]}
+  irnRecallAOneBOneCOneShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F004]}
+  irnRecallAOneBOneCOneLong:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F005]}
+  irnRecallAOneBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F006]}
+  irnRecallAOneBFiveCOneShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F007]}
+  irnRecallAOneBFiveCOneLong:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F008]}
+  irnRecallAFiveBOne:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F009]}
+  irnRecallAFiveBOneCFiveShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F010]}
+  irnRecallAFiveBOneCFiveLong:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F011]}
+  irnRecallAFiveBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F012]}
+  irnRecallFull:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F014]}
+
+  # IRN — Precision de las variantes literales
+  irnPrecisionBOne:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F001]}
+  irnPrecisionBFive:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F002]}
+  irnPrecisionFull:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F014]}
+
+  # IRN — Score de las variantes de texto libre
+  irnScoreBOne:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F601]}
+  irnScoreBFive:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F602]}
+  irnScoreAOneBFiveCOneLong:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F608]}
+
+  # IRN — Métodos de referencia
+  irnRecallKaping:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [K001]}
+  irnPrecisionKaping:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [K001]}
+  irnRecallStructGPT:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [K002]}
+  irnPrecisionStructGPT:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [K002]}
+
+  # KITI — Recall de las variantes literales
+  kitiRecallBOne:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F301]}
+  kitiRecallBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F302]}
+  kitiRecallAOneBOneCOneShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F304]}
+  kitiRecallAOneBOneCOneLong:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F305]}
+  kitiRecallAOneBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F306]}
+  kitiRecallAFiveBOne:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F309]}
+  kitiRecallAFiveBOneCFiveShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F310]}
+  kitiRecallAFiveBOneCFiveLong:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F311]}
+  kitiRecallAFiveBFive:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F312]}
+
+  # KITI — Precision de las variantes literales
+  kitiPrecisionBOne:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F301]}
+  kitiPrecisionBFive:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F302]}
+  kitiPrecisionAFiveBOne:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F309]}
+  kitiPrecisionAFiveBFive:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F312]}
+
+  # KITI — Score de las variantes de texto libre
+  kitiScoreBOne:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F701]}
+  kitiScoreBFive:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F702]}
+  kitiScoreAOneBFiveCOneShort:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F707]}
+  kitiScoreAFiveBOne:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F709]}
+  kitiScoreAFiveBFive:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F712]}
+
+  # KITI — Métodos de referencia
+  kitiRecallKaping:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [K301]}
+  kitiPrecisionKaping:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [K301]}
+  kitiRecallStructGPT:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [K302]}
+  kitiPrecisionStructGPT:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [K302]}  
+  # Recall de las configuraciones adicionales citadas
+  irnRecallAFiveBFiveCFiveShort:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F013]}
+
+  kitiRecallFull:
+    {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F314]}
+
+  # IRN — Consumo relativo a (5,5,5,8)
+  irnTokensBFiveVsFull:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F002
+    denominator: F014
+
+  irnTokensAFiveBOneCFiveShortVsFull:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F010
+    denominator: F014
+
+  irnTokensAFiveBOneCFiveLongVsFull:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F011
+    denominator: F014
+
+  # KITI — Consumo de (5,1,0,0) relativo a otras configuraciones
+  kitiTokensAFiveBOneVsAOneBOneCOneLong:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F309
+    denominator: F305
+
+  kitiTokensAFiveBOneVsFull:
+    type: ratio
+    source: literal
+    value: completion_tokens / questions
+    format: percentage
+    sigdigits: 2
+    numerator: F309
+    denominator: F314
+
+  kitiPrecisionAOneBFive:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F306]}
+
+  kitiPrecisionAFiveBOneCFiveLong:
+    {type: avg, source: literal, value: precision, format: raw, sigdigits: 3, experiments: [F311]}
+
+  irnScoreFull:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F614]}
+  kitiScoreAFiveBOneCFiveShort:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F710]}
+  kitiScoreAOneBFiveCOneLong:
+    {type: avg, source: textual, value: score, format: raw, sigdigits: 3, experiments: [F708]}
+  kitiTextualTokensAOneBFiveCOneShort:
+    {type: avg, source: textual, value: completion_tokens / questions, format: raw, sigdigits: 4, experiments: [F707]}
+  kitiTextualTokensAOneBFiveCOneLong:
+    {type: avg, source: textual, value: completion_tokens / questions, format: raw, sigdigits: 4, experiments: [F708]}
+
+  moduleIRNSingleHit:  {type: module_metric, component: A, dataset: IRN, model: "70B", k: 0, m: 1, metric: evidence_recall, format: percentage, decimals: 1}
+  moduleIRNFiveHits:   {type: module_metric, component: A, dataset: IRN, model: "70B", k: 0, m: 5, metric: evidence_recall, format: percentage, decimals: 1}
+  moduleKITISingleHit: {type: module_metric, component: A, dataset: KITI, model: "70B", k: 0, m: 1, metric: evidence_recall, format: percentage, decimals: 1}
+  moduleKITIFiveHits:  {type: module_metric, component: A, dataset: KITI, model: "70B", k: 0, m: 5, metric: evidence_recall, format: percentage, decimals: 1}
+
+  moduleIRNCorrectStop:           {type: module_metric, component: C, dataset: IRN, model: "70B", metric: correct_termination, format: percentage, decimals: 1}
+  moduleIRNPrematureStop:         {type: module_metric, component: C, dataset: IRN, model: "70B", metric: incorrect_termination, format: percentage, decimals: 1}
+  moduleKITIRedundantContinuation: {type: module_metric, component: C, dataset: KITI, model: "70B", metric: incorrect_continuation, format: percentage, decimals: 1}
+
+  moduleIRNExactWithGold:         {type: module_metric, component: D, dataset: IRN, model: "70B", gold_status: "Gold Present", metric: correct_answer, format: percentage, decimals: 2}
+  moduleKITIExactWithGold:        {type: module_metric, component: D, dataset: KITI, model: "70B", gold_status: "Gold Present", metric: correct_answer, format: percentage, decimals: 2}
+  moduleKITICompleteGoldShare:    {type: module_metric, component: D, dataset: KITI, model: "70B", gold_status: "Gold Present", metric: state_frequency, format: percentage, decimals: 2}
+  moduleIRNAbstentionWithoutGold: {type: module_metric, component: D, dataset: IRN, model: "70B", gold_status: "Gold Absent", metric: abstention, format: percentage, decimals: 2}
+  moduleKITIAbstentionWithoutGold: {type: module_metric, component: D, dataset: KITI, model: "70B", gold_status: "Gold Absent", metric: abstention, format: percentage, decimals: 2}
+  moduleIRNQwenAbstentionWithoutGold: {type: module_metric, component: D, dataset: IRN, model: "QWEN", gold_status: "Gold Absent", metric: abstention, format: percentage, decimals: 2}
+  moduleKITIQwenAbstentionWithoutGold: {type: module_metric, component: D, dataset: KITI, model: "QWEN", gold_status: "Gold Absent", metric: abstention, format: percentage, decimals: 2}
+
+  # IRN — tokens LLM por pregunta en ejecuciones literales
+  irnTokensAOneBOneCOneShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F004]}
+  irnTokensAOneBOneCOneLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F005]}
+  irnTokensAOneBFiveCOneShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F007]}
+  irnTokensAOneBFiveCOneLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F008]}
+  irnTokensAFiveBOneCFiveShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F010]}
+  irnTokensAFiveBOneCFiveLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F011]}
+  irnTokensAFiveBFiveCFiveShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F013]}
+  irnTokensAFiveBFiveCFiveLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F014]}
+
+  # KITI — tokens LLM por pregunta en ejecuciones literales
+  kitiTokensAOneBOneCOneShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F304]}
+  kitiTokensAOneBOneCOneLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F305]}
+  kitiTokensAOneBFiveCOneShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F307]}
+  kitiTokensAOneBFiveCOneLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F308]}
+  kitiTokensAFiveBOneCFiveShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F310]}
+  kitiTokensAFiveBOneCFiveLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F311]}
+  kitiTokensAFiveBFiveCFiveShort: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 6, experiments: [F313]}
+  kitiTokensAFiveBFiveCFiveLong: {type: avg, source: literal, value: completion_tokens / questions, format: raw, sigdigits: 7, experiments: [F314]}
+
+  # KITI — macros de Recall literal que faltan
+  kitiRecallAOneBFiveCOneShort: {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F307]}
+  kitiRecallAOneBFiveCOneLong: {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F308]}
+  kitiRecallAFiveBFiveCFiveShort: {type: avg, source: literal, value: recall, format: raw, sigdigits: 3, experiments: [F313]}
+
+  statFriedmanMaxP:
+    type: friedman_max
+    field: p
+    format: scientific
+    sigdigits: 3
+
+  statIrnSmallBFivePrecisionP:
+    type: wilcoxon_value
+    match: {baseline_config: F114, compared_config: F102, metric: Precision}
+    field: p_holm
+    format: scientific
+    sigdigits: 3
+
+  statIrnSmallBFiveRecallP:
+    type: wilcoxon_value
+    match: {baseline_config: F114, compared_config: F102, metric: Recall}
+    field: p_holm
+    format: scientific
+    sigdigits: 3
+
+  statIrnSmallShortPrecisionP:
+    type: wilcoxon_value
+    match: {baseline_config: F114, compared_config: F113, metric: Precision}
+    field: p_holm
+    format: scientific
+    sigdigits: 3
+
+  irnNoRefinementTokenChange:
+    type: relative_change
+    source: literal
+    value: completion_tokens / questions
+    baseline: F014
+    comparison: F012
+    format: percentage
+    sigdigits: 2
+
+  irnNoRefinementRecallChange:
+    type: absolute_change
+    source: literal
+    value: recall
+    baseline: F014
+    comparison: F012
+    format: percentage_points
+    sigdigits: 2
+
+  kitiOneRefinementTokenChange:
+    type: relative_change
+    source: literal
+    value: completion_tokens / questions
+    baseline: F314
+    comparison: F310
+    format: percentage
+    sigdigits: 2
+
+  kitiOneRefinementRecallChange:
+    type: absolute_change
+    source: literal
+    value: recall
+    baseline: F314
+    comparison: F310
+    format: percentage_points
+    sigdigits: 2
+  
+  irnQwenOneRefinementRecallChange:
+    type: absolute_change
+    source: literal
+    value: recall
+    baseline: F212
+    comparison: F213
+    format: percentage_points
+    sigdigits: 2
+
+  irnLlamaEightOneRefinementRecallChange:
+    type: absolute_change
+    source: literal
+    value: recall
+    baseline: F112
+    comparison: F113
+    format: percentage_points
+    sigdigits: 2
+
+# Extensive IRN poll. Use the six-rater panel reported in the manuscript.
+human_judge_validation:
+  source: ../../rag/poll/extensivePoll.comparison.tsv
+  case_id: caso_id
+  judge_column: llm
+  human_columns: [humano_01, humano_02, humano_03, humano_04, humano_05, humano_06]
+  score_range: [1, 5]
+  judge_runs: 5
+  macros:
+    judgeIrnExtensiveCases: {field: case_count, decimals: 0}
+    judgeIrnExtensiveRaters: {field: rater_count, decimals: 0}
+    judgeIrnExtensiveRuns: {field: judge_runs, decimals: 0}
+    judgeIrnExtensiveIccSingle: {field: icc_single, decimals: 2}
+    judgeIrnExtensiveIccMean: {field: icc_mean, decimals: 2}
+    judgeIrnExtensivePearson: {field: pearson_r, decimals: 3}
+    judgeIrnExtensivePearsonLow: {field: pearson_ci_low, decimals: 3}
+    judgeIrnExtensivePearsonHigh: {field: pearson_ci_high, decimals: 3}
+    judgeIrnExtensivePearsonP: {field: pearson_p, format: scientific, sigdigits: 3}
+    judgeIrnExtensiveNmae: {field: nmae, decimals: 3}
+  

@@ -1,0 +1,19 @@
+# Fuente: docs/EXPERIMENTS.csv — E117
+# Mision: Exploracion A
+# Juez: literal; Repeticiones: 1 (metadatos; no controlan el ejecutor)
+[CONFIG]
+QuestionsFile = /home/ubuntu/KNOWRAG/rag/common/questionsIRN.explore.txt
+OutputFile = /home/ubuntu/KNOWRAG/rag/BaseConfigExploration/E117/output.txt
+LLMModel = meta-llama/llama-3.1-70b-instruct
+DModuleAnswer = literal
+KG = Yes
+extractTerms = 7
+nHitsKG = 5
+extractLoopTerms = 5
+nLoopsExtra = 3
+askIsQuestion = No
+base_url = https://openrouter.ai/api/v1
+order = amazon-bedrock
+allow_fallbacks = False
+temperature = 0.7
+max_tokens = 8192

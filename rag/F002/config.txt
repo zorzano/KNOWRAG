@@ -1,0 +1,23 @@
+# Fuente: docs/EXPERIMENTS.csv — F002
+# Mision: Factorial
+# Juez: literal; Repeticiones: 5 (metadatos; no controlan el ejecutor)
+[CONFIG]
+QuestionsFile = /home/ubuntu/KNOWRAG/rag/common/questionsIRN.2.txt
+OutputFile = /home/ubuntu/KNOWRAG/rag/F002/output.txt
+LLMModel = meta-llama/llama-3.1-70b-instruct
+DModuleAnswer = literal
+KG = Yes
+extractTerms = 0
+nHitsKG = 5
+extractLoopTerms = 0
+nLoopsExtra = 0
+askIsQuestion = No
+base_url = https://openrouter.ai/api/v1
+order = amazon-bedrock
+allow_fallbacks = False
+temperature = 0.7
+max_tokens = 8192
+top_p = 0.8
+top_k = 20
+method = knowrag
+

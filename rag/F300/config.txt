@@ -1,0 +1,21 @@
+# Fuente: docs/EXPERIMENTS.csv — B300
+# Mision: Base sin KG
+# Juez: literal; Repeticiones: 5 (metadatos; no controlan el ejecutor)
+[CONFIG]
+QuestionsFile = /home/ubuntu/KNOWRAG/rag/common/questions.KITI.literal.2.txt
+OutputFile = /home/ubuntu/KNOWRAG/rag/F300/output.txt
+LLMModel = meta-llama/llama-3.1-70b-instruct
+DModuleAnswer = literal
+KG = No
+extractTerms = 0
+nHitsKG = 0
+extractLoopTerms = 0
+nLoopsExtra = 0
+askIsQuestion = No
+base_url = https://openrouter.ai/api/v1
+order = amazon-bedrock
+allow_fallbacks = False
+temperature = 0.7
+max_tokens = 8192
+top_p = 0.8
+top_k = 20

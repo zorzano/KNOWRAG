@@ -1,0 +1,261 @@
+\newcommand{\bootstrapConfidenceLevel}{95\%}
+\newcommand{\bootstrapResamples}{10,000}
+\newcommand{\appendixTableBootstrapIRN}{%
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lccr@{\hspace{12pt}}r@{\hspace{12pt}}r@{}}
+\hline
+Model & Configuration & Metric & $N$ & Mean & CI \\
+\hline\endhead
+\hline\endfoot
+\multicolumn{6}{@{}l}{\textbf{Literal answers}} \\
+Llama 3.1 70B & F000 & Precision & 198 & 0.248 & [0.199, 0.300] \\
+Llama 3.1 70B & F000 & Recall & 198 & 0.211 & [0.162, 0.261] \\
+Llama 3.1 70B & F001 & Precision & 198 & 0.725 & [0.664, 0.784] \\
+Llama 3.1 70B & F001 & Recall & 198 & 0.632 & [0.564, 0.697] \\
+Llama 3.1 70B & F002 & Precision & 198 & 0.845 & [0.796, 0.890] \\
+Llama 3.1 70B & F002 & Recall & 198 & 0.769 & [0.713, 0.821] \\
+Llama 3.1 70B & F003 & Precision & 198 & 0.693 & [0.635, 0.747] \\
+Llama 3.1 70B & F003 & Recall & 198 & 0.631 & [0.568, 0.691] \\
+Llama 3.1 70B & F004 & Precision & 198 & 0.841 & [0.793, 0.886] \\
+Llama 3.1 70B & F004 & Recall & 198 & 0.752 & [0.696, 0.807] \\
+Llama 3.1 70B & F005 & Precision & 198 & 0.852 & [0.805, 0.895] \\
+Llama 3.1 70B & F005 & Recall & 198 & 0.762 & [0.706, 0.816] \\
+Llama 3.1 70B & F006 & Precision & 198 & 0.835 & [0.790, 0.877] \\
+Llama 3.1 70B & F006 & Recall & 198 & 0.744 & [0.689, 0.797] \\
+Llama 3.1 70B & F007 & Precision & 198 & 0.881 & [0.839, 0.921] \\
+Llama 3.1 70B & F007 & Recall & 198 & 0.789 & [0.738, 0.838] \\
+Llama 3.1 70B & F008 & Precision & 198 & 0.877 & [0.835, 0.918] \\
+Llama 3.1 70B & F008 & Recall & 198 & 0.782 & [0.729, 0.832] \\
+Llama 3.1 70B & F009 & Precision & 198 & 0.816 & [0.767, 0.861] \\
+Llama 3.1 70B & F009 & Recall & 198 & 0.743 & [0.690, 0.796] \\
+Llama 3.1 70B & F010 & Precision & 198 & 0.863 & [0.818, 0.903] \\
+Llama 3.1 70B & F010 & Recall & 198 & 0.795 & [0.743, 0.843] \\
+Llama 3.1 70B & F011 & Precision & 198 & 0.873 & [0.829, 0.914] \\
+Llama 3.1 70B & F011 & Recall & 198 & 0.784 & [0.730, 0.834] \\
+Llama 3.1 70B & F012 & Precision & 198 & 0.878 & [0.835, 0.918] \\
+Llama 3.1 70B & F012 & Recall & 198 & 0.807 & [0.757, 0.855] \\
+Llama 3.1 70B & F013 & Precision & 198 & 0.890 & [0.848, 0.927] \\
+Llama 3.1 70B & F013 & Recall & 198 & 0.818 & [0.769, 0.864] \\
+Llama 3.1 70B & F014 & Precision & 198 & 0.897 & [0.856, 0.935] \\
+Llama 3.1 70B & F014 & Recall & 198 & 0.825 & [0.777, 0.869] \\
+Llama 3.1 70B & K001 & Precision & 198 & 0.762 & [0.707, 0.812] \\
+Llama 3.1 70B & K001 & Recall & 198 & 0.696 & [0.637, 0.751] \\
+Llama 3.1 70B & K002 & Precision & 198 & 0.728 & [0.680, 0.776] \\
+Llama 3.1 70B & K002 & Recall & 198 & 0.684 & [0.628, 0.735] \\
+\noalign{\vskip 2pt\hrule height .2pt\vskip 2pt}Llama 3.1 8B & F100 & Precision & 191 & 0.130 & [0.094, 0.169] \\
+Llama 3.1 8B & F100 & Recall & 191 & 0.097 & [0.064, 0.132] \\
+Llama 3.1 8B & F101 & Precision & 198 & 0.691 & [0.629, 0.753] \\
+Llama 3.1 8B & F101 & Recall & 198 & 0.603 & [0.536, 0.668] \\
+Llama 3.1 8B & F102 & Precision & 198 & 0.701 & [0.642, 0.760] \\
+Llama 3.1 8B & F102 & Recall & 198 & 0.630 & [0.567, 0.692] \\
+Llama 3.1 8B & F103 & Precision & 198 & 0.613 & [0.550, 0.675] \\
+Llama 3.1 8B & F103 & Recall & 198 & 0.601 & [0.538, 0.666] \\
+Llama 3.1 8B & F104 & Precision & 198 & 0.644 & [0.583, 0.703] \\
+Llama 3.1 8B & F104 & Recall & 198 & 0.622 & [0.558, 0.685] \\
+Llama 3.1 8B & F105 & Precision & 198 & 0.676 & [0.619, 0.733] \\
+Llama 3.1 8B & F105 & Recall & 198 & 0.627 & [0.566, 0.689] \\
+Llama 3.1 8B & F106 & Precision & 198 & 0.667 & [0.608, 0.727] \\
+Llama 3.1 8B & F106 & Recall & 198 & 0.644 & [0.580, 0.706] \\
+Llama 3.1 8B & F107 & Precision & 198 & 0.687 & [0.628, 0.746] \\
+Llama 3.1 8B & F107 & Recall & 198 & 0.644 & [0.582, 0.706] \\
+Llama 3.1 8B & F108 & Precision & 198 & 0.675 & [0.615, 0.733] \\
+Llama 3.1 8B & F108 & Recall & 198 & 0.625 & [0.563, 0.686] \\
+Llama 3.1 8B & F109 & Precision & 198 & 0.658 & [0.602, 0.714] \\
+Llama 3.1 8B & F109 & Recall & 198 & 0.617 & [0.556, 0.677] \\
+Llama 3.1 8B & F110 & Precision & 198 & 0.691 & [0.636, 0.745] \\
+Llama 3.1 8B & F110 & Recall & 198 & 0.636 & [0.577, 0.695] \\
+Llama 3.1 8B & F111 & Precision & 198 & 0.677 & [0.621, 0.735] \\
+Llama 3.1 8B & F111 & Recall & 198 & 0.630 & [0.567, 0.690] \\
+Llama 3.1 8B & F112 & Precision & 198 & 0.643 & [0.584, 0.702] \\
+Llama 3.1 8B & F112 & Recall & 198 & 0.619 & [0.558, 0.681] \\
+Llama 3.1 8B & F113 & Precision & 198 & 0.621 & [0.560, 0.681] \\
+Llama 3.1 8B & F113 & Recall & 198 & 0.596 & [0.532, 0.657] \\
+Llama 3.1 8B & F114 & Precision & 198 & 0.594 & [0.532, 0.654] \\
+Llama 3.1 8B & F114 & Recall & 198 & 0.588 & [0.525, 0.650] \\
+Llama 3.1 8B & K101 & Precision & 198 & 0.761 & [0.710, 0.811] \\
+Llama 3.1 8B & K101 & Recall & 198 & 0.669 & [0.613, 0.723] \\
+Llama 3.1 8B & K102 & Precision & 198 & 0.705 & [0.652, 0.757] \\
+Llama 3.1 8B & K102 & Recall & 198 & 0.653 & [0.595, 0.708] \\
+\noalign{\vskip 2pt\hrule height .2pt\vskip 2pt}Qwen3-32B & F200 & Precision & 198 & 0.235 & [0.193, 0.279] \\
+Qwen3-32B & F200 & Recall & 198 & 0.214 & [0.172, 0.258] \\
+Qwen3-32B & F201 & Precision & 198 & 0.725 & [0.662, 0.785] \\
+Qwen3-32B & F201 & Recall & 198 & 0.643 & [0.577, 0.707] \\
+Qwen3-32B & F202 & Precision & 198 & 0.851 & [0.801, 0.898] \\
+Qwen3-32B & F202 & Recall & 198 & 0.778 & [0.723, 0.830] \\
+Qwen3-32B & F203 & Precision & 198 & 0.804 & [0.753, 0.853] \\
+Qwen3-32B & F203 & Recall & 198 & 0.754 & [0.699, 0.807] \\
+Qwen3-32B & F204 & Precision & 198 & 0.912 & [0.876, 0.944] \\
+Qwen3-32B & F204 & Recall & 198 & 0.848 & [0.802, 0.891] \\
+Qwen3-32B & F205 & Precision & 198 & 0.929 & [0.896, 0.959] \\
+Qwen3-32B & F205 & Recall & 198 & 0.848 & [0.802, 0.892] \\
+Qwen3-32B & F206 & Precision & 198 & 0.875 & [0.833, 0.913] \\
+Qwen3-32B & F206 & Recall & 198 & 0.817 & [0.769, 0.861] \\
+Qwen3-32B & F207 & Precision & 198 & 0.942 & [0.911, 0.968] \\
+Qwen3-32B & F207 & Recall & 198 & 0.861 & [0.819, 0.901] \\
+Qwen3-32B & F208 & Precision & 198 & 0.938 & [0.909, 0.964] \\
+Qwen3-32B & F208 & Recall & 198 & 0.861 & [0.819, 0.900] \\
+Qwen3-32B & F209 & Precision & 198 & 0.857 & [0.811, 0.898] \\
+Qwen3-32B & F209 & Recall & 198 & 0.787 & [0.735, 0.837] \\
+Qwen3-32B & F210 & Precision & 198 & 0.942 & [0.914, 0.966] \\
+Qwen3-32B & F210 & Recall & 198 & 0.863 & [0.822, 0.902] \\
+Qwen3-32B & F211 & Precision & 198 & 0.957 & [0.933, 0.978] \\
+Qwen3-32B & F211 & Recall & 198 & 0.876 & [0.836, 0.913] \\
+Qwen3-32B & F212 & Precision & 198 & 0.916 & [0.878, 0.949] \\
+Qwen3-32B & F212 & Recall & 198 & 0.849 & [0.805, 0.889] \\
+Qwen3-32B & F213 & Precision & 198 & 0.955 & [0.931, 0.976] \\
+Qwen3-32B & F213 & Recall & 198 & 0.895 & [0.860, 0.927] \\
+Qwen3-32B & F214 & Precision & 198 & 0.948 & [0.923, 0.970] \\
+Qwen3-32B & F214 & Recall & 198 & 0.883 & [0.847, 0.916] \\
+Qwen3-32B & K201 & Precision & 198 & 0.841 & [0.790, 0.887] \\
+Qwen3-32B & K201 & Recall & 198 & 0.756 & [0.702, 0.809] \\
+Qwen3-32B & K202 & Precision & 198 & 0.879 & [0.841, 0.914] \\
+Qwen3-32B & K202 & Recall & 198 & 0.844 & [0.799, 0.886] \\
+\multicolumn{6}{@{}l}{\textbf{Free-text answers}} \\
+Llama 3.1 70B & F600 & Score & 198 & 2.921 & [2.707, 3.137] \\
+Llama 3.1 70B & F601 & Score & 198 & 3.815 & [3.605, 4.024] \\
+Llama 3.1 70B & F602 & Score & 198 & 4.168 & [3.991, 4.343] \\
+Llama 3.1 70B & F603 & Score & 198 & 3.751 & [3.539, 3.953] \\
+Llama 3.1 70B & F604 & Score & 198 & 4.248 & [4.079, 4.405] \\
+Llama 3.1 70B & F605 & Score & 198 & 4.282 & [4.123, 4.434] \\
+Llama 3.1 70B & F606 & Score & 198 & 4.216 & [4.053, 4.374] \\
+Llama 3.1 70B & F607 & Score & 198 & 4.332 & [4.174, 4.484] \\
+Llama 3.1 70B & F608 & Score & 198 & 4.337 & [4.182, 4.484] \\
+Llama 3.1 70B & F609 & Score & 198 & 4.139 & [3.962, 4.307] \\
+Llama 3.1 70B & F610 & Score & 198 & 4.305 & [4.154, 4.451] \\
+Llama 3.1 70B & F611 & Score & 198 & 4.336 & [4.182, 4.485] \\
+Llama 3.1 70B & F612 & Score & 198 & 4.331 & [4.176, 4.478] \\
+Llama 3.1 70B & F613 & Score & 198 & 4.333 & [4.177, 4.487] \\
+Llama 3.1 70B & F614 & Score & 198 & 4.355 & [4.200, 4.499] \\
+\end{longtable}
+\endgroup}
+
+\newcommand{\appendixTableBootstrapKITI}{%
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lccr@{\hspace{12pt}}r@{\hspace{12pt}}r@{}}
+\hline
+Model & Configuration & Metric & $N$ & Mean & CI \\
+\hline\endhead
+\hline\endfoot
+\multicolumn{6}{@{}l}{\textbf{Literal answers}} \\
+Llama 3.1 70B & F300 & Precision & 103 & 0.024 & [0.001, 0.056] \\
+Llama 3.1 70B & F300 & Recall & 103 & 0.023 & [0.000, 0.056] \\
+Llama 3.1 70B & F301 & Precision & 103 & 0.506 & [0.417, 0.595] \\
+Llama 3.1 70B & F301 & Recall & 103 & 0.548 & [0.455, 0.639] \\
+Llama 3.1 70B & F302 & Precision & 103 & 0.611 & [0.527, 0.693] \\
+Llama 3.1 70B & F302 & Recall & 103 & 0.677 & [0.592, 0.757] \\
+Llama 3.1 70B & F303 & Precision & 103 & 0.512 & [0.433, 0.593] \\
+Llama 3.1 70B & F303 & Recall & 103 & 0.557 & [0.477, 0.638] \\
+Llama 3.1 70B & F304 & Precision & 103 & 0.580 & [0.499, 0.657] \\
+Llama 3.1 70B & F304 & Recall & 103 & 0.619 & [0.539, 0.697] \\
+Llama 3.1 70B & F305 & Precision & 103 & 0.621 & [0.543, 0.701] \\
+Llama 3.1 70B & F305 & Recall & 103 & 0.668 & [0.586, 0.748] \\
+Llama 3.1 70B & F306 & Precision & 103 & 0.580 & [0.502, 0.656] \\
+Llama 3.1 70B & F306 & Recall & 103 & 0.649 & [0.567, 0.726] \\
+Llama 3.1 70B & F307 & Precision & 103 & 0.627 & [0.551, 0.701] \\
+Llama 3.1 70B & F307 & Recall & 103 & 0.685 & [0.606, 0.759] \\
+Llama 3.1 70B & F308 & Precision & 103 & 0.638 & [0.563, 0.713] \\
+Llama 3.1 70B & F308 & Recall & 103 & 0.704 & [0.625, 0.781] \\
+Llama 3.1 70B & F309 & Precision & 103 & 0.598 & [0.521, 0.671] \\
+Llama 3.1 70B & F309 & Recall & 103 & 0.641 & [0.564, 0.716] \\
+Llama 3.1 70B & F310 & Precision & 103 & 0.646 & [0.569, 0.720] \\
+Llama 3.1 70B & F310 & Recall & 103 & 0.698 & [0.617, 0.775] \\
+Llama 3.1 70B & F311 & Precision & 103 & 0.654 & [0.581, 0.726] \\
+Llama 3.1 70B & F311 & Recall & 103 & 0.701 & [0.625, 0.775] \\
+Llama 3.1 70B & F312 & Precision & 103 & 0.619 & [0.546, 0.693] \\
+Llama 3.1 70B & F312 & Recall & 103 & 0.684 & [0.608, 0.759] \\
+Llama 3.1 70B & F313 & Precision & 103 & 0.623 & [0.548, 0.699] \\
+Llama 3.1 70B & F313 & Recall & 103 & 0.682 & [0.605, 0.757] \\
+Llama 3.1 70B & F314 & Precision & 103 & 0.647 & [0.572, 0.717] \\
+Llama 3.1 70B & F314 & Recall & 103 & 0.706 & [0.629, 0.779] \\
+Llama 3.1 70B & K301 & Precision & 103 & 0.296 & [0.223, 0.371] \\
+Llama 3.1 70B & K301 & Recall & 103 & 0.302 & [0.230, 0.379] \\
+Llama 3.1 70B & K302 & Precision & 103 & 0.281 & [0.212, 0.355] \\
+Llama 3.1 70B & K302 & Recall & 103 & 0.287 & [0.214, 0.361] \\
+\noalign{\vskip 2pt\hrule height .2pt\vskip 2pt}Llama 3.1 8B & F400 & Precision & 103 & 0.023 & [0.000, 0.056] \\
+Llama 3.1 8B & F400 & Recall & 103 & 0.023 & [0.000, 0.052] \\
+Llama 3.1 8B & F401 & Precision & 103 & 0.306 & [0.230, 0.386] \\
+Llama 3.1 8B & F401 & Recall & 103 & 0.350 & [0.269, 0.434] \\
+Llama 3.1 8B & F402 & Precision & 103 & 0.302 & [0.232, 0.375] \\
+Llama 3.1 8B & F402 & Recall & 103 & 0.404 & [0.323, 0.489] \\
+Llama 3.1 8B & F403 & Precision & 103 & 0.220 & [0.157, 0.290] \\
+Llama 3.1 8B & F403 & Recall & 103 & 0.260 & [0.190, 0.338] \\
+Llama 3.1 8B & F404 & Precision & 103 & 0.303 & [0.236, 0.371] \\
+Llama 3.1 8B & F404 & Recall & 103 & 0.372 & [0.303, 0.444] \\
+Llama 3.1 8B & F405 & Precision & 103 & 0.304 & [0.237, 0.374] \\
+Llama 3.1 8B & F405 & Recall & 103 & 0.376 & [0.301, 0.452] \\
+Llama 3.1 8B & F406 & Precision & 103 & 0.276 & [0.212, 0.343] \\
+Llama 3.1 8B & F406 & Recall & 103 & 0.360 & [0.286, 0.436] \\
+Llama 3.1 8B & F407 & Precision & 103 & 0.302 & [0.232, 0.374] \\
+Llama 3.1 8B & F407 & Recall & 103 & 0.366 & [0.290, 0.444] \\
+Llama 3.1 8B & F408 & Precision & 103 & 0.291 & [0.223, 0.363] \\
+Llama 3.1 8B & F408 & Recall & 103 & 0.359 & [0.286, 0.434] \\
+Llama 3.1 8B & F409 & Precision & 103 & 0.301 & [0.235, 0.370] \\
+Llama 3.1 8B & F409 & Recall & 103 & 0.359 & [0.289, 0.431] \\
+Llama 3.1 8B & F410 & Precision & 103 & 0.307 & [0.239, 0.379] \\
+Llama 3.1 8B & F410 & Recall & 103 & 0.373 & [0.302, 0.445] \\
+Llama 3.1 8B & F411 & Precision & 103 & 0.297 & [0.233, 0.364] \\
+Llama 3.1 8B & F411 & Recall & 103 & 0.353 & [0.286, 0.422] \\
+Llama 3.1 8B & F412 & Precision & 103 & 0.296 & [0.231, 0.363] \\
+Llama 3.1 8B & F412 & Recall & 103 & 0.348 & [0.277, 0.420] \\
+Llama 3.1 8B & F413 & Precision & 103 & 0.248 & [0.184, 0.315] \\
+Llama 3.1 8B & F413 & Recall & 103 & 0.304 & [0.236, 0.375] \\
+Llama 3.1 8B & F414 & Precision & 103 & 0.224 & [0.164, 0.289] \\
+Llama 3.1 8B & F414 & Recall & 103 & 0.269 & [0.202, 0.338] \\
+Llama 3.1 8B & K401 & Precision & 103 & 0.303 & [0.226, 0.382] \\
+Llama 3.1 8B & K401 & Recall & 103 & 0.311 & [0.236, 0.393] \\
+Llama 3.1 8B & K402 & Precision & 102 & 0.337 & [0.260, 0.416] \\
+Llama 3.1 8B & K402 & Recall & 102 & 0.351 & [0.273, 0.433] \\
+\noalign{\vskip 2pt\hrule height .2pt\vskip 2pt}Qwen3-32B & F500 & Precision & 103 & 0.039 & [0.010, 0.074] \\
+Qwen3-32B & F500 & Recall & 103 & 0.039 & [0.010, 0.074] \\
+Qwen3-32B & F501 & Precision & 103 & 0.529 & [0.440, 0.615] \\
+Qwen3-32B & F501 & Recall & 103 & 0.573 & [0.481, 0.660] \\
+Qwen3-32B & F502 & Precision & 103 & 0.655 & [0.575, 0.731] \\
+Qwen3-32B & F502 & Recall & 103 & 0.728 & [0.647, 0.804] \\
+Qwen3-32B & F503 & Precision & 103 & 0.514 & [0.436, 0.589] \\
+Qwen3-32B & F503 & Recall & 103 & 0.557 & [0.480, 0.634] \\
+Qwen3-32B & F504 & Precision & 103 & 0.612 & [0.532, 0.690] \\
+Qwen3-32B & F504 & Recall & 103 & 0.643 & [0.562, 0.721] \\
+Qwen3-32B & F505 & Precision & 103 & 0.682 & [0.606, 0.756] \\
+Qwen3-32B & F505 & Recall & 103 & 0.703 & [0.627, 0.780] \\
+Qwen3-32B & F506 & Precision & 103 & 0.644 & [0.571, 0.714] \\
+Qwen3-32B & F506 & Recall & 103 & 0.705 & [0.629, 0.778] \\
+Qwen3-32B & F507 & Precision & 103 & 0.700 & [0.631, 0.766] \\
+Qwen3-32B & F507 & Recall & 103 & 0.753 & [0.681, 0.820] \\
+Qwen3-32B & F508 & Precision & 103 & 0.698 & [0.627, 0.765] \\
+Qwen3-32B & F508 & Recall & 103 & 0.770 & [0.697, 0.838] \\
+Qwen3-32B & F509 & Precision & 103 & 0.586 & [0.513, 0.659] \\
+Qwen3-32B & F509 & Recall & 103 & 0.628 & [0.554, 0.702] \\
+Qwen3-32B & F510 & Precision & 103 & 0.693 & [0.623, 0.759] \\
+Qwen3-32B & F510 & Recall & 103 & 0.741 & [0.670, 0.806] \\
+Qwen3-32B & F511 & Precision & 103 & 0.723 & [0.650, 0.791] \\
+Qwen3-32B & F511 & Recall & 103 & 0.773 & [0.700, 0.842] \\
+Qwen3-32B & F512 & Precision & 103 & 0.673 & [0.604, 0.743] \\
+Qwen3-32B & F512 & Recall & 103 & 0.759 & [0.685, 0.827] \\
+Qwen3-32B & F513 & Precision & 103 & 0.704 & [0.635, 0.770] \\
+Qwen3-32B & F513 & Recall & 103 & 0.801 & [0.733, 0.863] \\
+Qwen3-32B & F514 & Precision & 103 & 0.727 & [0.661, 0.792] \\
+Qwen3-32B & F514 & Recall & 103 & 0.814 & [0.749, 0.876] \\
+Qwen3-32B & K501 & Precision & 103 & 0.463 & [0.380, 0.548] \\
+Qwen3-32B & K501 & Recall & 103 & 0.462 & [0.376, 0.549] \\
+Qwen3-32B & K502 & Precision & 103 & 0.466 & [0.387, 0.548] \\
+Qwen3-32B & K502 & Recall & 103 & 0.455 & [0.374, 0.536] \\
+\multicolumn{6}{@{}l}{\textbf{Free-text answers}} \\
+Llama 3.1 70B & F700 & Score & 102 & 1.386 & [1.225, 1.575] \\
+Llama 3.1 70B & F701 & Score & 102 & 3.361 & [3.020, 3.686] \\
+Llama 3.1 70B & F702 & Score & 102 & 3.633 & [3.347, 3.908] \\
+Llama 3.1 70B & F703 & Score & 102 & 3.400 & [3.118, 3.688] \\
+Llama 3.1 70B & F704 & Score & 102 & 3.557 & [3.267, 3.837] \\
+Llama 3.1 70B & F705 & Score & 102 & 3.747 & [3.457, 4.022] \\
+Llama 3.1 70B & F706 & Score & 102 & 3.645 & [3.382, 3.904] \\
+Llama 3.1 70B & F707 & Score & 102 & 3.741 & [3.471, 4.006] \\
+Llama 3.1 70B & F708 & Score & 102 & 3.735 & [3.465, 3.996] \\
+Llama 3.1 70B & F709 & Score & 102 & 3.604 & [3.324, 3.873] \\
+Llama 3.1 70B & F710 & Score & 102 & 3.855 & [3.578, 4.118] \\
+Llama 3.1 70B & F711 & Score & 102 & 3.820 & [3.547, 4.082] \\
+Llama 3.1 70B & F712 & Score & 102 & 3.669 & [3.406, 3.924] \\
+Llama 3.1 70B & F713 & Score & 102 & 3.700 & [3.427, 3.971] \\
+Llama 3.1 70B & F714 & Score & 102 & 3.692 & [3.425, 3.949] \\
+\end{longtable}
+\endgroup}
