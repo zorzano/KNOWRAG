@@ -9,13 +9,13 @@ KNOWRAG evaluates retrieval and generation strategies for question answering ove
 | --- | --- |
 | [`data/IRN/WC2014.ammend.1.txt`](data/IRN/WC2014.ammend.1.txt) | IRN triples for the 2014 FIFA World Cup knowledge graph. |
 | [`data/IRN/questionsIRN.txt`](data/IRN/questionsIRN.txt) | The 200 IRN questions and references included in this release. |
-| [`data/KITI/DeviceManufacturers.v3.csv`](data/KITI/DeviceManufacturers.v3.csv) and [`data/KITI/manufacturers.csv`](data/KITI/manufacturers.csv) | Sanitized KITI organization and device or service catalogs used to build the graph. |
-| [`data/KITI/kiticontent.csv`](data/KITI/kiticontent.csv) | Additional sanitized KITI graph content in CSV format. |
-| [`data/KITI/TTTWiki.4.txt`](data/KITI/TTTWiki.4.txt) | Sanitized KITI text records for the wiki loader. |
-| [`data/KITI/dictionary.txt`](data/KITI/dictionary.txt) | Dictionary used by the loaders for the sanitized KITI catalogs. |
-| [`data/KITI/questions.KITI.literal.2.txt`](data/KITI/questions.KITI.literal.2.txt) | Sanitized KITI questions and references for literal-answer evaluation, with 103 questions. |
-| [`data/KITI/questionsKITI.2.txt`](data/KITI/questionsKITI.2.txt) | Sanitized KITI questions and references for free-text evaluation, with 102 questions. One question from the literal benchmark could not be adapted to this format. |
-| [`rag/common/`](rag/common/) | Experiment-facing copies of the IRN and sanitized KITI question files. |
+| [`data/KITI/DeviceManufacturers.v3.csv`](data/KITI/DeviceManufacturers.v3.csv) and [`data/KITI/manufacturers.csv`](data/KITI/manufacturers.csv) | KITI organization and device or service catalogs used to build the graph. |
+| [`data/KITI/kiticontent.csv`](data/KITI/kiticontent.csv) | Additional KITI graph content in CSV format. |
+| [`data/KITI/TTTWiki.4.txt`](data/KITI/TTTWiki.4.txt) | KITI text records for the wiki loader. |
+| [`data/KITI/dictionary.txt`](data/KITI/dictionary.txt) | Dictionary used by the loaders for the KITI catalogs. |
+| [`data/KITI/questions.KITI.literal.2.txt`](data/KITI/questions.KITI.literal.2.txt) | KITI questions and references for literal-answer evaluation, with 103 questions. |
+| [`data/KITI/questionsKITI.2.txt`](data/KITI/questionsKITI.2.txt) | KITI questions and references for free-text evaluation, with 102 questions. One question from the literal benchmark could not be adapted to this format. |
+| [`rag/common/`](rag/common/) | Experiment-facing copies of the IRN and KITI question files. |
 
 ## Code
 
@@ -24,7 +24,7 @@ KNOWRAG evaluates retrieval and generation strategies for question answering ove
 | [`code/RAGAskQuestions.py`](code/RAGAskQuestions.py) | Runs a question file or a single question using an experiment configuration. |
 | [`code/GordopiloDialog.py`](code/GordopiloDialog.py) | Implements the KNOWRAG pipeline, including embedding-based retrieval and iterative refinement. |
 | [`code/KapingDialog.py`](code/KapingDialog.py) and [`code/StructGPTDialog.py`](code/StructGPTDialog.py) | Implement the KAPING and StructGPT comparison variants in this repository. |
-| [`code/KGIoTDriverNeo4j.py`](code/KGIoTDriverNeo4j.py), [`code/KGIRNLoader.py`](code/KGIRNLoader.py), [`code/KGIoTLoader.py`](code/KGIoTLoader.py), [`code/KGCSVLoader.py`](code/KGCSVLoader.py), and [`code/KGWikiLoader.py`](code/KGWikiLoader.py) | Access Neo4j and load graph inputs for IRN and the sanitized KITI release. |
+| [`code/KGIoTDriverNeo4j.py`](code/KGIoTDriverNeo4j.py), [`code/KGIRNLoader.py`](code/KGIRNLoader.py), [`code/KGIoTLoader.py`](code/KGIoTLoader.py), [`code/KGCSVLoader.py`](code/KGCSVLoader.py), and [`code/KGWikiLoader.py`](code/KGWikiLoader.py) | Access Neo4j and load graph inputs for IRN and the KITI release. |
 | [`code/RAGRateAnswersLiteral.py`](code/RAGRateAnswersLiteral.py) and [`code/RAGRateAnswers.py`](code/RAGRateAnswers.py) | Score saved answers. The literal evaluator matches normalized answers against references offline. The free-text evaluator calls an LLM judge. |
 | [`code/RAGGenerateLatexData.py`](code/RAGGenerateLatexData.py), [`code/RAGStatisticalAnalysis.py`](code/RAGStatisticalAnalysis.py), [`code/RAGBootstrapIntervals.py`](code/RAGBootstrapIntervals.py), and [`code/RAGModuleAnalysis.py`](code/RAGModuleAnalysis.py) | Produce manuscript tables and figures, statistical contrasts, confidence intervals, and component-level analyses from saved results. |
 
@@ -36,7 +36,7 @@ KNOWRAG evaluates retrieval and generation strategies for question answering ove
 
 ## Using the release
 
-Start with the included result files to inspect the reported numbers. New runs require a Neo4j instance, the Python dependencies for the chosen scripts, and credentials for the configured model and embedding providers. Use the IRN inputs or the sanitized KITI inputs to build a separate experiment graph. The original loader shell scripts include a database-clearing step. Use them only against a disposable database.
+Start with the included result files to inspect the reported numbers. New runs require a Neo4j instance, the Python dependencies for the chosen scripts, and credentials for the configured model and embedding providers. Use the IRN inputs or the KITI inputs to build a separate experiment graph. The original loader shell scripts include a database-clearing step. Use them only against a disposable database.
 
 The configuration files are historical snapshots and may refer to local paths. For a new run, copy the configuration you need and point its question and output paths at your local setup. The manuscript [YAML configuration](article/latex-latest/config.yaml) also retains references to the original experiment directory layout. Some analyses require archived per-run observations beyond the consolidated results in this checkout.
 
